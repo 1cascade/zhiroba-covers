@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZHIROBA Covers — Плейлист</title>
+  <style>
+    :root { color-scheme: dark; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f1115; color: #e5e7eb; max-width: 760px; margin: 2rem auto; padding: 0 1rem; }
+    h1 { font-size: 1.4rem; margin-bottom: .5rem; }
+    .controls { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; margin: .75rem 0; }
+    button, select { background: #1f2937; color: #f3f4f6; border: 1px solid #374151; border-radius: 6px; padding: 6px 12px; cursor: pointer; font-size: .9rem; }
+    button:hover { background: #374151; }
+    button.active { background: #16a34a; border-color: #16a34a; }
+    audio { width: 100%; margin: .75rem 0; }
+    #now { font-weight: 600; color: #4ade80; min-height: 1.4em; }
+    ol { list-style: none; padding: 0; margin: 1rem 0; }
+    li { display: flex; justify-content: space-between; gap: .75rem; padding: 8px 12px; border-radius: 6px; cursor: pointer; border-bottom: 1px solid #1f2937; }
+    li:hover { background: #1a1f29; }
+    li.active { background: #1e293b; color: #4ade80; font-weight: 600; }
+    .meta { color: #9ca3af; font-size: .82rem; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <h1>ZHIROBA Covers</h1>
+  <div id="now">Выберите трек</div>
+  <audio id="player" controls preload="metadata"></audio>
+  <div class="controls">
+    <button id="prev">⏮ Пред.</button>
+    <button id="next">⏭ След.</button>
+    <button id="fmt">Формат: MP3</button>
+    <select id="cat"><option value="all">Все категории</option></select>
+  </div>
+  <ol id="list"></ol>
+  <script>
+    const player = document.getElementById('player');
+    const listEl = document.getElementById('list');
+    const nowEl = document.getElementById('now');
+    const catSel = document.getElementById('cat');
+    const fmtBtn = document.getElementById('fmt');
+    let allTracks = [], viewTracks = [], idx = 0, format = 'mp3_rel';
+
+    function fmtTime(sec) {
+      if (!sec || sec < 0) return '';
+      const m = Math.floor(sec / 60), s = sec % 60;
+      return `${m}:${String(s).padStart(2, '0')}`;
+    }
+
+    function render() {
+      listEl.innerHTML = '';
+      viewTracks.forEach((t, i) => {
+        const li = document.createElement('li');
+        if (i === idx) li.classList.add('active');
+        li.innerHTML = `<span>${String(t.index).padStart(2,'0')}. ${t.title}</span><span class="meta">${t.category} · ${fmtTime(t.duration)}</span>`;
+        li.onclick = () => play(i);
+        listEl.appendChild(li);
+      });
+    }
+
+    function play(i) {
+      if (!viewTracks.length) return;
+      idx = (i + viewTracks.length) % viewTracks.length;
+      const t = viewTracks[idx];
+      nowEl.textContent = `${String(t.index).padStart(2,'0')}. ${t.title}`;
+      player.src = t[format];
+      player.play().catch(() => {});
+      render();
+    }
+
+    player.addEventListener('ended', () => play(idx + 1));
+    document.getElementById('prev').onclick = () => play(idx - 1);
+    document.getElementById('next').onclick = () => play(idx + 1);
+    fmtBtn.onclick = () => {
+      format = format === 'mp3_rel' ? 'ogg_rel' : 'mp3_rel';
+      fmtBtn.textContent = format === 'mp3_rel' ? 'Формат: MP3' : 'Формат: OGG';
+      if (viewTracks.length) play(idx);
+    };
+    catSel.onchange = () => {
+      const v = catSel.value;
+      viewTracks = v === 'all' ? allTracks : allTracks.filter(t => t.category === v);
+      idx = 0;
+      render();
+    };
+
+    fetch('playlist.json').then(r => r.json()).then(data => {
+      allTracks = data;
+      viewTracks = data;
+      [...new Set(data.map(t => t.category))].forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = c; opt.textContent = c;
+        catSel.appendChild(opt);
+      });
+      render();
+    });
+  </script>
+</body>
+</html>
