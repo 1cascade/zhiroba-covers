@@ -2,10 +2,16 @@
 
 Все **18** каверов с канала [@ZHIROBA-ZZ](https://www.youtube.com/@ZHIROBA-ZZ/videos) в формате **MP3** (192 kbps).
 
-## Плейлисты (последовательное воспроизведение)
+## Сборники по категориям (до 30 МБ, прямые `.mp3`)
+
+- **Смешарики** (5 треков, 19.79 MiB): `https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/smeshariki.mp3`
+- **Рок / Классика** (6 треков, 26.59 MiB): `https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/rock-classics.mp3`
+- **Рэп / Мемы / Мультфильмы** (7 треков, 26.11 MiB): `https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/rap-memes.mp3`
+
+## Плейлисты
 
 - **Веб-плеер (GitHub Pages):** https://1cascade.github.io/zhiroba-covers/
-- **M3U8 (MP3, для VLC / mpv / AIMP):** `https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/playlist.m3u8`
+- **M3U8 (для VLC / mpv / AIMP):** `https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/playlist.m3u8`
 - **JSON:** `https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/playlist.json`
 
 ## Треки по категориям
