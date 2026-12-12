@@ -227,6 +227,7 @@
     const REPO = 'zhiroba-covers';
     const BRANCH = 'main';
     const WORKFLOW = 'import-audio.yml';
+    const PROXY_URL = ''; // Вставьте URL вашего Cloudflare Worker (https://...workers.dev)
     const BASE_RAW = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}`;
     const LS_KEY = 'zhiroba_custom_cards_v1';
     const LS_TOKEN = 'zhiroba_gh_pat_v1';
@@ -422,6 +423,47 @@
       const filename = document.getElementById('impName').value.trim();
       const format = document.getElementById('impFmt').value;
       const token = (localStorage.getItem(LS_TOKEN) || document.getElementById('ghToken').value).trim();
+
+      if (PROXY_URL) {
+        const btn = document.getElementById('impBtn');
+        btn.disabled = true;
+        setImpStatus('⏳ Запускаю скачивание через сервер...', false);
+        try {
+          const startedAt = Date.now() - 5000;
+          const res = await fetch(PROXY_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ url, filename, format }),
+          });
+          if (!res.ok) throw new Error(`Ошибка сервера (${res.status}): ${await res.text()}`);
+          setImpStatus('⏳ Воркфлоу запущен, скачиваю и конвертирую трек...', false);
+          for (let attempt = 0; attempt < 30; attempt++) {
+            await new Promise(r => setTimeout(r, 4000));
+            const runsRes = await fetch(`${PROXY_URL.replace(/\/$/, '')}/status?t=${Date.now()}`);
+            if (!runsRes.ok) continue;
+            const runsData = await runsRes.json();
+            const run = (runsData.workflow_runs || []).find(r => new Date(r.created_at).getTime() >= startedAt);
+            if (!run) continue;
+            if (run.status === 'completed') {
+              if (run.conclusion === 'success') {
+                await syncGitHub(true);
+                setImpStatus('✓ Готово! Трек скачан в custom/ и добавлен карточкой ниже.', false);
+                document.getElementById('importForm').reset();
+              } else {
+                setImpStatus(`✕ Ошибка импорта (${run.conclusion}).`, true);
+              }
+              break;
+            } else {
+              setImpStatus(`⏳ В процессе (${run.status})...`, false);
+            }
+          }
+        } catch (err) {
+          setImpStatus(err.message || 'Ошибка при импорте', true);
+        } finally {
+          btn.disabled = false;
+        }
+        return;
+      }
 
       if (!token) {
         try { await navigator.clipboard.writeText(url); } catch {}
