@@ -11,7 +11,6 @@
     .controls { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; margin: .75rem 0; }
     button, select { background: #1f2937; color: #f3f4f6; border: 1px solid #374151; border-radius: 6px; padding: 6px 12px; cursor: pointer; font-size: .9rem; }
     button:hover { background: #374151; }
-    button.active { background: #16a34a; border-color: #16a34a; }
     audio { width: 100%; margin: .75rem 0; }
     #now { font-weight: 600; color: #4ade80; min-height: 1.4em; }
     ol { list-style: none; padding: 0; margin: 1rem 0; }
@@ -28,7 +27,6 @@
   <div class="controls">
     <button id="prev">⏮ Пред.</button>
     <button id="next">⏭ След.</button>
-    <button id="fmt">Формат: MP3</button>
     <select id="cat"><option value="all">Все категории</option></select>
   </div>
   <ol id="list"></ol>
@@ -37,8 +35,7 @@
     const listEl = document.getElementById('list');
     const nowEl = document.getElementById('now');
     const catSel = document.getElementById('cat');
-    const fmtBtn = document.getElementById('fmt');
-    let allTracks = [], viewTracks = [], idx = 0, format = 'mp3_rel';
+    let allTracks = [], viewTracks = [], idx = 0;
 
     function fmtTime(sec) {
       if (!sec || sec < 0) return '';
@@ -62,7 +59,7 @@
       idx = (i + viewTracks.length) % viewTracks.length;
       const t = viewTracks[idx];
       nowEl.textContent = `${String(t.index).padStart(2,'0')}. ${t.title}`;
-      player.src = t[format];
+      player.src = t.mp3_rel;
       player.play().catch(() => {});
       render();
     }
@@ -70,11 +67,6 @@
     player.addEventListener('ended', () => play(idx + 1));
     document.getElementById('prev').onclick = () => play(idx - 1);
     document.getElementById('next').onclick = () => play(idx + 1);
-    fmtBtn.onclick = () => {
-      format = format === 'mp3_rel' ? 'ogg_rel' : 'mp3_rel';
-      fmtBtn.textContent = format === 'mp3_rel' ? 'Формат: MP3' : 'Формат: OGG';
-      if (viewTracks.length) play(idx);
-    };
     catSel.onchange = () => {
       const v = catSel.value;
       viewTracks = v === 'all' ? allTracks : allTracks.filter(t => t.category === v);
