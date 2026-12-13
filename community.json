@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:08:20Z",
+  "updatedAt": "2026-12-13T21:11:37Z",
   "tracks": [
+    {
+      "id": "fp_mellsher-x",
+      "title": "Mellsher - X",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mellsher-x.mp3",
+      "path": "custom/mellsher-x.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 154,
+      "sizeBytes": 3697388,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-13T21:11:37Z"
+    },
     {
       "id": "fp_boga-bolshe-net",
       "title": "BOOKER — Бога больше нет",
