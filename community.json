@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:11:37Z",
+  "updatedAt": "2026-12-13T21:20:51.313Z",
   "tracks": [
+    {
+      "id": "fp_mia-boyka-eksponat",
+      "title": "MIA BOYKA - Экспонат",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mia-boyka-eksponat.mp3",
+      "path": "custom/mia-boyka-eksponat.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4052118,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:20:51.092Z"
+    },
     {
       "id": "fp_mellsher-x",
       "title": "Mellsher - X",
