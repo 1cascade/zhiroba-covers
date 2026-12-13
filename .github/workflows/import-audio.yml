@@ -42,6 +42,7 @@ jobs:
           INPUT_URL: ${{ inputs.url }}
           INPUT_NAME: ${{ inputs.filename }}
           INPUT_FMT: ${{ inputs.format }}
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
           python3 - << 'PY'
           import os, pathlib, re, subprocess
@@ -68,14 +69,21 @@ jobs:
           tmp_dir = pathlib.Path('/tmp/dl')
           tmp_dir.mkdir(parents=True, exist_ok=True)
 
+          cookie_args = []
+          yt_cookies = os.environ.get('YT_COOKIES', '').strip()
+          if yt_cookies:
+              ck_path = tmp_dir / 'cookies.txt'
+              ck_path.write_text(yt_cookies + '\n', encoding='utf-8')
+              cookie_args = ['--cookies', str(ck_path)]
+
           title = custom_name
           if not title:
-              res = subprocess.run(['yt-dlp', '--no-playlist', '--js-runtimes', 'node', '--extractor-args', 'youtube:player_client=android_vr,web', '--get-title', url], capture_output=True, text=True)
+              res = subprocess.run(['yt-dlp', '--no-playlist', *cookie_args, '--js-runtimes', 'node', '--extractor-args', 'youtube:player_client=android_vr,web', '--get-title', url], capture_output=True, text=True)
               title = (res.stdout.strip().splitlines() or ['track'])[0]
 
           slug = slugify(title)
           raw_tmpl = str(tmp_dir / 'src.%(ext)s')
-          subprocess.run(['yt-dlp', '--no-playlist', '--js-runtimes', 'node', '--extractor-args', 'youtube:player_client=android_vr,web', '-f', 'bestaudio', '-o', raw_tmpl, url], check=True)
+          subprocess.run(['yt-dlp', '--no-playlist', *cookie_args, '--js-runtimes', 'node', '--extractor-args', 'youtube:player_client=android_vr,web', '-f', 'bestaudio', '-o', raw_tmpl, url], check=True)
 
           src = next(tmp_dir.glob('src.*'))
           out_dir = pathlib.Path('custom')
