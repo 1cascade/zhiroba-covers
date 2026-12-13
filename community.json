@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:22:03.062Z",
+  "updatedAt": "2026-12-13T21:22:22.757Z",
   "tracks": [
+    {
+      "id": "fp_batko-nash-bandera",
+      "title": "Батько наш - Бандера",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/batko-nash-bandera.mp3",
+      "path": "custom/batko-nash-bandera.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5928378,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:22:22.535Z"
+    },
     {
       "id": "fp_villian-madk1d-dinastiya",
       "title": "VILLIAN & madk1d - Династия",
