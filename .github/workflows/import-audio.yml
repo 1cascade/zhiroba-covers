@@ -70,12 +70,12 @@ jobs:
 
           title = custom_name
           if not title:
-              res = subprocess.run(['yt-dlp', '--no-playlist', '--get-title', url], capture_output=True, text=True)
+              res = subprocess.run(['yt-dlp', '--no-playlist', '--js-runtimes', 'node', '--extractor-args', 'youtube:player_client=android_vr,web', '--get-title', url], capture_output=True, text=True)
               title = (res.stdout.strip().splitlines() or ['track'])[0]
 
           slug = slugify(title)
           raw_tmpl = str(tmp_dir / 'src.%(ext)s')
-          subprocess.run(['yt-dlp', '--no-playlist', '-f', 'bestaudio', '-o', raw_tmpl, url], check=True)
+          subprocess.run(['yt-dlp', '--no-playlist', '--js-runtimes', 'node', '--extractor-args', 'youtube:player_client=android_vr,web', '-f', 'bestaudio', '-o', raw_tmpl, url], check=True)
 
           src = next(tmp_dir.glob('src.*'))
           out_dir = pathlib.Path('custom')
