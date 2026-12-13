@@ -26,18 +26,19 @@ export default {
 
     // GET /status -> return latest workflow runs
     if (request.method === 'GET' && urlObj.pathname === '/status') {
+      const tok = String(env.GH_TOKEN || '').trim();
       const res = await fetch(
         `https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW}/runs?per_page=3`,
         {
           headers: {
-            'Authorization': `Bearer ${env.GH_TOKEN}`,
+            'Authorization': `Bearer ${tok}`,
             'Accept': 'application/vnd.github+json',
             'User-Agent': 'zhiroba-covers-worker',
           },
         }
       );
       const data = await res.text();
-      return new Response(data, { status: res.status, headers });
+      return new Response(data, { status: res.status, headers: { ...headers, 'X-Token-Present': String(Boolean(tok)), 'X-Token-Len': String(tok.length), 'X-Token-Prefix': tok.slice(0, 4) } });
     }
 
     // POST / -> trigger workflow_dispatch
@@ -62,7 +63,7 @@ export default {
         {
           method: 'POST',
           headers: {
-            'Authorization': `Bearer ${env.GH_TOKEN}`,
+            'Authorization': `Bearer ${tok}`,
             'Accept': 'application/vnd.github+json',
             'User-Agent': 'zhiroba-covers-worker',
             'Content-Type': 'application/json',
