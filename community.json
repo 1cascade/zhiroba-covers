@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:44:04.515Z",
+  "updatedAt": "2026-12-13T21:44:42.523Z",
   "tracks": [
+    {
+      "id": "fp_mxmdgdle_petlya",
+      "title": "Петля",
+      "url": "https://youtu.be/cXpNZGDxMEc?si=6_jrslmb23ROTKoJ",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:44:42.194Z"
+    },
     {
       "id": "fp_mxmdfkc0_posvyashchenie",
       "title": "Посвящение",
