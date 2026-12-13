@@ -3,18 +3,6 @@
   "updatedAt": "2026-12-13T21:08:20Z",
   "tracks": [
     {
-      "id": "fp_qa-yt-cookies-test",
-      "title": "qa-yt-cookies-test",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/qa-yt-cookies-test.mp3",
-      "path": "custom/qa-yt-cookies-test.mp3",
-      "format": "MP3",
-      "sourceType": "youtube",
-      "duration": 19,
-      "sizeBytes": 457388,
-      "addedBy": "QA",
-      "addedAt": "2026-12-13T21:08:20Z"
-    },
-    {
       "id": "fp_boga-bolshe-net",
       "title": "BOOKER — Бога больше нет",
       "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/boga-bolshe-net.mp3",
