@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:44:42.523Z",
+  "updatedAt": "2026-12-13T21:45:50.971Z",
   "tracks": [
+    {
+      "id": "fp_mxmdhuii_nezhegol-ukraina",
+      "title": "Нежеголь-Украина",
+      "url": "https://youtu.be/sSQW08XQUik?si=plRgjyhJxZqVTiLZ",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:45:50.778Z"
+    },
     {
       "id": "fp_mxmdgdle_petlya",
       "title": "Петля",
