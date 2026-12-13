@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:22:43.012Z",
+  "updatedAt": "2026-12-13T21:22:59.063Z",
   "tracks": [
+    {
+      "id": "fp_marsh-britanskikh-grenaderov",
+      "title": "Марш британских гренадеров",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/marsh-britanskikh-grenaderov.mp3",
+      "path": "custom/marsh-britanskikh-grenaderov.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3644442,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:22:58.851Z"
+    },
     {
       "id": "fp_vova-ibash-ikh-blyat",
       "title": "Вова ибашь их блять",
