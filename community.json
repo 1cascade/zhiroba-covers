@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:30:23Z",
+  "updatedAt": "2026-12-13T21:40:45.934Z",
   "tracks": [
+    {
+      "id": "fp_nord-division-labuda",
+      "title": "Nord Division - ЛАБУДА",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nord-division-labuda.mp3",
+      "path": "custom/nord-division-labuda.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 12744549,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:40:45.575Z"
+    },
     {
       "id": "fp_edu-na-fronta",
       "title": "Еду на фронта",
