@@ -77,6 +77,46 @@ function sourceBadgeLabel(sourceType: TrackItem['sourceType']): string {
   }
 }
 
+function formatDisplayUrl(url: string): string {
+  try {
+    const u = new URL(url);
+    if (u.hostname === 'raw.githubusercontent.com') {
+      const parts = u.pathname.split('/').filter(Boolean);
+      // /owner/repo/branch/... -> show ".../custom/file.mp3" or ".../smeshariki.mp3"
+      const tail = parts.slice(3).join('/');
+      if (tail) return `raw.github/…/${tail}`;
+    }
+    const clean = `${u.hostname}${u.pathname}`;
+    return clean.length > 46 ? `${u.hostname}/…/${u.pathname.split('/').filter(Boolean).slice(-1)[0] || ''}` : clean;
+  } catch {
+    return url;
+  }
+}
+
+function copyToClipboard(text: string): Promise<boolean> {
+  if (navigator.clipboard && window.isSecureContext) {
+    return navigator.clipboard.writeText(text).then(() => true).catch(() => legacyCopy(text));
+  }
+  return Promise.resolve(legacyCopy(text));
+}
+
+function legacyCopy(text: string): boolean {
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(ta);
+    return ok;
+  } catch {
+    return false;
+  }
+}
+
 function formatShortDate(iso?: string): string {
   if (!iso) return '';
   const d = new Date(iso);
@@ -240,9 +280,11 @@ export default function AudioDeck() {
   };
 
   const copyUrl = (url: string) => {
-    navigator.clipboard.writeText(url).then(() => {
-      setCopiedUrl(url);
-      setTimeout(() => setCopiedUrl((cur) => (cur === url ? '' : cur)), 1500);
+    copyToClipboard(url).then((ok) => {
+      if (ok) {
+        setCopiedUrl(url);
+        setTimeout(() => setCopiedUrl((cur) => (cur === url ? '' : cur)), 1500);
+      }
     });
   };
 
@@ -392,13 +434,15 @@ export default function AudioDeck() {
         }),
       });
 
-      const data = await res.json();
-      if (!res.ok) throw new Error(data.error || `Ошибка ${res.status}`);
+      const rawResp = await res.text();
+      let data: { error?: string; url?: string; track?: TrackItem } = {};
+      try { data = JSON.parse(rawResp); } catch {}
+      if (!res.ok) throw new Error(data.error || `Ошибка загрузки (${res.status})`);
 
       const newTrack: TrackItem = data.track || {
         id: `fp_${Date.now().toString(36)}`,
         title: upTitle.trim() || upFile.name.replace(/\.[^.]+$/, ''),
-        url: data.url,
+        url: data.url || '',
         format: ext.toUpperCase(),
         sourceType: 'upload',
         sizeBytes: upFile.size,
@@ -687,7 +731,7 @@ export default function AudioDeck() {
                     title={mix.url}
                     className="font-mono-num truncate rounded-md border border-[var(--color-border)] bg-[var(--color-surface-inset)] px-2.5 py-1.5 text-[11px] text-[var(--color-muted)]"
                   >
-                    {mix.url}
+                    {formatDisplayUrl(mix.url)}
                   </div>
                   <div className="flex items-center gap-2">
                     <button
@@ -898,7 +942,7 @@ export default function AudioDeck() {
                       title={track.url}
                       className="font-mono-num truncate rounded-md border border-[var(--color-border)] bg-[var(--color-surface-inset)] px-2 py-1 text-[10.5px] text-[var(--color-muted)]"
                     >
-                      {track.url}
+                      {formatDisplayUrl(track.url)}
                     </div>
                     <div className="flex items-center gap-2">
                       <button
@@ -950,7 +994,7 @@ export default function AudioDeck() {
             if (e.target === e.currentTarget) setModalOpen(false);
           }}
         >
-          <div className="w-full max-w-lg rounded-2xl border border-[var(--color-border-strong)] bg-[var(--color-surface)] p-5 shadow-2xl">
+          <div className="max-h-[90dvh] w-full max-w-lg overflow-y-auto rounded-2xl border border-[var(--color-border-strong)] bg-[var(--color-surface)] p-4 shadow-2xl sm:p-5">
             <div className="flex items-center justify-between gap-3 border-b border-[var(--color-border)] pb-3.5">
               <div>
                 <h2 id="add-modal-title" className="font-display text-base font-bold text-[var(--color-ink)]">
@@ -970,25 +1014,27 @@ export default function AudioDeck() {
               </button>
             </div>
 
-            <div className="mt-4 grid grid-cols-3 gap-1.5 rounded-xl bg-[var(--color-surface-inset)] p-1">
+            <div role="tablist" aria-label="Способ добавления трека" className="mt-4 grid grid-cols-3 gap-1.5 rounded-xl bg-[var(--color-surface-inset)] p-1">
               {(
                 [
-                  { id: 'import', label: 'YouTube / SC', Icon: Globe },
+                  { id: 'import', label: 'YT / SC', Icon: Globe },
                   { id: 'upload', label: 'MP3 / OGG', Icon: Upload },
-                  { id: 'link', label: 'Прямая ссылка', Icon: Link2 },
+                  { id: 'link', label: 'Прямой URL', Icon: Link2 },
                 ] as const
               ).map(({ id, label, Icon }) => (
                 <button
                   key={id}
+                  role="tab"
+                  aria-selected={addMode === id}
                   type="button"
                   onClick={() => setAddMode(id)}
-                  className={`flex items-center justify-center gap-1.5 rounded-lg py-2 text-xs font-semibold transition-colors ${
+                  className={`flex items-center justify-center gap-1.5 whitespace-nowrap rounded-lg px-2 py-2 text-[11px] font-semibold transition-colors sm:text-xs ${
                     addMode === id
                       ? 'bg-[var(--color-accent)] text-[var(--color-accent-ink)]'
                       : 'text-[var(--color-muted)] hover:text-[var(--color-ink)]'
                   }`}
                 >
-                  <Icon className="h-3.5 w-3.5" />
+                  <Icon className="h-3.5 w-3.5 shrink-0" />
                   <span>{label}</span>
                 </button>
               ))}
@@ -1005,7 +1051,7 @@ export default function AudioDeck() {
                     required
                     value={impUrl}
                     onChange={(e) => setImpUrl(e.target.value)}
-                    placeholder="https://www.youtube.com/watch?v=... или https://soundcloud.com/..."
+                    placeholder="https://youtube.com/watch?v=... или soundcloud.com/..."
                     className="w-full rounded-lg border border-[var(--color-border-strong)] bg-[var(--color-surface-inset)] px-3 py-2 text-sm text-[var(--color-ink)] focus:border-[var(--color-accent)] focus:outline-none"
                   />
                 </div>
@@ -1018,7 +1064,7 @@ export default function AudioDeck() {
                       type="text"
                       value={impName}
                       onChange={(e) => setImpName(e.target.value)}
-                      placeholder="Определится само, если оставить пустым"
+                      placeholder="Автоматически, если пусто"
                       className="w-full rounded-lg border border-[var(--color-border-strong)] bg-[var(--color-surface-inset)] px-3 py-2 text-sm text-[var(--color-ink)] focus:border-[var(--color-accent)] focus:outline-none"
                     />
                   </div>
@@ -1035,7 +1081,7 @@ export default function AudioDeck() {
                   </div>
                 </div>
                 <p className="text-[11px] leading-relaxed text-[var(--color-muted)]">
-                  Используется 4-уровневый загрузчик (yt-dlp + Cobalt + Piped/Invidious) и автосжатие до &lt; 30 МБ.
+                  Загрузчик использует yt-dlp + PO-токен (bgutil) и автосжатие до &lt; 30 МБ.
                   После импорта трек сам появится в «Треки игроков».
                 </p>
                 <button
@@ -1204,7 +1250,7 @@ export default function AudioDeck() {
             if (e.target === e.currentTarget) setShareOpen(false);
           }}
         >
-          <div className="w-full max-w-md space-y-4 rounded-2xl border border-[var(--color-border-strong)] bg-[var(--color-surface)] p-5 shadow-2xl">
+          <div className="max-h-[90dvh] w-full max-w-md space-y-4 overflow-y-auto rounded-2xl border border-[var(--color-border-strong)] bg-[var(--color-surface)] p-5 shadow-2xl">
             <div className="flex items-center justify-between">
               <h2 id="share-modal-title" className="font-display text-base font-bold text-[var(--color-ink)]">
                 Перенос «★ Моих сохранённых»

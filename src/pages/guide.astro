@@ -38,8 +38,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
       <section class="rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4">
         <h2 class="font-display text-sm font-bold text-[var(--color-ink)]">3. Импорт с YouTube / SoundCloud</h2>
         <p class="mt-2 text-xs leading-relaxed text-[var(--color-muted)]">
-          Сервер пробует 4 способа подряд (yt-dlp + Cobalt + Piped/Invidious) и сам сжимает трек до &lt; 30 МБ.
-          Если трек защищён DRM (SoundCloud Go+) — скачайте обычный MP3 и закиньте его через вкладку
+          Сервер использует <strong>yt-dlp + PO-токен (bgutil)</strong> и сам сжимает трек до &lt; 30 МБ.
+          Если трек защищён DRM (SoundCloud Go+) или YouTube заблокировал IP — загрузите обычный MP3 через вкладку
           <strong>MP3 / OGG</strong> за 3 секунды.
         </p>
       </section>

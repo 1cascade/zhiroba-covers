@@ -3,6 +3,30 @@ import { Check, Copy, Pause, Play, SkipBack, SkipForward, Volume2, VolumeX } fro
 import { formatDuration, type TrackItem } from '../../data/catalog';
 import { broadcastPlayerState, onPlayRequest } from '../../lib/playerBus';
 
+function copyToClipboard(text: string): Promise<boolean> {
+  if (navigator.clipboard && window.isSecureContext) {
+    return navigator.clipboard.writeText(text).then(() => true).catch(() => legacyCopy(text));
+  }
+  return Promise.resolve(legacyCopy(text));
+}
+
+function legacyCopy(text: string): boolean {
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    const ok = document.execCommand('copy');
+    document.body.removeChild(ta);
+    return ok;
+  } catch {
+    return false;
+  }
+}
+
 export default function PlayerDock() {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [current, setCurrent] = useState<TrackItem | null>(null);
@@ -93,6 +117,37 @@ export default function PlayerDock() {
     });
   }, [current, isPlaying, muted, volume]);
 
+  // Global keyboard shortcuts (strictly ignoring inputs/textareas/selects)
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+      if (!current || !audioRef.current) return;
+      if (e.code === 'Space') {
+        e.preventDefault();
+        if (isPlaying) {
+          audioRef.current.pause();
+        } else {
+          audioRef.current.play().catch(() => {});
+        }
+      } else if (e.code === 'ArrowRight' && current.sourceType !== 'radio') {
+        audioRef.current.currentTime = Math.min(duration || 0, audioRef.current.currentTime + 5);
+      } else if (e.code === 'ArrowLeft' && current.sourceType !== 'radio') {
+        audioRef.current.currentTime = Math.max(0, audioRef.current.currentTime - 5);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [current, isPlaying, duration]);
+
   const stepQueue = (delta: number) => {
     if (!current || queue.length < 2) return;
     const idx = queue.findIndex((t) => t.url === current.url);
@@ -113,9 +168,11 @@ export default function PlayerDock() {
 
   const copyCurrent = () => {
     if (!current) return;
-    navigator.clipboard.writeText(current.url).then(() => {
-      setCopied(true);
-      setTimeout(() => setCopied(false), 1400);
+    copyToClipboard(current.url).then((ok) => {
+      if (ok) {
+        setCopied(true);
+        setTimeout(() => setCopied(false), 1400);
+      }
     });
   };
 
@@ -124,7 +181,7 @@ export default function PlayerDock() {
   return (
     <aside
       aria-label="Аудиоплеер"
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--color-border-strong)] bg-[var(--color-surface-inset)]/95 backdrop-blur-md"
+      className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--color-border-strong)] bg-[var(--color-surface-inset)]/95 backdrop-blur-md pb-[env(safe-area-inset-bottom)]"
     >
       <audio
         ref={audioRef}
@@ -133,6 +190,12 @@ export default function PlayerDock() {
         onLoadedMetadata={(e) => {
           const d = e.currentTarget.duration;
           if (Number.isFinite(d) && d > 0) setDuration(d);
+        }}
+        onError={() => {
+          setIsPlaying(false);
+          if (current) {
+            setPlayNote('Поток недоступен в браузере (404 / CORS) — проверьте ссылку напрямую.');
+          }
         }}
         onEnded={() => {
           if (queue.length > 1) {
@@ -152,6 +215,7 @@ export default function PlayerDock() {
             <button
               type="button"
               onClick={() => setPlayNote('')}
+              aria-label="Скрыть уведомление"
               className="text-[var(--color-muted)] hover:text-[var(--color-ink)]"
             >
               ✕
@@ -159,9 +223,9 @@ export default function PlayerDock() {
           </div>
         )}
 
-        <div className="grid grid-cols-[1fr_auto] items-center gap-3 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1.5fr)_auto]">
+        <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 md:grid-cols-[minmax(0,1.2fr)_minmax(0,1.5fr)_auto]">
           {/* Active track info */}
-          <div className="flex min-w-0 items-center gap-3">
+          <div className="flex min-w-0 items-center gap-2.5">
             <span
               className={`h-2.5 w-2.5 shrink-0 rounded-full ${
                 isPlaying
@@ -172,20 +236,20 @@ export default function PlayerDock() {
             />
             <div className="min-w-0">
               <div className="truncate text-sm font-semibold text-[var(--color-ink)]">
-                {current ? current.title : 'Дека в режиме ожидания'}
+                {current ? current.title : 'Дека готова'}
               </div>
               <div className="font-mono-num truncate text-[11px] text-[var(--color-muted)]">
                 {current
                   ? `${current.format}${current.addedBy ? ` · @${current.addedBy}` : ''}${
                       isLive ? ' · LIVE' : ''
                     }`
-                  : 'Нажмите ▶ на любой карточке для предпрослушивания'}
+                  : 'Нажмите ▶ на карточке'}
               </div>
             </div>
           </div>
 
           {/* Transport + scrubber */}
-          <div className="flex items-center gap-2 md:flex-col md:gap-1">
+          <div className="flex items-center gap-1.5 md:flex-col md:gap-1">
             <div className="flex items-center gap-1.5">
               <button
                 type="button"
@@ -234,7 +298,7 @@ export default function PlayerDock() {
                     setCurrentTime(val);
                     if (audioRef.current) audioRef.current.currentTime = val;
                   }}
-                  className="deck-slider flex-1"
+                  className="deck-slider touch-none flex-1"
                 />
                 <span className="font-mono-num w-9 text-[10px] text-[var(--color-muted)]">
                   {formatDuration(duration) || '0:00'}
@@ -265,7 +329,7 @@ export default function PlayerDock() {
                   setMuted(false);
                   setVolume(Number(e.target.value));
                 }}
-                className="deck-slider w-20"
+                className="deck-slider touch-none w-20"
               />
             </div>
 
