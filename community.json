@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:25:25.647Z",
+  "updatedAt": "2026-12-13T21:26:09.663Z",
   "tracks": [
+    {
+      "id": "fp_north-pole-cynnmixx",
+      "title": "North Pole (Cynnmixx)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/north-pole-cynnmixx.m4a",
+      "path": "custom/north-pole-cynnmixx.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1685022,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-13T21:26:09.439Z"
+    },
     {
       "id": "fp_mr-popular-slowed",
       "title": "mr popular (slowed)",
