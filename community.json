@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:26:24.929Z",
+  "updatedAt": "2026-12-13T21:27:05.438Z",
   "tracks": [
+    {
+      "id": "fp_gimn-ukrainy",
+      "title": "Гимн Украины.",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gimn-ukrainy.mp3",
+      "path": "custom/gimn-ukrainy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1596186,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-13T21:27:04.910Z"
+    },
     {
       "id": "fp_fever",
       "title": "FEVER",
