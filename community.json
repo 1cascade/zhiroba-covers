@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:22:22.757Z",
+  "updatedAt": "2026-12-13T21:22:43.012Z",
   "tracks": [
+    {
+      "id": "fp_vova-ibash-ikh-blyat",
+      "title": "Вова ибашь их блять",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vova-ibash-ikh-blyat.mp3",
+      "path": "custom/vova-ibash-ikh-blyat.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3706509,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:22:42.790Z"
+    },
     {
       "id": "fp_batko-nash-bandera",
       "title": "Батько наш - Бандера",
