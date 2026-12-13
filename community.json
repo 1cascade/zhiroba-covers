@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:21:30.530Z",
+  "updatedAt": "2026-12-13T21:22:03.062Z",
   "tracks": [
+    {
+      "id": "fp_villian-madk1d-dinastiya",
+      "title": "VILLIAN & madk1d - Династия",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/villian-madk1d-dinastiya.mp3",
+      "path": "custom/villian-madk1d-dinastiya.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6058914,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:22:02.799Z"
+    },
     {
       "id": "fp_aigel-pyyala",
       "title": "АИГЕЛ - Пыяла",
