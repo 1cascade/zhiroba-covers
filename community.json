@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:20:51.313Z",
+  "updatedAt": "2026-12-13T21:21:12.861Z",
   "tracks": [
+    {
+      "id": "fp_molchat-doma-sudno",
+      "title": "Молчат Дома - Судно",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/molchat-doma-sudno.mp3",
+      "path": "custom/molchat-doma-sudno.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5744139,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:21:12.640Z"
+    },
     {
       "id": "fp_mia-boyka-eksponat",
       "title": "MIA BOYKA - Экспонат",
