@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:22:59.063Z",
+  "updatedAt": "2026-12-13T21:23:20.903Z",
   "tracks": [
+    {
+      "id": "fp_i-love-u-so-much",
+      "title": "i love u so much",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/i-love-u-so-much.m4a",
+      "path": "custom/i-love-u-so-much.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1562739,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:23:20.696Z"
+    },
     {
       "id": "fp_marsh-britanskikh-grenaderov",
       "title": "Марш британских гренадеров",
