@@ -1,4 +1,4 @@
-# ZHIROBA Covers
+# FrontPoleMC Audio Deck
 
 Все **18** каверов с канала [@ZHIROBA-ZZ](https://www.youtube.com/@ZHIROBA-ZZ/videos) в формате **MP3** (192 kbps).
 

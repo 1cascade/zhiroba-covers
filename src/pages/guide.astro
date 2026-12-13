@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout title="Гайд по бумбоксу — FrontPoleMC Audio Deck">
+  <article class="mx-auto max-w-3xl space-y-6">
+    <div class="space-y-2 border-b border-[var(--color-border)] pb-5">
+      <span class="font-mono-num text-xs text-[var(--color-accent)]">FRONTPOLEMC // MANUAL</span>
+      <h1 class="font-display text-2xl font-bold tracking-tight text-[var(--color-ink)] sm:text-3xl">
+        Как пользоваться аудио-декой на сервере
+      </h1>
+      <p class="text-sm text-[var(--color-muted)]">
+        Краткая шпаргалка по форматам, лимиту 30 МБ и сохранению треков других игроков.
+      </p>
+    </div>
+
+    <div class="grid gap-4 sm:grid-cols-2">
+      <section class="rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4">
+        <h2 class="font-display text-sm font-bold text-[var(--color-ink)]">1. Прямая ссылка для бумбокса</h2>
+        <p class="mt-2 text-xs leading-relaxed text-[var(--color-muted)]">
+          Нажмите <strong>Копировать ссылку</strong> на любой карточке и вставьте URL в игровой бумбокс.
+          Все треки и 3 сборника оканчиваются на <code class="font-mono-num text-[var(--color-ink)]">.mp3</code> или
+          <code class="font-mono-num text-[var(--color-ink)]">.ogg</code> и укладываются в лимит <strong>30 МБ</strong>.
+        </p>
+      </section>
+
+      <section class="rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4">
+        <h2 class="font-display text-sm font-bold text-[var(--color-ink)]">2. Общие треки и «★ Мои»</h2>
+        <p class="mt-2 text-xs leading-relaxed text-[var(--color-muted)]">
+          Всё, что загружают игроки через <strong>+ Добавить трек</strong>, записывается в общую базу
+          <code class="font-mono-num text-[var(--color-ink)]">community.json</code> и остаётся навсегда.
+          Звёздочка <span class="text-[var(--color-accent)]">★</span> закрепляет чужой трек в вашей личной вкладке
+          <strong>Мои сохранённые</strong> (не пропадает после F5 и закрытия браузера).
+        </p>
+      </section>
+
+      <section class="rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4">
+        <h2 class="font-display text-sm font-bold text-[var(--color-ink)]">3. Импорт с YouTube / SoundCloud</h2>
+        <p class="mt-2 text-xs leading-relaxed text-[var(--color-muted)]">
+          Сервер пробует 4 способа подряд (yt-dlp + Cobalt + Piped/Invidious) и сам сжимает трек до &lt; 30 МБ.
+          Если трек защищён DRM (SoundCloud Go+) — скачайте обычный MP3 и закиньте его через вкладку
+          <strong>MP3 / OGG</strong> за 3 секунды.
+        </p>
+      </section>
+
+      <section class="rounded-xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4">
+        <h2 class="font-display text-sm font-bold text-[var(--color-ink)]">4. Радиостанции в браузере и в игре</h2>
+        <p class="mt-2 text-xs leading-relaxed text-[var(--color-muted)]">
+          Часть радиостанций (например, Питер FM и Шансон) отдаётся по <code class="font-mono-num">http://</code>.
+          Браузер блокирует HTTP-звук на HTTPS-странице, но <strong>в самой игре и VLC</strong> скопированная ссылка
+          работает без проблем.
+        </p>
+      </section>
+    </div>
+
+    <div>
+      <a
+        href={`${base}/`}
+        class="inline-flex items-center gap-2 rounded-lg bg-[var(--color-accent)] px-4 py-2 text-xs font-semibold text-[var(--color-accent-ink)] hover:bg-[var(--color-accent-hover)]"
+      >
+        ← Вернуться на аудио-деку
+      </a>
+    </div>
+  </article>
+</BaseLayout>

@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Unbounded", system-ui, sans-serif;
+  --font-sans: "Golos Text", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* 60% deep warm studio charcoal */
+  --color-bg: oklch(0.145 0.008 65);
+  /* 30% elevated deck surfaces */
+  --color-surface: oklch(0.195 0.01 65);
+  --color-surface-raised: oklch(0.245 0.012 65);
+  --color-surface-inset: oklch(0.115 0.007 65);
+  /* Crisp 1px instrument lines */
+  --color-border: oklch(1 0 0 / 0.09);
+  --color-border-strong: oklch(1 0 0 / 0.17);
+  /* Typography ink */
+  --color-ink: oklch(0.955 0.007 85);
+  --color-muted: oklch(0.67 0.012 75);
+  /* 10% warm studio amber accent + lime active LED */
+  --color-accent: oklch(0.75 0.175 52);
+  --color-accent-hover: oklch(0.81 0.165 55);
+  --color-accent-ink: oklch(0.14 0.015 52);
+  --color-signal: oklch(0.83 0.185 135);
+  --color-danger: oklch(0.66 0.2 25);
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-image:
+      radial-gradient(ellipse 80% 45% at 50% -10%, oklch(0.75 0.175 52 / 0.07), transparent 70%),
+      linear-gradient(to right, oklch(1 0 0 / 0.02) 1px, transparent 1px),
+      linear-gradient(to bottom, oklch(1 0 0 / 0.02) 1px, transparent 1px);
+    background-size: 100% 100%, 40px 40px, 40px 40px;
+  }
+
+  ::selection {
+    background: oklch(0.75 0.175 52 / 0.35);
+    color: var(--color-ink);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Zero-JS card entry transition */
+@media (prefers-reduced-motion: no-preference) {
+  .deck-card {
+    transition: border-color 150ms ease-out, background-color 150ms ease-out, transform 150ms ease-out, opacity 220ms ease-out;
+  }
+  .deck-card-enter {
+    opacity: 1;
+    transform: translateY(0);
+    @starting-style {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  }
+  @keyframes led-pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+  .led-live {
+    animation: led-pulse 1.8s ease-in-out infinite;
+  }
+}
+
+/* Custom studio deck range inputs */
+input[type="range"].deck-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+input[type="range"].deck-slider::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+  background: oklch(1 0 0 / 0.14);
+}
+input[type="range"].deck-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  margin-top: -4px;
+  border-radius: 999px;
+  background: var(--color-accent);
+  border: 2px solid var(--color-bg);
+}
+input[type="range"].deck-slider::-moz-range-track {
+  height: 4px;
+  border-radius: 999px;
+  background: oklch(1 0 0 / 0.14);
+}
+input[type="range"].deck-slider::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--color-accent);
+  border: 2px solid var(--color-bg);
+}

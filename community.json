@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-13T19:49:37Z",
+  "tracks": [
+    {
+      "id": "fp_boga-bolshe-net",
+      "title": "BOOKER — Бога больше нет",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/boga-bolshe-net.mp3",
+      "path": "custom/boga-bolshe-net.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 165,
+      "sizeBytes": 3966381,
+      "addedBy": "FrontPoleMC",
+      "addedAt": "2026-12-13T19:48:35Z"
+    },
+    {
+      "id": "fp_bushido-zho-vodila-74549801",
+      "title": "BUSHIDO ZHO — Водила",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bushido-zho-vodila-74549801.mp3",
+      "path": "custom/bushido-zho-vodila-74549801.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 110,
+      "sizeBytes": 4524870,
+      "addedBy": "FrontPoleMC",
+      "addedAt": "2026-12-13T19:48:35Z"
+    },
+    {
+      "id": "fp_edo-hunnidz-men-azapyn-80405463",
+      "title": "Edo Hunnidz — Men Azapyn",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/edo-hunnidz-men-azapyn-80405463.mp3",
+      "path": "custom/edo-hunnidz-men-azapyn-80405463.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 96,
+      "sizeBytes": 3876615,
+      "addedBy": "FrontPoleMC",
+      "addedAt": "2026-12-13T19:48:35Z"
+    },
+    {
+      "id": "fp_griby-kopy-47921172",
+      "title": "Грибы — Копы",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/griby-kopy-47921172.mp3",
+      "path": "custom/griby-kopy-47921172.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 146,
+      "sizeBytes": 5955315,
+      "addedBy": "FrontPoleMC",
+      "addedAt": "2026-12-13T19:48:35Z"
+    },
+    {
+      "id": "fp_griby-taet-ljod-47829866",
+      "title": "Грибы — Тает лёд",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/griby-taet-ljod-47829866.mp3",
+      "path": "custom/griby-taet-ljod-47829866.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 209,
+      "sizeBytes": 8478743,
+      "addedBy": "FrontPoleMC",
+      "addedAt": "2026-12-13T19:48:35Z"
+    },
+    {
+      "id": "fp_iskala",
+      "title": "Искала",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/iskala.mp3",
+      "path": "custom/iskala.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 129,
+      "sizeBytes": 3115943,
+      "addedBy": "FrontPoleMC",
+      "addedAt": "2026-12-13T19:48:35Z"
+    },
+    {
+      "id": "fp_kod-gias",
+      "title": "Код Гиасс",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kod-gias.mp3",
+      "path": "custom/kod-gias.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 146,
+      "sizeBytes": 5962408,
+      "addedBy": "FrontPoleMC",
+      "addedAt": "2026-12-13T19:48:35Z"
+    },
+    {
+      "id": "fp_morgenshtern-papin-tank-72984966",
+      "title": "MORGENSHTERN — Папин танк",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/morgenshtern-papin-tank-72984966.mp3",
+      "path": "custom/morgenshtern-papin-tank-72984966.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 127,
+      "sizeBytes": 5166437,
+      "addedBy": "FrontPoleMC",
+      "addedAt": "2026-12-13T19:48:35Z"
+    },
+    {
+      "id": "fp_zapad-minus",
+      "title": "Запад (Минус)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zapad-minus.mp3",
+      "path": "custom/zapad-minus.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 117,
+      "sizeBytes": 4689816,
+      "addedBy": "FrontPoleMC",
+      "addedAt": "2026-12-13T19:48:35Z"
+    }
+  ]
+}

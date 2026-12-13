@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: 'Ссылка на трек (YouTube, SoundCloud и др.)'
+        description: 'Ссылка на трек (YouTube, SoundCloud, VK, Bandcamp, TikTok)'
         required: true
         type: string
       filename:
-        description: 'Имя файла без расширения (опционально, латиницей)'
+        description: 'Название / имя файла (опционально)'
         required: false
         type: string
       format:
@@ -19,6 +19,11 @@ on:
         options:
           - mp3
           - ogg
+      addedBy:
+        description: 'Ник игрока (опционально)'
+        required: false
+        default: 'Игрок'
+        type: string
 
 permissions:
   contents: write
@@ -29,6 +34,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Install yt-dlp and ffmpeg
         run: |
@@ -37,15 +44,21 @@ jobs:
           sudo curl -sL https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -o /usr/local/bin/yt-dlp
           sudo chmod +x /usr/local/bin/yt-dlp
 
-      - name: Download and convert audio
+      - name: Download, convert & register in community.json
         env:
           INPUT_URL: ${{ inputs.url }}
           INPUT_NAME: ${{ inputs.filename }}
           INPUT_FMT: ${{ inputs.format }}
+          INPUT_AUTHOR: ${{ inputs.addedBy }}
           YT_COOKIES: ${{ secrets.YT_COOKIES }}
         run: |
           python3 - << 'PY'
-          import os, pathlib, re, subprocess
+          import datetime, json, os, pathlib, re, subprocess, urllib.parse, urllib.request
+
+          OWNER = '1cascade'
+          REPO = 'zhiroba-covers'
+          BRANCH = 'main'
+          BASE_RAW = f'https://raw.githubusercontent.com/{OWNER}/{REPO}/{BRANCH}'
 
           TRANSLIT = {
               'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ё':'yo','ж':'zh','з':'z',
@@ -58,13 +71,39 @@ jobs:
               text = text.lower()
               text = ''.join(TRANSLIT.get(c, c) for c in text)
               text = re.sub(r'[^a-z0-9]+', '-', text).strip('-')
-              return text[:64].strip('-') or 'track'
+              return text[:60].strip('-') or 'track'
+
+          def extract_yt_id(u):
+              m = re.search(r'(?:youtu\.be/|youtube\.com/(?:watch\?.*v=|shorts/|embed/|live/))([A-Za-z0-9_-]{11})', u)
+              return m.group(1) if m else None
+
+          def http_json(req_url, data=None, headers=None, timeout=12):
+              hdrs = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36'}
+              if headers:
+                  hdrs.update(headers)
+              payload = json.dumps(data).encode('utf-8') if data is not None else None
+              if payload is not None:
+                  hdrs.setdefault('Content-Type', 'application/json')
+              req = urllib.request.Request(req_url, data=payload, headers=hdrs)
+              with urllib.request.urlopen(req, timeout=timeout) as r:
+                  return json.loads(r.read().decode('utf-8'))
+
+          def download_file(file_url, dest):
+              req = urllib.request.Request(file_url, headers={'User-Agent': 'Mozilla/5.0'})
+              with urllib.request.urlopen(req, timeout=45) as r, open(dest, 'wb') as f:
+                  while True:
+                      chunk = r.read(65536)
+                      if not chunk:
+                          break
+                      f.write(chunk)
+              return dest.exists() and dest.stat().st_size > 10000
 
           url = os.environ['INPUT_URL'].strip()
           custom_name = os.environ.get('INPUT_NAME', '').strip()
           fmt = os.environ.get('INPUT_FMT', 'mp3').strip().lower()
           if fmt not in ('mp3', 'ogg'):
               fmt = 'mp3'
+          author = (os.environ.get('INPUT_AUTHOR', '') or 'Игрок').strip()[:32] or 'Игрок'
 
           tmp_dir = pathlib.Path('/tmp/dl')
           tmp_dir.mkdir(parents=True, exist_ok=True)
@@ -76,39 +115,226 @@ jobs:
               ck_path.write_text(yt_cookies + '\n', encoding='utf-8')
               cookie_args = ['--cookies', str(ck_path)]
 
-          title = custom_name
-          if not title:
-              res = subprocess.run(['yt-dlp', '--no-playlist', *cookie_args, '--js-runtimes', 'node', '--extractor-args', 'youtube:player_client=android_vr,web', '--get-title', url], capture_output=True, text=True)
-              title = (res.stdout.strip().splitlines() or ['track'])[0]
-
-          slug = slugify(title)
+          yt_id = extract_yt_id(url)
+          is_yt = yt_id is not None
           raw_tmpl = str(tmp_dir / 'src.%(ext)s')
-          subprocess.run(['yt-dlp', '--no-playlist', *cookie_args, '--js-runtimes', 'node', '--extractor-args', 'youtube:player_client=android_vr,web', '-f', 'bestaudio', '-o', raw_tmpl, url], check=True)
+          src = None
+          detected_title = custom_name
 
-          src = next(tmp_dir.glob('src.*'))
+          def run_ytdlp(extra_args):
+              for old in tmp_dir.glob('src.*'):
+                  old.unlink()
+              cmd = ['yt-dlp', '--no-playlist', '--js-runtimes', 'node', *extra_args, '-f', 'bestaudio/best', '-o', raw_tmpl, url]
+              print('Running:', ' '.join(cmd))
+              res = subprocess.run(cmd, capture_output=True, text=True)
+              if res.returncode == 0:
+                  found = list(tmp_dir.glob('src.*'))
+                  if found and found[0].stat().st_size > 10000:
+                      return found[0]
+              print('yt-dlp attempt failed:', (res.stderr or res.stdout)[-400:])
+              return None
+
+          # Try to fetch title early via oEmbed for YouTube (never blocked!)
+          if is_yt and not detected_title:
+              try:
+                  oe = http_json(f'https://www.youtube.com/oembed?url={urllib.parse.quote(url)}&format=json', timeout=8)
+                  detected_title = oe.get('title', '').strip()
+              except Exception:
+                  pass
+
+          # Tier 1: If YT_COOKIES set, try yt-dlp with cookies first
+          if cookie_args:
+              src = run_ytdlp(cookie_args)
+
+          # Tier 2: yt-dlp client rotation (YouTube) or direct yt-dlp (SoundCloud / VK / etc.)
+          if src is None:
+              if is_yt:
+                  client_sets = [
+                      ['--extractor-args', 'youtube:player_client=tv_embedded,android_vr'],
+                      ['--extractor-args', 'youtube:player_client=ios,mweb'],
+                      ['--extractor-args', 'youtube:player_client=android,web_safari'],
+                  ]
+                  for extra in client_sets:
+                      src = run_ytdlp(extra)
+                      if src is not None:
+                          break
+              else:
+                  if not detected_title:
+                      t_res = subprocess.run(['yt-dlp', '--no-playlist', '--get-title', url], capture_output=True, text=True)
+                      if t_res.returncode == 0 and t_res.stdout.strip():
+                          detected_title = t_res.stdout.strip().splitlines()[0]
+                  src = run_ytdlp([])
+
+          # Tier 3: Cobalt API v10 public instances fallback (especially for YouTube)
+          if src is None and is_yt:
+              cobalt_urls = []
+              try:
+                  inst_list = http_json('https://instances.cobalt.best/api/instances.json', timeout=8)
+                  for item in inst_list:
+                      if item.get('online') and item.get('services', {}).get('youtube') and not item.get('info', {}).get('auth'):
+                          proto = item.get('protocol', 'https')
+                          api_host = item.get('api')
+                          if api_host:
+                              cobalt_urls.append(f'{proto}://{api_host}')
+              except Exception as e:
+                  print('Cobalt instance discovery failed:', e)
+
+              # Static backup list in case instances.cobalt.best is unreachable
+              cobalt_urls += [
+                  'https://cobalt-api.kwiatekmiki.com',
+                  'https://api.cobalt.tools',
+                  'https://cobalt.canine.tools',
+              ]
+              seen = set()
+              for base in cobalt_urls:
+                  if base in seen or len(seen) >= 8:
+                      continue
+                  seen.add(base)
+                  try:
+                      print(f'Trying Cobalt instance: {base}')
+                      data = http_json(
+                          base.rstrip('/') + '/',
+                          data={'url': url, 'downloadMode': 'audio', 'audioFormat': 'mp3', 'audioBitrate': '192'},
+                          headers={'Accept': 'application/json'},
+                          timeout=12,
+                      )
+                      dl_url = data.get('url')
+                      if dl_url:
+                          cand = tmp_dir / 'src.mp3'
+                          if download_file(dl_url, cand):
+                              src = cand
+                              print(f'Cobalt succeeded via {base}')
+                              break
+                  except Exception as e:
+                      print(f'Cobalt {base} failed:', str(e)[:160])
+
+          # Tier 4: Piped & Invidious API fallback for YouTube
+          if src is None and is_yt:
+              piped_hosts = [
+                  'https://pipedapi.kavin.rocks',
+                  'https://pipedapi.adminforge.de',
+                  'https://api.piped.private.coffee',
+                  'https://pipedapi.drgns.space',
+              ]
+              for host in piped_hosts:
+                  try:
+                      print(f'Trying Piped: {host}')
+                      data = http_json(f'{host}/streams/{yt_id}', timeout=10)
+                      if not detected_title and data.get('title'):
+                          detected_title = data['title']
+                      streams = [s for s in data.get('audioStreams', []) if s.get('url')]
+                      streams.sort(key=lambda s: s.get('bitrate', 0), reverse=True)
+                      if streams:
+                          cand = tmp_dir / 'src.m4a'
+                          if download_file(streams[0]['url'], cand):
+                              src = cand
+                              print(f'Piped succeeded via {host}')
+                              break
+                  except Exception as e:
+                      print(f'Piped {host} failed:', str(e)[:160])
+
+          if src is None and is_yt:
+              inv_hosts = [
+                  'https://inv.nadeko.net',
+                  'https://invidious.nerdvpn.de',
+                  'https://yewtu.be',
+              ]
+              for host in inv_hosts:
+                  try:
+                      print(f'Trying Invidious: {host}')
+                      data = http_json(f'{host}/api/v1/videos/{yt_id}', timeout=10)
+                      if not detected_title and data.get('title'):
+                          detected_title = data['title']
+                      streams = [s for s in data.get('adaptiveFormats', []) if str(s.get('type', '')).startswith('audio/') and s.get('url')]
+                      streams.sort(key=lambda s: int(s.get('bitrate') or 0), reverse=True)
+                      if streams:
+                          cand = tmp_dir / 'src.webm'
+                          if download_file(streams[0]['url'], cand):
+                              src = cand
+                              print(f'Invidious succeeded via {host}')
+                              break
+                  except Exception as e:
+                      print(f'Invidious {host} failed:', str(e)[:160])
+
+          if src is None:
+              raise RuntimeError('Не удалось скачать трек ни одним способом (YouTube bot-check / DRM / недоступно). Для 100% работы YouTube добавьте секрет YT_COOKIES.')
+
+          title = detected_title or slugify(url)
+          slug = slugify(custom_name or title)
           out_dir = pathlib.Path('custom')
           out_dir.mkdir(parents=True, exist_ok=True)
           out_path = out_dir / f'{slug}.{fmt}'
 
-          if fmt == 'mp3':
-              subprocess.run(['ffmpeg', '-y', '-i', str(src), '-vn', '-c:a', 'libmp3lame', '-b:a', '192k', str(out_path)], check=True)
-          else:
-              subprocess.run(['ffmpeg', '-y', '-i', str(src), '-vn', '-c:a', 'libvorbis', '-q:a', '5', str(out_path)], check=True)
+          def encode_audio(bitrate_mp3='192k', q_ogg='5'):
+              if fmt == 'mp3':
+                  subprocess.run(['ffmpeg', '-y', '-i', str(src), '-vn', '-c:a', 'libmp3lame', '-b:a', bitrate_mp3, str(out_path)], check=True)
+              else:
+                  subprocess.run(['ffmpeg', '-y', '-i', str(src), '-vn', '-c:a', 'libvorbis', '-q:a', q_ogg, str(out_path)], check=True)
+
+          encode_audio('192k', '5')
+          # Keep file under 29.5 MB for Minecraft boombox / mod compatibility
+          if out_path.stat().st_size > 29_500_000:
+              print('File > 29.5 MB, re-encoding at lower bitrate...')
+              encode_audio('128k', '3')
+          if out_path.stat().st_size > 29_500_000:
+              encode_audio('96k', '2')
 
           sz = out_path.stat().st_size
-          print(f'Saved {out_path} ({sz} bytes)')
-          if sz >= 100 * 1024 * 1024:
-              raise RuntimeError(f'File {out_path} exceeds 100 MB GitHub limit')
+          if sz >= 95 * 1024 * 1024:
+              raise RuntimeError(f'File {out_path} exceeds GitHub limit')
+
+          dur_res = subprocess.run(
+              ['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', str(out_path)],
+              capture_output=True, text=True
+          )
+          dur = int(float(dur_res.stdout.strip())) if dur_res.stdout.strip() else 0
+
+          # Register in community.json
+          comm_path = pathlib.Path('community.json')
+          if comm_path.exists():
+              doc = json.loads(comm_path.read_text(encoding='utf-8'))
+          else:
+              doc = {'version': 1, 'updatedAt': '', 'tracks': []}
+
+          now_iso = datetime.datetime.now(tz=datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+          raw_url = f'{BASE_RAW}/custom/{slug}.{fmt}'
+          entry = {
+              'id': f'fp_{slug}',
+              'title': title,
+              'url': raw_url,
+              'path': f'custom/{slug}.{fmt}',
+              'format': fmt.upper(),
+              'sourceType': 'youtube' if is_yt else 'import',
+              'duration': dur,
+              'sizeBytes': sz,
+              'addedBy': author,
+              'addedAt': now_iso,
+          }
+          doc['tracks'] = [t for t in doc.get('tracks', []) if t.get('url') != raw_url]
+          doc['tracks'].insert(0, entry)
+          doc['updatedAt'] = now_iso
+          comm_path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+          print(f'Saved {out_path} ({sz} bytes, {dur}s) and updated community.json')
           PY
 
-      - name: Commit and push
+      - name: Cleanup temp cookies
+        if: always()
+        run: rm -rf /tmp/dl
+
+      - name: Commit and push with rebase retry
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add custom/
+          git add custom/ community.json
           if git diff --cached --quiet; then
             echo "No changes to commit"
-          else
-            git commit -m "Import audio into custom/"
-            git push
+            exit 0
           fi
+          git commit -m "Import audio to custom/ and update community.json"
+          for i in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          exit 1
