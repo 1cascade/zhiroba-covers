@@ -450,7 +450,9 @@
                 setImpStatus('✓ Готово! Трек скачан в custom/ и добавлен карточкой ниже.', false);
                 document.getElementById('importForm').reset();
               } else {
-                setImpStatus(`✕ Ошибка импорта (${run.conclusion}).`, true);
+                const el = document.getElementById('impStatus');
+                el.className = 'status-line err';
+                el.innerHTML = `✕ Ошибка импорта (${run.conclusion}) — возможно, трек защищён DRM (SoundCloud Go+/лейбл) или заблокирован площадкой. <a href="${run.html_url}" target="_blank" rel="noopener" style="color:#93c5fd;">Лог ошибки ↗</a>`;
               }
               break;
             } else {
