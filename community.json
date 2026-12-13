@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:27:05.438Z",
+  "updatedAt": "2026-12-13T21:30:23Z",
   "tracks": [
+    {
+      "id": "fp_edu-na-fronta",
+      "title": "Еду на фронта",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/edu-na-fronta.mp3",
+      "path": "custom/edu-na-fronta.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 136,
+      "sizeBytes": 3265388,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-13T21:30:23Z"
+    },
     {
       "id": "fp_gimn-ukrainy",
       "title": "Гимн Украины.",
