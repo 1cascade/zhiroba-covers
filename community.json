@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T21:26:09.663Z",
+  "updatedAt": "2026-12-13T21:26:24.929Z",
   "tracks": [
+    {
+      "id": "fp_fever",
+      "title": "FEVER",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fever.m4a",
+      "path": "custom/fever.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2339592,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-13T21:26:24.701Z"
+    },
     {
       "id": "fp_north-pole-cynnmixx",
       "title": "North Pole (Cynnmixx)",
