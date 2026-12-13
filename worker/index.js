@@ -17,6 +17,7 @@ export default {
   async fetch(request, env) {
     const origin = request.headers.get('Origin') || '';
     const headers = { ...corsHeaders(origin), 'Content-Type': 'application/json' };
+    const tok = String(env.GH_TOKEN || '').trim();
 
     if (request.method === 'OPTIONS') {
       return new Response(null, { status: 204, headers });
@@ -26,7 +27,6 @@ export default {
 
     // GET /status -> return latest workflow runs
     if (request.method === 'GET' && urlObj.pathname === '/status') {
-      const tok = String(env.GH_TOKEN || '').trim();
       const res = await fetch(
         `https://api.github.com/repos/${OWNER}/${REPO}/actions/workflows/${WORKFLOW}/runs?per_page=3`,
         {
