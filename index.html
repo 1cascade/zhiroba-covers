@@ -200,6 +200,18 @@
     <hr style="border:0; border-top:1px solid #1e293b; width:100%; margin:0;">
 
     <div>
+      <div class="panel-title">📁 Загрузить готовый MP3 / OGG файл с устройства (без входа в GitHub)</div>
+      <form id="uploadForm" class="add-form">
+        <input id="upName" type="text" placeholder="Имя файла (опционально, латиницей)">
+        <input id="upFile" type="file" accept=".mp3,.ogg,.wav,.m4a,.aac,audio/*" required>
+        <button type="submit" id="upBtn" class="primary">⬆ Загрузить на сайт</button>
+      </form>
+      <div id="upStatus" class="status-line"></div>
+    </div>
+
+    <hr style="border:0; border-top:1px solid #1e293b; width:100%; margin:0;">
+
+    <div>
       <div class="panel-title">🔗 Быстро добавить готовую прямую ссылку (сохраняется в браузере)</div>
       <form id="addForm" class="add-form">
         <input id="customTitle" type="text" placeholder="Название трека / радио" required>
@@ -524,6 +536,57 @@
         setImpStatus(err.message || 'Ошибка при запуске импорта', true);
       } finally {
         btn.disabled = false;
+      }
+    });
+
+    document.getElementById('uploadForm').addEventListener('submit', async e => {
+      e.preventDefault();
+      const fileInput = document.getElementById('upFile');
+      const file = fileInput.files[0];
+      if (!file) return;
+      const upStatus = document.getElementById('upStatus');
+      const upBtn = document.getElementById('upBtn');
+
+      if (file.size > 30 * 1024 * 1024) {
+        upStatus.className = 'status-line err';
+        upStatus.textContent = 'Файл больше 30 МБ.';
+        return;
+      }
+
+      const customName = document.getElementById('upName').value.trim();
+      const ext = (file.name.split('.').pop() || 'mp3').toLowerCase();
+      const filename = customName ? `${customName.replace(/\.[^.]+$/, '')}.${ext}` : file.name;
+
+      upBtn.disabled = true;
+      upStatus.className = 'status-line';
+      upStatus.textContent = '⏳ Читаю и загружаю файл на GitHub...';
+
+      try {
+        const contentBase64 = await new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(String(reader.result).split(',')[1]);
+          reader.onerror = reject;
+          reader.readAsDataURL(file);
+        });
+
+        const res = await fetch(`${PROXY_URL.replace(/\/$/, '')}/upload`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ filename, contentBase64 }),
+        });
+
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || `Ошибка ${res.status}`);
+
+        upStatus.className = 'status-line';
+        upStatus.textContent = `✓ Загружено! Прямая ссылка: ${data.url}`;
+        await syncGitHub(true);
+        e.target.reset();
+      } catch (err) {
+        upStatus.className = 'status-line err';
+        upStatus.textContent = `✕ ${err.message || 'Ошибка загрузки'}`;
+      } finally {
+        upBtn.disabled = false;
       }
     });
 
