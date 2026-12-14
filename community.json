@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:03:58Z",
+  "updatedAt": "2026-12-14T10:55:43Z",
   "tracks": [
+    {
+      "id": "fp_labuda",
+      "title": "Лабуда",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/labuda.mp3",
+      "path": "custom/labuda.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 796,
+      "sizeBytes": 19112876,
+      "addedBy": "ValeraDildo",
+      "addedAt": "2026-12-14T10:55:43Z"
+    },
     {
       "id": "fp_a",
       "title": "a",
