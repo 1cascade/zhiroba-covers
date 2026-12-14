@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:19:43.588Z",
+  "updatedAt": "2026-12-14T11:24:39Z",
   "tracks": [
+    {
+      "id": "fp_golda",
+      "title": "golda",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/golda.mp3",
+      "path": "custom/golda.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 67,
+      "sizeBytes": 1631852,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T11:24:39Z"
+    },
     {
       "id": "fp_aaaad",
       "title": "aaaad",
