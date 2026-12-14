@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:39:14Z",
+  "updatedAt": "2026-12-14T12:53:27Z",
   "tracks": [
+    {
+      "id": "fp_v",
+      "title": "в",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/v.mp3",
+      "path": "custom/v.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 196,
+      "sizeBytes": 4721516,
+      "addedBy": "ValeraDildo",
+      "addedAt": "2026-12-14T12:53:27Z"
+    },
     {
       "id": "fp_fortunate-son",
       "title": "fortunate son",
