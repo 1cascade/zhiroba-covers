@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:24:39Z",
+  "updatedAt": "2026-12-14T11:26:21Z",
   "tracks": [
+    {
+      "id": "fp_gagagaga",
+      "title": "gagagaga\\",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gagagaga.ogg",
+      "path": "custom/gagagaga.ogg",
+      "format": "OGG",
+      "sourceType": "import",
+      "duration": 96,
+      "sizeBytes": 2151396,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T11:26:21Z"
+    },
     {
       "id": "fp_golda",
       "title": "golda",
