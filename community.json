@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:55:43Z",
+  "updatedAt": "2026-12-14T11:12:56.658Z",
   "tracks": [
+    {
+      "id": "fp_navalnyy",
+      "title": "навальный",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/navalnyy.m4a",
+      "path": "custom/navalnyy.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3206013,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T11:12:56.396Z"
+    },
     {
       "id": "fp_labuda",
       "title": "Лабуда",
