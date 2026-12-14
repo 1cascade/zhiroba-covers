@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T02:06:48.109Z",
+  "updatedAt": "2026-12-14T02:07:10.144Z",
   "tracks": [
+    {
+      "id": "fp_sudno-perechekayu-molod-st",
+      "title": "Sudno - Перечекаю молодість",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sudno-perechekayu-molod-st.mp3",
+      "path": "custom/sudno-perechekayu-molod-st.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2887722,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T02:07:09.877Z"
+    },
     {
       "id": "fp_sudno-v-yna-zak-nchitsya",
       "title": "Sudno - Війна закінчиться",
