@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T02:06:25.186Z",
+  "updatedAt": "2026-12-14T02:06:48.109Z",
   "tracks": [
+    {
+      "id": "fp_sudno-v-yna-zak-nchitsya",
+      "title": "Sudno - Війна закінчиться",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sudno-v-yna-zak-nchitsya.mp3",
+      "path": "custom/sudno-v-yna-zak-nchitsya.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3362901,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T02:06:47.876Z"
+    },
     {
       "id": "fp_sudno-polon",
       "title": "Sudno - Полон",
