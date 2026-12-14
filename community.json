@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:09:38Z",
+  "updatedAt": "2026-12-14T14:11:18Z",
   "tracks": [
+    {
+      "id": "fp_stint-lya-lya-lya-albom-chel-tebe-30-2026",
+      "title": "СТИНТ - Ля ля ля (альбом «чел тебе 30», 2026)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/stint-lya-lya-lya-albom-chel-tebe-30-2026.mp3",
+      "path": "custom/stint-lya-lya-lya-albom-chel-tebe-30-2026.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 126,
+      "sizeBytes": 3032684,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-14T14:11:18Z"
+    },
     {
       "id": "fp_5opka-mellsher-gumanitarie-opus-albom-2026",
       "title": "5opka, MellSher - Гуманитарие (Opus, альбом 2026)",
