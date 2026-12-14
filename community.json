@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T02:07:22.922Z",
+  "updatedAt": "2026-12-14T02:07:48.429Z",
   "tracks": [
+    {
+      "id": "fp_sudno-v-lniy",
+      "title": "Sudno - Вільний",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sudno-v-lniy.mp3",
+      "path": "custom/sudno-v-lniy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3032670,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T02:07:48.076Z"
+    },
     {
       "id": "fp_sudno-elektrichka",
       "title": "Sudno - Електричка",
