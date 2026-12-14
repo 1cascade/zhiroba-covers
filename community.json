@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T01:55:16.157Z",
+  "updatedAt": "2026-12-14T01:55:45.374Z",
   "tracks": [
+    {
+      "id": "fp_by-triste",
+      "title": "by triste - ???",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/by-triste.mp3",
+      "path": "custom/by-triste.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2263020,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T01:55:45.001Z"
+    },
     {
       "id": "fp_waiting-levarfall",
       "title": "Waiting - levarfall",
