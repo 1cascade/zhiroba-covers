@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T01:57:40.219Z",
+  "updatedAt": "2026-12-14T01:58:10.908Z",
   "tracks": [
+    {
+      "id": "fp_skofka-chuti-g-mn",
+      "title": "Skofka - Чути гімн",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/skofka-chuti-g-mn.mp3",
+      "path": "custom/skofka-chuti-g-mn.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2797026,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T01:58:10.501Z"
+    },
     {
       "id": "fp_kozaki-ydut",
       "title": "КОЗАКИ ЙДУТЬ",
