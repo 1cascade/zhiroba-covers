@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T15:28:34.428Z",
+  "updatedAt": "2026-12-14T16:05:34Z",
   "tracks": [
+    {
+      "id": "fp_aiobahn-81-feat-demondice-demon-s-shot-official-mv-theme-for",
+      "title": "Aiobahn +81 feat. DEMONDICE - DEMON'S SHOT (Official MV) [Theme for PUKEY GODDESS SHOT TRICK]",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/aiobahn-81-feat-demondice-demon-s-shot-official-mv-theme-for.mp3",
+      "path": "custom/aiobahn-81-feat-demondice-demon-s-shot-official-mv-theme-for.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 261,
+      "sizeBytes": 6277292,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-14T16:05:34Z"
+    },
     {
       "id": "fp_fortuna-812-parislove-78606815",
       "title": "FORTUNA_812_-_ParisLove_78606815",
