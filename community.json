@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T15:27:01Z",
+  "updatedAt": "2026-12-14T15:28:34.428Z",
   "tracks": [
+    {
+      "id": "fp_fortuna-812-parislove-78606815",
+      "title": "FORTUNA_812_-_ParisLove_78606815",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fortuna-812-parislove-78606815.mp3",
+      "path": "custom/fortuna-812-parislove-78606815.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4414446,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T15:28:34.172Z"
+    },
     {
       "id": "fp_golda",
       "title": "golda",
