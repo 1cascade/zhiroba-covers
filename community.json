@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T02:04:31Z",
+  "updatedAt": "2026-12-14T02:06:16.057Z",
   "tracks": [
+    {
+      "id": "fp_sudno-kholodn-z-rki",
+      "title": "Sudno - Холодні зірки",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sudno-kholodn-z-rki.mp3",
+      "path": "custom/sudno-kholodn-z-rki.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3786867,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T02:06:15.713Z"
+    },
     {
       "id": "fp_bakun-russkiy-voennyy-korabl-idi-nakhuy",
       "title": "Bakun - Русский военный корабль, иди нахуй",
