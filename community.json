@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T01:59:19.769Z",
+  "updatedAt": "2026-12-14T02:00:11.695Z",
   "tracks": [
+    {
+      "id": "fp_t-n-sontsya-kozaki",
+      "title": "Тінь Сонця - Козаки",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/t-n-sontsya-kozaki.mp3",
+      "path": "custom/t-n-sontsya-kozaki.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2921766,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T02:00:11.354Z"
+    },
     {
       "id": "fp_skay-ne-v-dstupati-ne-zdavatis",
       "title": "Скай - Не відступати і не здаватись",
