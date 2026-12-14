@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T09:46:02Z",
+  "updatedAt": "2026-12-14T09:47:45Z",
   "tracks": [
+    {
+      "id": "fp_https-on-soundcloud-com-zblw8hhr54pen2hgpa",
+      "title": "https-on-soundcloud-com-zblw8hhr54pen2hgpa",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-on-soundcloud-com-zblw8hhr54pen2hgpa.ogg",
+      "path": "custom/https-on-soundcloud-com-zblw8hhr54pen2hgpa.ogg",
+      "format": "OGG",
+      "sourceType": "import",
+      "duration": 131,
+      "sizeBytes": 2530347,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T09:47:45Z"
+    },
     {
       "id": "fp_slezy-oseni",
       "title": "Слезы осени",
