@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:17:38Z",
+  "updatedAt": "2026-12-14T14:56:42Z",
   "tracks": [
+    {
+      "id": "fp_f",
+      "title": "ф",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/f.mp3",
+      "path": "custom/f.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 85,
+      "sizeBytes": 2062143,
+      "addedBy": "ValeraDildo",
+      "addedAt": "2026-12-14T14:56:42Z"
+    },
     {
       "id": "fp_heavy-metal-3",
       "title": "HEAVY METAL 3",
