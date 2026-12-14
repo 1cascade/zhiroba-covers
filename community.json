@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T08:40:56Z",
+  "updatedAt": "2026-12-14T09:02:06Z",
   "tracks": [
+    {
+      "id": "fp_dom",
+      "title": "Дом",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dom.mp3",
+      "path": "custom/dom.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 119,
+      "sizeBytes": 2861036,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T09:02:06Z"
+    },
     {
       "id": "fp_proklyatyy-kuznets",
       "title": "Проклятый кузнец",
