@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:07:22Z",
+  "updatedAt": "2026-12-14T14:09:38Z",
   "tracks": [
+    {
+      "id": "fp_5opka-mellsher-gumanitarie-opus-albom-2026",
+      "title": "5opka, MellSher - Гуманитарие (Opus, альбом 2026)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/5opka-mellsher-gumanitarie-opus-albom-2026.mp3",
+      "path": "custom/5opka-mellsher-gumanitarie-opus-albom-2026.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 116,
+      "sizeBytes": 2789036,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-14T14:09:38Z"
+    },
     {
       "id": "fp_5opka-mellsher-vova-solodkov-tusa-meduza-klip",
       "title": "5opka, MellSher, Вова Солодков - ТУСА МЕДУЗА (Клип)",
