@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:26:21Z",
+  "updatedAt": "2026-12-14T11:30:26.573Z",
   "tracks": [
+    {
+      "id": "fp_nord-division-feat-dk-energetik-doroga",
+      "title": "NORD DIVISION feat ДК Енергетик - Дорога",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nord-division-feat-dk-energetik-doroga.m4a",
+      "path": "custom/nord-division-feat-dk-energetik-doroga.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8830479,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T11:30:26.342Z"
+    },
     {
       "id": "fp_gagagaga",
       "title": "gagagaga\\",
