@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T01:56:45.218Z",
+  "updatedAt": "2026-12-14T01:57:40.219Z",
   "tracks": [
+    {
+      "id": "fp_kozaki-ydut",
+      "title": "КОЗАКИ ЙДУТЬ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kozaki-ydut.mp3",
+      "path": "custom/kozaki-ydut.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2357163,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T01:57:39.884Z"
+    },
     {
       "id": "fp_silueti-sadsvit-struktura-shchastya",
       "title": "Силуети SadSvit - СТРУКТУРА ЩАСТЯ",
