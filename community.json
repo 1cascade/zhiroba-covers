@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T12:54:48Z",
+  "updatedAt": "2026-12-14T14:02:11Z",
   "tracks": [
+    {
+      "id": "fp_mellsher-5opka-vpn-magnum-albom-2026",
+      "title": "MellSher, 5opka - VPN (Magnum, альбом 2026)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mellsher-5opka-vpn-magnum-albom-2026.mp3",
+      "path": "custom/mellsher-5opka-vpn-magnum-albom-2026.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 143,
+      "sizeBytes": 3438764,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-14T14:02:11Z"
+    },
     {
       "id": "fp_adolf",
       "title": "Адольф",
