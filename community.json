@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T01:58:10.908Z",
+  "updatedAt": "2026-12-14T01:58:46.621Z",
   "tracks": [
+    {
+      "id": "fp_yarmak-alisa-dike-pole",
+      "title": "YARMAK, Alisa - ДИКЕ ПОЛЕ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/yarmak-alisa-dike-pole.mp3",
+      "path": "custom/yarmak-alisa-dike-pole.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3424392,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T01:58:46.251Z"
+    },
     {
       "id": "fp_skofka-chuti-g-mn",
       "title": "Skofka - Чути гімн",
