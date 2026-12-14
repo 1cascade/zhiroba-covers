@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:02:11Z",
+  "updatedAt": "2026-12-14T14:05:33Z",
   "tracks": [
+    {
+      "id": "fp_5opka-mellsher-gorodskie-klip-za-5-000-000",
+      "title": "5opka, MellSher - ГОРОДСКИЕ | Клип за 5 000 000₽",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/5opka-mellsher-gorodskie-klip-za-5-000-000.mp3",
+      "path": "custom/5opka-mellsher-gorodskie-klip-za-5-000-000.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 180,
+      "sizeBytes": 4333868,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-14T14:05:33Z"
+    },
     {
       "id": "fp_mellsher-5opka-vpn-magnum-albom-2026",
       "title": "MellSher, 5opka - VPN (Magnum, альбом 2026)",
