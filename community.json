@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T02:07:48.429Z",
+  "updatedAt": "2026-12-14T08:23:47Z",
   "tracks": [
+    {
+      "id": "fp_lyod",
+      "title": "Лёд",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lyod.mp3",
+      "path": "custom/lyod.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 152,
+      "sizeBytes": 3668588,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T08:23:47Z"
+    },
     {
       "id": "fp_sudno-v-lniy",
       "title": "Sudno - Вільний",
