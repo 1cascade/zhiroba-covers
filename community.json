@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:30:26.573Z",
+  "updatedAt": "2026-12-14T11:39:14Z",
   "tracks": [
+    {
+      "id": "fp_fortunate-son",
+      "title": "fortunate son",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fortunate-son.ogg",
+      "path": "custom/fortunate-son.ogg",
+      "format": "OGG",
+      "sourceType": "youtube",
+      "duration": 137,
+      "sizeBytes": 2437477,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T11:39:14Z"
+    },
     {
       "id": "fp_nord-division-feat-dk-energetik-doroga",
       "title": "NORD DIVISION feat ДК Енергетик - Дорога",
