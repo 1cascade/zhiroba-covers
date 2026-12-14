@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:15:05.394Z",
+  "updatedAt": "2026-12-14T11:19:43.588Z",
   "tracks": [
+    {
+      "id": "fp_aaaad",
+      "title": "aaaad",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/aaaad.m4a",
+      "path": "custom/aaaad.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3206013,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T11:19:43.369Z"
+    },
     {
       "id": "fp_mxn6ejao_navalni",
       "title": "навальни",
