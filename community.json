@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:12:56.658Z",
+  "updatedAt": "2026-12-14T11:15:05.394Z",
   "tracks": [
+    {
+      "id": "fp_mxn6ejao_navalni",
+      "title": "навальни",
+      "url": "https://web.ligaudio.ru/mp3/коч%20братан%20голда%20hardtekk",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T11:15:05.136Z"
+    },
     {
       "id": "fp_navalnyy",
       "title": "навальный",
