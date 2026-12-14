@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T09:02:06Z",
+  "updatedAt": "2026-12-14T09:46:02Z",
   "tracks": [
+    {
+      "id": "fp_slezy-oseni",
+      "title": "Слезы осени",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/slezy-oseni.mp3",
+      "path": "custom/slezy-oseni.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 430,
+      "sizeBytes": 10334060,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T09:46:02Z"
+    },
     {
       "id": "fp_dom",
       "title": "Дом",
