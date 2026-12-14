@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:11:18Z",
+  "updatedAt": "2026-12-14T14:17:38Z",
   "tracks": [
+    {
+      "id": "fp_heavy-metal-3",
+      "title": "HEAVY METAL 3",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/heavy-metal-3.mp3",
+      "path": "custom/heavy-metal-3.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 355,
+      "sizeBytes": 8523692,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-14T14:17:38Z"
+    },
     {
       "id": "fp_stint-lya-lya-lya-albom-chel-tebe-30-2026",
       "title": "СТИНТ - Ля ля ля (альбом «чел тебе 30», 2026)",
