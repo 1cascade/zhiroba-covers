@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T01:56:22.249Z",
+  "updatedAt": "2026-12-14T01:56:45.218Z",
   "tracks": [
+    {
+      "id": "fp_silueti-sadsvit-struktura-shchastya",
+      "title": "Силуети SadSvit - СТРУКТУРА ЩАСТЯ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/silueti-sadsvit-struktura-shchastya.mp3",
+      "path": "custom/silueti-sadsvit-struktura-shchastya.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3036036,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T01:56:44.984Z"
+    },
     {
       "id": "fp_sudno-tut-bulo-m-sto",
       "title": "Sudno - Тут було місто",
