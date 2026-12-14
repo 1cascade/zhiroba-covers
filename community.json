@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T02:01:24.213Z",
+  "updatedAt": "2026-12-14T02:04:31Z",
   "tracks": [
+    {
+      "id": "fp_bakun-russkiy-voennyy-korabl-idi-nakhuy",
+      "title": "Bakun - Русский военный корабль, иди нахуй",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bakun-russkiy-voennyy-korabl-idi-nakhuy.mp3",
+      "path": "custom/bakun-russkiy-voennyy-korabl-idi-nakhuy.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 220,
+      "sizeBytes": 5283116,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T02:04:31Z"
+    },
     {
       "id": "fp_angy-kreyda-vrazhe",
       "title": "ANGY KREYDA - Враже",
