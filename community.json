@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T08:23:47Z",
+  "updatedAt": "2026-12-14T08:40:56Z",
   "tracks": [
+    {
+      "id": "fp_proklyatyy-kuznets",
+      "title": "Проклятый кузнец",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/proklyatyy-kuznets.mp3",
+      "path": "custom/proklyatyy-kuznets.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 100,
+      "sizeBytes": 2422700,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T08:40:56Z"
+    },
     {
       "id": "fp_lyod",
       "title": "Лёд",
