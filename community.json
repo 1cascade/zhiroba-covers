@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T18:01:58Z",
+  "updatedAt": "2026-12-14T21:08:42Z",
   "tracks": [
+    {
+      "id": "fp_lenta-za-lentoyu",
+      "title": "Лента За Лентою",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lenta-za-lentoyu.mp3",
+      "path": "custom/lenta-za-lentoyu.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 221,
+      "sizeBytes": 5305580,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T21:08:42Z"
+    },
     {
       "id": "fp_kall-ebannyy",
       "title": "калл ебанный",
