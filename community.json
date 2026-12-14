@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:56:42Z",
+  "updatedAt": "2026-12-14T15:27:01Z",
   "tracks": [
+    {
+      "id": "fp_golda",
+      "title": "golda",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/golda.mp3",
+      "path": "custom/golda.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 67,
+      "sizeBytes": 1631852,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T15:27:01Z"
+    },
     {
       "id": "fp_f",
       "title": "ф",
@@ -145,18 +157,6 @@
       "sizeBytes": 2151396,
       "addedBy": "Игрок",
       "addedAt": "2026-12-14T11:26:21Z"
-    },
-    {
-      "id": "fp_golda",
-      "title": "golda",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/golda.mp3",
-      "path": "custom/golda.mp3",
-      "format": "MP3",
-      "sourceType": "youtube",
-      "duration": 67,
-      "sizeBytes": 1631852,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-14T11:24:39Z"
     },
     {
       "id": "fp_aaaad",
