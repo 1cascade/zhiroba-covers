@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T12:53:27Z",
+  "updatedAt": "2026-12-14T12:54:48Z",
   "tracks": [
+    {
+      "id": "fp_adolf",
+      "title": "Адольф",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/adolf.mp3",
+      "path": "custom/adolf.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 151,
+      "sizeBytes": 3643820,
+      "addedBy": "ValeraDildo",
+      "addedAt": "2026-12-14T12:54:48Z"
+    },
     {
       "id": "fp_v",
       "title": "в",
