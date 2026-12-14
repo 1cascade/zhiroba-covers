@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T09:47:45Z",
+  "updatedAt": "2026-12-14T09:49:09.642Z",
   "tracks": [
+    {
+      "id": "fp_boom-boom-hardtekk",
+      "title": "Boom boom hardtekk",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/boom-boom-hardtekk.mp3",
+      "path": "custom/boom-boom-hardtekk.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3394917,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-14T09:49:09.397Z"
+    },
     {
       "id": "fp_https-on-soundcloud-com-zblw8hhr54pen2hgpa",
       "title": "https-on-soundcloud-com-zblw8hhr54pen2hgpa",
