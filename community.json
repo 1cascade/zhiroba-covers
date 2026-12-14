@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:05:33Z",
+  "updatedAt": "2026-12-14T14:07:22Z",
   "tracks": [
+    {
+      "id": "fp_5opka-mellsher-vova-solodkov-tusa-meduza-klip",
+      "title": "5opka, MellSher, Вова Солодков - ТУСА МЕДУЗА (Клип)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/5opka-mellsher-vova-solodkov-tusa-meduza-klip.mp3",
+      "path": "custom/5opka-mellsher-vova-solodkov-tusa-meduza-klip.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 126,
+      "sizeBytes": 3027500,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-14T14:07:22Z"
+    },
     {
       "id": "fp_5opka-mellsher-gorodskie-klip-za-5-000-000",
       "title": "5opka, MellSher - ГОРОДСКИЕ | Клип за 5 000 000₽",
