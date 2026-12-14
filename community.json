@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T01:58:46.621Z",
+  "updatedAt": "2026-12-14T01:59:19.769Z",
   "tracks": [
+    {
+      "id": "fp_skay-ne-v-dstupati-ne-zdavatis",
+      "title": "Скай - Не відступати і не здаватись",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/skay-ne-v-dstupati-ne-zdavatis.mp3",
+      "path": "custom/skay-ne-v-dstupati-ne-zdavatis.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3817029,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-14T01:59:19.400Z"
+    },
     {
       "id": "fp_yarmak-alisa-dike-pole",
       "title": "YARMAK, Alisa - ДИКЕ ПОЛЕ",
