@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T21:08:42Z",
+  "updatedAt": "2026-12-15T19:14:38Z",
   "tracks": [
+    {
+      "id": "fp_valentin-dyadka-khardbass-dlya-zhirinovskogo-r-i-p",
+      "title": "ВАЛЕНТИН ДЯДЬКА - ХАРДБАСС ДЛЯ ЖИРИНОВСКОГО (R.I.P)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/valentin-dyadka-khardbass-dlya-zhirinovskogo-r-i-p.mp3",
+      "path": "custom/valentin-dyadka-khardbass-dlya-zhirinovskogo-r-i-p.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 170,
+      "sizeBytes": 4089068,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-15T19:14:38Z"
+    },
     {
       "id": "fp_lenta-za-lentoyu",
       "title": "Лента За Лентою",
