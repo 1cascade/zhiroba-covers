@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T22:32:46Z",
+  "updatedAt": "2026-12-16T22:38:29Z",
   "tracks": [
+    {
+      "id": "fp_mukha-tsokotukha-multfilm-skazka-dlya-detey",
+      "title": "🐝✨ Муха-Цокотуха ✨🕷️ Мультфильм-сказка для детей",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mukha-tsokotukha-multfilm-skazka-dlya-detey.mp3",
+      "path": "custom/mukha-tsokotukha-multfilm-skazka-dlya-detey.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 237,
+      "sizeBytes": 5711084,
+      "addedBy": "katze",
+      "addedAt": "2026-12-16T22:38:29Z"
+    },
     {
       "id": "fp_nikita-lovich-po-grazhdanke",
       "title": "Никита Лович - По гражданке",
