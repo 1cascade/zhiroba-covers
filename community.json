@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T09:49:25Z",
+  "updatedAt": "2026-12-16T19:56:58Z",
   "tracks": [
+    {
+      "id": "fp_muzyka-dlya-nochnykh-shashek-po-gorodu",
+      "title": "Музыка для ночных шашек по городу",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/muzyka-dlya-nochnykh-shashek-po-gorodu.mp3",
+      "path": "custom/muzyka-dlya-nochnykh-shashek-po-gorodu.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 1374,
+      "sizeBytes": 21993644,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-16T19:56:58Z"
+    },
     {
       "id": "fp_telo-pokhudelo",
       "title": "Тело похудело",
