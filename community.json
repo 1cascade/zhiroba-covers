@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:29:34Z",
+  "updatedAt": "2026-12-16T21:33:08Z",
   "tracks": [
+    {
+      "id": "fp_l-amour-toujours-pan-european-song",
+      "title": "«L'Amour toujours» - Pan-European Song",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/l-amour-toujours-pan-european-song.mp3",
+      "path": "custom/l-amour-toujours-pan-european-song.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 120,
+      "sizeBytes": 2884681,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-16T21:33:08Z"
+    },
     {
       "id": "fp_yav",
       "title": "ыав",
