@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:11:52.099Z",
+  "updatedAt": "2026-12-16T21:19:46Z",
   "tracks": [
+    {
+      "id": "fp_superfresh",
+      "title": "SUPERFRESH",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/superfresh.mp3",
+      "path": "custom/superfresh.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 195,
+      "sizeBytes": 4685228,
+      "addedBy": "Kitty",
+      "addedAt": "2026-12-16T21:19:46Z"
+    },
     {
       "id": "fp_na-nebe-znak",
       "title": "На небе знак",
