@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:33:08Z",
+  "updatedAt": "2026-12-16T22:28:06Z",
   "tracks": [
+    {
+      "id": "fp_zvo",
+      "title": "ЗВО",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zvo.mp3",
+      "path": "custom/zvo.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 129,
+      "sizeBytes": 3119660,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-16T22:28:06Z"
+    },
     {
       "id": "fp_l-amour-toujours-pan-european-song",
       "title": "«L'Amour toujours» - Pan-European Song",
