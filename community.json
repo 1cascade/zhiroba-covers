@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T19:14:38Z",
+  "updatedAt": "2026-12-16T09:49:25Z",
   "tracks": [
+    {
+      "id": "fp_telo-pokhudelo",
+      "title": "Тело похудело",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/telo-pokhudelo.mp3",
+      "path": "custom/telo-pokhudelo.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 144,
+      "sizeBytes": 3475628,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-16T09:49:25Z"
+    },
     {
       "id": "fp_valentin-dyadka-khardbass-dlya-zhirinovskogo-r-i-p",
       "title": "ВАЛЕНТИН ДЯДЬКА - ХАРДБАСС ДЛЯ ЖИРИНОВСКОГО (R.I.P)",
