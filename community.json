@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:28:45.042Z",
+  "updatedAt": "2026-12-16T21:29:34Z",
   "tracks": [
+    {
+      "id": "fp_yav",
+      "title": "ыав",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/yav.mp3",
+      "path": "custom/yav.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 142,
+      "sizeBytes": 3411315,
+      "addedBy": "хуесос",
+      "addedAt": "2026-12-16T21:29:34Z"
+    },
     {
       "id": "fp_mzlff-v-pryainochnom-domike",
       "title": "мзлфф в пряиночном домике",
