@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T19:56:58Z",
+  "updatedAt": "2026-12-16T21:11:52.099Z",
   "tracks": [
+    {
+      "id": "fp_na-nebe-znak",
+      "title": "На небе знак",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/na-nebe-znak.mp3",
+      "path": "custom/na-nebe-znak.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5838819,
+      "addedBy": "Kitty",
+      "addedAt": "2026-12-16T21:11:51.791Z"
+    },
     {
       "id": "fp_muzyka-dlya-nochnykh-shashek-po-gorodu",
       "title": "Музыка для ночных шашек по городу",
