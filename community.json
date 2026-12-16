@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:22:47Z",
+  "updatedAt": "2026-12-16T21:27:32.548Z",
   "tracks": [
+    {
+      "id": "fp_diss-na-gensukhu-ot-mzlff",
+      "title": "Дисс на генсуху от мзлфф",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/diss-na-gensukhu-ot-mzlff.mp3",
+      "path": "custom/diss-na-gensukhu-ot-mzlff.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2818761,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-16T21:27:32.225Z"
+    },
     {
       "id": "fp_lampochki",
       "title": "Лампочки",
