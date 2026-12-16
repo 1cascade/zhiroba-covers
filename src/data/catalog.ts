@@ -74,6 +74,10 @@ export const RADIO_STATIONS: TrackItem[] = [
   { id: 'rad_eurodance90', title: 'EuroDance 90 (Pan-European)', subtitle: 'Eurodance / Italo · HTTPS .mp3', format: 'MP3 128k', sourceType: 'radio', url: 'https://stream-eurodance90.fr/radio/8000/128.mp3' },
   { id: 'rad_darksynth', title: 'Nightride FM — Darksynth', subtitle: 'TFR Vibe / Darksynth · HTTPS 320k', format: 'MP3 320k', sourceType: 'radio', url: 'https://stream.nightride.fm/darksynth.mp3' },
   { id: 'rad_sprawl_hard', title: 'Sprawl FM — SLAG', subtitle: 'Industrial / EBM / Darksynth · HTTPS', format: 'MP3 128k', sourceType: 'radio', url: 'https://sprawlfm.com/sprawl-hard' },
+  { id: 'rad_listen_moe', title: 'LISTEN.moe (J-Pop / Anime)', subtitle: 'Anime & J-Pop · HTTPS OGG 192k', format: 'OGG 192k', sourceType: 'radio', url: 'https://listen.moe/stream' },
+  { id: 'rad_yumi_citypop', title: 'Yumi Co. Radio (City Pop)', subtitle: 'City Pop / Future Funk · HTTPS 256k', format: 'MP3 256k', sourceType: 'radio', url: 'https://yumicoradio.net/stream' },
+  { id: 'rad_japan_citypop', title: 'Japan City Pop (日本のシティポップ)', subtitle: '80s City Pop Vibe · HTTPS .mp3', format: 'MP3 HTTPS', sourceType: 'radio', url: 'https://play.streamafrica.net/japancitypop' },
+  { id: 'rad_j1_hits', title: 'J1 HITS (Japan)', subtitle: 'Японские хиты · HTTPS .mp3', format: 'MP3 128k', sourceType: 'radio', url: 'https://jenny.torontocast.com:2000/stream/J1HITS' },
 ];
 
 export const ARCHIVE_TRACKS: TrackItem[] = (archiveRaw as Array<{
