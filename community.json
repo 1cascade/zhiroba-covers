@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T22:28:06Z",
+  "updatedAt": "2026-12-16T22:32:46Z",
   "tracks": [
+    {
+      "id": "fp_nikita-lovich-po-grazhdanke",
+      "title": "Никита Лович - По гражданке",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nikita-lovich-po-grazhdanke.mp3",
+      "path": "custom/nikita-lovich-po-grazhdanke.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 191,
+      "sizeBytes": 4596524,
+      "addedBy": "katze",
+      "addedAt": "2026-12-16T22:32:46Z"
+    },
     {
       "id": "fp_zvo",
       "title": "ЗВО",
