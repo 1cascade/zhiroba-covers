@@ -71,6 +71,9 @@ export const RADIO_STATIONS: TrackItem[] = [
   { id: 'rad_phonk_nation', title: 'Phonk Nation Radio (NATO)', subtitle: 'Phonk · HTTPS поток .mp3', format: 'MP3 128k', sourceType: 'radio', url: 'https://radio.mxnticek.eu/listen/phonk/128.mp3' },
   { id: 'rad_nightride', title: 'Nightride FM (Synthwave)', subtitle: 'Cyberpunk / Synthwave · HTTPS 320k', format: 'MP3 320k', sourceType: 'radio', url: 'https://stream.nightride.fm/nightride.mp3' },
   { id: 'rad_181power', title: '181.FM Power (US Hits)', subtitle: 'US Top 40 · HTTPS поток .mp3', format: 'MP3 128k', sourceType: 'radio', url: 'https://listen.181fm.com/181-power_128k.mp3' },
+  { id: 'rad_eurodance90', title: 'EuroDance 90 (Pan-European)', subtitle: 'Eurodance / Italo · HTTPS .mp3', format: 'MP3 128k', sourceType: 'radio', url: 'https://stream-eurodance90.fr/radio/8000/128.mp3' },
+  { id: 'rad_darksynth', title: 'Nightride FM — Darksynth', subtitle: 'TFR Vibe / Darksynth · HTTPS 320k', format: 'MP3 320k', sourceType: 'radio', url: 'https://stream.nightride.fm/darksynth.mp3' },
+  { id: 'rad_sprawl_hard', title: 'Sprawl FM — SLAG', subtitle: 'Industrial / EBM / Darksynth · HTTPS', format: 'MP3 128k', sourceType: 'radio', url: 'https://sprawlfm.com/sprawl-hard' },
 ];
 
 export const ARCHIVE_TRACKS: TrackItem[] = (archiveRaw as Array<{
