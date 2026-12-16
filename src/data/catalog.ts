@@ -67,6 +67,10 @@ export const RADIO_STATIONS: TrackItem[] = [
   { id: 'rad_record', title: 'Radio Record (Russian Hits)', subtitle: 'HTTPS поток', format: 'AAC HTTPS', sourceType: 'radio', url: 'https://radiorecord.hostingradio.ru/russianhits96.aacp' },
   { id: 'rad_humor', title: 'Юмор FM', subtitle: 'Прямой поток', format: 'AAC', sourceType: 'radio', url: 'http://pub0101.101.ru:8000/stream/air/aac/64/102' },
   { id: 'rad_dfm', title: 'DFM Дискач 90-х', subtitle: 'HTTPS поток', format: 'AAC+ HTTPS', sourceType: 'radio', url: 'https://dfm-disc90.hostingradio.ru/disc9096.aacp' },
+  { id: 'rad_zfm', title: 'Z-FM Фронтовое радио', subtitle: 'Прямой поток · Icecast .mp3', format: 'MP3 128k', sourceType: 'radio', url: 'http://node0.craftradio.ru:8000/193_CB039DF9' },
+  { id: 'rad_phonk_nation', title: 'Phonk Nation Radio (NATO)', subtitle: 'Phonk · HTTPS поток .mp3', format: 'MP3 128k', sourceType: 'radio', url: 'https://radio.mxnticek.eu/listen/phonk/128.mp3' },
+  { id: 'rad_nightride', title: 'Nightride FM (Synthwave)', subtitle: 'Cyberpunk / Synthwave · HTTPS 320k', format: 'MP3 320k', sourceType: 'radio', url: 'https://stream.nightride.fm/nightride.mp3' },
+  { id: 'rad_181power', title: '181.FM Power (US Hits)', subtitle: 'US Top 40 · HTTPS поток .mp3', format: 'MP3 128k', sourceType: 'radio', url: 'https://listen.181fm.com/181-power_128k.mp3' },
 ];
 
 export const ARCHIVE_TRACKS: TrackItem[] = (archiveRaw as Array<{
