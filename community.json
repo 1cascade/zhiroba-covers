@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:19:46Z",
+  "updatedAt": "2026-12-16T21:22:47Z",
   "tracks": [
+    {
+      "id": "fp_lampochki",
+      "title": "Лампочки",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lampochki.mp3",
+      "path": "custom/lampochki.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 195,
+      "sizeBytes": 4700204,
+      "addedBy": "Kitty",
+      "addedAt": "2026-12-16T21:22:47Z"
+    },
     {
       "id": "fp_superfresh",
       "title": "SUPERFRESH",
