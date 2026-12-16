@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:27:32.548Z",
+  "updatedAt": "2026-12-16T21:28:45.042Z",
   "tracks": [
+    {
+      "id": "fp_mzlff-v-pryainochnom-domike",
+      "title": "мзлфф в пряиночном домике",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mzlff-v-pryainochnom-domike.mp3",
+      "path": "custom/mzlff-v-pryainochnom-domike.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6914925,
+      "addedBy": "makarchuuk (PENIS)",
+      "addedAt": "2026-12-16T21:28:44.688Z"
+    },
     {
       "id": "fp_diss-na-gensukhu-ot-mzlff",
       "title": "Дисс на генсуху от мзлфф",
