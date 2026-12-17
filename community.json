@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T00:30:40.992Z",
+  "updatedAt": "2026-12-17T00:33:47Z",
   "tracks": [
+    {
+      "id": "fp_tikhiy-ogonek",
+      "title": "Тихий огонек",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tikhiy-ogonek.mp3",
+      "path": "custom/tikhiy-ogonek.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 256,
+      "sizeBytes": 6164396,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-17T00:33:47Z"
+    },
     {
       "id": "fp_mxqtpdm5_artimon-tikhiy-o",
       "title": "Artimon (Тихий Огонек)",
