@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T22:38:29Z",
+  "updatedAt": "2026-12-17T00:30:40.992Z",
   "tracks": [
+    {
+      "id": "fp_mxqtpdm5_artimon-tikhiy-o",
+      "title": "Artimon (Тихий Огонек)",
+      "url": "https://www.youtube.com/watch?v=XiBZgH7BWxw",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-17T00:30:40.685Z"
+    },
     {
       "id": "fp_mukha-tsokotukha-multfilm-skazka-dlya-detey",
       "title": "🐝✨ Муха-Цокотуха ✨🕷️ Мультфильм-сказка для детей",
