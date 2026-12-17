@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T10:06:29.751Z",
+  "updatedAt": "2026-12-17T18:57:56Z",
   "tracks": [
+    {
+      "id": "fp_gimn-krasnodarskogo-kraya-ty-kuban-ty-nasha-rodina-eng-subs",
+      "title": "Гимн Краснодарского края - \"Ты, Кубань, ты наша Родина\" [Eng subs]",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gimn-krasnodarskogo-kraya-ty-kuban-ty-nasha-rodina-eng-subs.mp3",
+      "path": "custom/gimn-krasnodarskogo-kraya-ty-kuban-ty-nasha-rodina-eng-subs.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 285,
+      "sizeBytes": 6844076,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-17T18:57:56Z"
+    },
     {
       "id": "fp_kavkaz",
       "title": "Кавказ",
