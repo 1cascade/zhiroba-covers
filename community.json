@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T00:33:47Z",
+  "updatedAt": "2026-12-17T09:52:29Z",
   "tracks": [
+    {
+      "id": "fp_rvsn",
+      "title": "РВСН",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/rvsn.mp3",
+      "path": "custom/rvsn.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 240,
+      "sizeBytes": 5766380,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-17T09:52:29Z"
+    },
     {
       "id": "fp_tikhiy-ogonek",
       "title": "Тихий огонек",
