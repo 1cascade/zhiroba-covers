@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T09:52:29Z",
+  "updatedAt": "2026-12-17T10:06:29.751Z",
   "tracks": [
+    {
+      "id": "fp_kavkaz",
+      "title": "Кавказ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kavkaz.mp3",
+      "path": "custom/kavkaz.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4583853,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-17T10:06:29.371Z"
+    },
     {
       "id": "fp_rvsn",
       "title": "РВСН",
