@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:59:19Z",
+  "updatedAt": "2026-12-17T19:12:25.254Z",
   "tracks": [
+    {
+      "id": "fp_gimn-kubani",
+      "title": "гимн кубани",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gimn-kubani.mp3",
+      "path": "custom/gimn-kubani.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 11407197,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-17T19:12:25.010Z"
+    },
     {
       "id": "fp_gimn-krasnodarskogo-kraya-ty-kuban-ty-nasha-rodina-eng-subs",
       "title": "Гимн Краснодарского края - \"Ты, Кубань, ты наша Родина\" [Eng subs]",
