@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T19:12:25.254Z",
+  "updatedAt": "2026-12-17T19:18:50Z",
   "tracks": [
+    {
+      "id": "fp_bloody-devastation-grace-ost",
+      "title": "BLOODY DEVASTATION - Grace OST",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bloody-devastation-grace-ost.mp3",
+      "path": "custom/bloody-devastation-grace-ost.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 219,
+      "sizeBytes": 5272748,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-17T19:18:50Z"
+    },
     {
       "id": "fp_gimn-kubani",
       "title": "гимн кубани",
