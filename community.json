@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T17:54:58.866Z",
+  "updatedAt": "2026-12-18T18:01:29Z",
   "tracks": [
+    {
+      "id": "fp_niti-dila-zabyla-remix",
+      "title": "NITI DILA - Забыла (Remix)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/niti-dila-zabyla-remix.mp3",
+      "path": "custom/niti-dila-zabyla-remix.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 181,
+      "sizeBytes": 4354604,
+      "addedBy": "Veless",
+      "addedAt": "2026-12-18T18:01:29Z"
+    },
     {
       "id": "fp_ya-rvu-tyolku",
       "title": "Я рву тёлку",
