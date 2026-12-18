@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T18:42:22.989Z",
+  "updatedAt": "2026-12-18T19:01:55.666Z",
   "tracks": [
+    {
+      "id": "fp_pt3rro-na-ukraine-vypal-grad-themp3-info",
+      "title": "pt3rro_-_na_Ukraine_vypal_grad_(TheMP3.Info)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pt3rro-na-ukraine-vypal-grad-themp3-info.mp3",
+      "path": "custom/pt3rro-na-ukraine-vypal-grad-themp3-info.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2080644,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-18T19:01:55.254Z"
+    },
     {
       "id": "fp_bad-to-the-bonehead-ya-russkiy-muzce-com",
       "title": "Bad To The Bonehead - Я Русский! [muzce.com]",
