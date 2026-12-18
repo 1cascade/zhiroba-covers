@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T19:18:50Z",
+  "updatedAt": "2026-12-18T10:53:44Z",
   "tracks": [
+    {
+      "id": "fp_https-on-soundcloud-com-vslmfushh7zl1rng7r",
+      "title": "https-on-soundcloud-com-vslmfushh7zl1rng7r",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-on-soundcloud-com-vslmfushh7zl1rng7r.mp3",
+      "path": "custom/https-on-soundcloud-com-vslmfushh7zl1rng7r.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 150,
+      "sizeBytes": 3614444,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-18T10:53:44Z"
+    },
     {
       "id": "fp_bloody-devastation-grace-ost",
       "title": "BLOODY DEVASTATION - Grace OST",
