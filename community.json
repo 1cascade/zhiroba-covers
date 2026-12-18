@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T15:03:19Z",
+  "updatedAt": "2026-12-18T15:09:48Z",
   "tracks": [
+    {
+      "id": "fp_nezhegol-na-mogilakh-geroev",
+      "title": "Nezhegol - На могилах героев",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nezhegol-na-mogilakh-geroev.mp3",
+      "path": "custom/nezhegol-na-mogilakh-geroev.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 234,
+      "sizeBytes": 5626412,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-18T15:09:48Z"
+    },
     {
       "id": "fp_gimn-rossiyskoy-federatsii",
       "title": "Гимн Российской Федерации",
