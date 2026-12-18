@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:01:55.666Z",
+  "updatedAt": "2026-12-18T19:36:24.067Z",
   "tracks": [
+    {
+      "id": "fp_vrata-overtona-otorvali",
+      "title": "Врата_Овертона_-_Оторвали",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vrata-overtona-otorvali.mp3",
+      "path": "custom/vrata-overtona-otorvali.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2194704,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-18T19:36:23.734Z"
+    },
     {
       "id": "fp_pt3rro-na-ukraine-vypal-grad-themp3-info",
       "title": "pt3rro_-_na_Ukraine_vypal_grad_(TheMP3.Info)",
