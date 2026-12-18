@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T15:09:48Z",
+  "updatedAt": "2026-12-18T17:54:58.866Z",
   "tracks": [
+    {
+      "id": "fp_ya-rvu-tyolku",
+      "title": "Я рву тёлку",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ya-rvu-tyolku.m4a",
+      "path": "custom/ya-rvu-tyolku.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2195241,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-18T17:54:58.410Z"
+    },
     {
       "id": "fp_nezhegol-na-mogilakh-geroev",
       "title": "Nezhegol - На могилах героев",
