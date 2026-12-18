@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T18:01:29Z",
+  "updatedAt": "2026-12-18T18:42:22.989Z",
   "tracks": [
+    {
+      "id": "fp_bad-to-the-bonehead-ya-russkiy-muzce-com",
+      "title": "Bad To The Bonehead - Я Русский! [muzce.com]",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bad-to-the-bonehead-ya-russkiy-muzce-com.mp3",
+      "path": "custom/bad-to-the-bonehead-ya-russkiy-muzce-com.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6684258,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-18T18:42:22.602Z"
+    },
     {
       "id": "fp_niti-dila-zabyla-remix",
       "title": "NITI DILA - Забыла (Remix)",
