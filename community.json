@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:20:13Z",
+  "updatedAt": "2026-12-18T14:22:08Z",
   "tracks": [
+    {
+      "id": "fp_kino-zvezda-po-imeni-solntse",
+      "title": "Кино - звезда по имени Солнце",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kino-zvezda-po-imeni-solntse.mp3",
+      "path": "custom/kino-zvezda-po-imeni-solntse.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 225,
+      "sizeBytes": 5418968,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-18T14:22:08Z"
+    },
     {
       "id": "fp_korn-ball-tongue",
       "title": "KoRn - Ball tongue",
