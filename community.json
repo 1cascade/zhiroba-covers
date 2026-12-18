@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T12:51:09Z",
+  "updatedAt": "2026-12-18T13:53:59Z",
   "tracks": [
+    {
+      "id": "fp_deftones-change",
+      "title": "Deftones-Change",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/deftones-change.mp3",
+      "path": "custom/deftones-change.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 184,
+      "sizeBytes": 4422568,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-18T13:53:59Z"
+    },
     {
       "id": "fp_black-sabbath-paranoid-official-audio",
       "title": "Black Sabbath - Paranoid (Official Audio)",
