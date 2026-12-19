@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:36:24.067Z",
+  "updatedAt": "2026-12-19T04:36:24Z",
   "tracks": [
+    {
+      "id": "fp_oiia-oiia",
+      "title": "OIIA OIIA",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/oiia-oiia.mp3",
+      "path": "custom/oiia-oiia.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 134,
+      "sizeBytes": 3233132,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-19T04:36:24Z"
+    },
     {
       "id": "fp_vrata-overtona-otorvali",
       "title": "Врата_Овертона_-_Оторвали",
