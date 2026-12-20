@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T04:36:24Z",
+  "updatedAt": "2026-12-20T15:56:38.575Z",
   "tracks": [
+    {
+      "id": "fp_svo-kaver-zhirobas-ariel",
+      "title": "СВО КАВЕР ЖИРОБАС АРИЭЛЬ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/svo-kaver-zhirobas-ariel.mp3",
+      "path": "custom/svo-kaver-zhirobas-ariel.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6234573,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-20T15:56:38.108Z"
+    },
     {
       "id": "fp_oiia-oiia",
       "title": "OIIA OIIA",
