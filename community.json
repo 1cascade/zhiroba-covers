@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T22:04:56Z",
+  "updatedAt": "2026-12-24T22:08:28Z",
   "tracks": [
+    {
+      "id": "fp_my-pierwsza-brygada-legiony-to-tekst",
+      "title": "My Pierwsza Brygada - Legiony To TEKST",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/my-pierwsza-brygada-legiony-to-tekst.mp3",
+      "path": "custom/my-pierwsza-brygada-legiony-to-tekst.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 176,
+      "sizeBytes": 4225580,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-24T22:08:28Z"
+    },
     {
       "id": "fp_https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
       "title": "https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
