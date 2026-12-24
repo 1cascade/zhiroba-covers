@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T21:18:26Z",
+  "updatedAt": "2026-12-24T21:47:59.854Z",
   "tracks": [
+    {
+      "id": "fp_ded-blond-vsego-lish-drug",
+      "title": "дед блонд - всего лишь друг",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ded-blond-vsego-lish-drug.mp3",
+      "path": "custom/ded-blond-vsego-lish-drug.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8547027,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-24T21:47:59.624Z"
+    },
     {
       "id": "fp_good-morning-vietnam-intro-music",
       "title": "Good Morning Vietnam Intro Music",
