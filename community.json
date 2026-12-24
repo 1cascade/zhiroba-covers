@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T21:47:59.854Z",
+  "updatedAt": "2026-12-24T22:04:56Z",
   "tracks": [
+    {
+      "id": "fp_https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
+      "title": "https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-raw-githubusercontent-com-1cascade-zhiroba-covers-main.mp3",
+      "path": "custom/https-raw-githubusercontent-com-1cascade-zhiroba-covers-main.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 145,
+      "sizeBytes": 3488300,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-24T22:04:56Z"
+    },
     {
       "id": "fp_ded-blond-vsego-lish-drug",
       "title": "дед блонд - всего лишь друг",
