@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T15:56:38.575Z",
+  "updatedAt": "2026-12-24T21:18:26Z",
   "tracks": [
+    {
+      "id": "fp_good-morning-vietnam-intro-music",
+      "title": "Good Morning Vietnam Intro Music",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/good-morning-vietnam-intro-music.mp3",
+      "path": "custom/good-morning-vietnam-intro-music.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 145,
+      "sizeBytes": 3488300,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-24T21:18:26Z"
+    },
     {
       "id": "fp_svo-kaver-zhirobas-ariel",
       "title": "СВО КАВЕР ЖИРОБАС АРИЭЛЬ",
