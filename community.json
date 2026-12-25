@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T15:44:29Z",
+  "updatedAt": "2026-12-25T20:45:45.707Z",
   "tracks": [
+    {
+      "id": "fp_my3gmsjq_speed",
+      "title": "speed",
+      "url": "https://mp3party.net/yabanner?url=https%3A%2F%2Fdl2.mp3party.net%2Fdownload%2F11545583",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-25T20:45:45.350Z"
+    },
     {
       "id": "fp_hava-nagila",
       "title": "hava nagila",
