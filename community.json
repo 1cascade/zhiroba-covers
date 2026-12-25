@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:44:23.204Z",
+  "updatedAt": "2026-12-25T15:33:39Z",
   "tracks": [
+    {
+      "id": "fp_1",
+      "title": "1",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/1.mp3",
+      "path": "custom/1.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 109,
+      "sizeBytes": 2638124,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-25T15:33:39Z"
+    },
     {
       "id": "fp_brr-brr-patapim-alarm-clock",
       "title": "brr-brr-patapim-alarm-clock",
