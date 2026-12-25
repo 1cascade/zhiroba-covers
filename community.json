@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:45:45.707Z",
+  "updatedAt": "2026-12-25T20:46:36.862Z",
   "tracks": [
+    {
+      "id": "fp_dbckwood-speed",
+      "title": "dbckwood speed",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dbckwood-speed.mp3",
+      "path": "custom/dbckwood-speed.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3454443,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-25T20:46:36.621Z"
+    },
     {
       "id": "fp_my3gmsjq_speed",
       "title": "speed",
