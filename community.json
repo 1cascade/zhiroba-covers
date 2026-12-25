@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T12:19:16Z",
+  "updatedAt": "2026-12-25T13:30:11.406Z",
   "tracks": [
+    {
+      "id": "fp_govno",
+      "title": "govno",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/govno.mp3",
+      "path": "custom/govno.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3083109,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-25T13:30:11.159Z"
+    },
     {
       "id": "fp_novogodniy-kuplinov",
       "title": "Новогодний куплинов",
