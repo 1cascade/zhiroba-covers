@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T15:40:12.660Z",
+  "updatedAt": "2026-12-25T15:44:29Z",
   "tracks": [
+    {
+      "id": "fp_hava-nagila",
+      "title": "hava nagila",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/hava-nagila.mp3",
+      "path": "custom/hava-nagila.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 220,
+      "sizeBytes": 5294060,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-25T15:44:29Z"
+    },
     {
       "id": "fp_my35pur1_fegvfrtvgvbf",
       "title": "fegvfrtvgvbf",
