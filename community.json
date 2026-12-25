@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:37:14Z",
+  "updatedAt": "2026-12-25T13:44:23.204Z",
   "tracks": [
+    {
+      "id": "fp_brr-brr-patapim-alarm-clock",
+      "title": "brr-brr-patapim-alarm-clock",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/brr-brr-patapim-alarm-clock.mp3",
+      "path": "custom/brr-brr-patapim-alarm-clock.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 299349,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-25T13:44:22.927Z"
+    },
     {
       "id": "fp_novogodniy-kuplinov",
       "title": "Новогодний куплинов",
