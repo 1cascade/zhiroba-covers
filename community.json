@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:30:11.406Z",
+  "updatedAt": "2026-12-25T13:32:33.956Z",
   "tracks": [
+    {
+      "id": "fp_pisun",
+      "title": "pisun",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pisun.mp3",
+      "path": "custom/pisun.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 300513,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-25T13:32:33.720Z"
+    },
     {
       "id": "fp_govno",
       "title": "govno",
