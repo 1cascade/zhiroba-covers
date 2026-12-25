@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T15:33:39Z",
+  "updatedAt": "2026-12-25T15:40:12.660Z",
   "tracks": [
+    {
+      "id": "fp_my35pur1_fegvfrtvgvbf",
+      "title": "fegvfrtvgvbf",
+      "url": "https://music.yandex.ru/album/38174183/track/142801267?utm_source=web&utm_medium=copy_link",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-25T15:40:12.397Z"
+    },
     {
       "id": "fp_1",
       "title": "1",
