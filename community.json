@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:47:31.352Z",
+  "updatedAt": "2026-12-25T23:51:05.284Z",
   "tracks": [
+    {
+      "id": "fp_detskaya-travma-cupsize",
+      "title": "детская травма - Cupsize",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/detskaya-travma-cupsize.mp3",
+      "path": "custom/detskaya-travma-cupsize.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5325213,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-25T23:51:05.028Z"
+    },
     {
       "id": "fp_gas-gas-gas",
       "title": "Gas Gas Gas",
