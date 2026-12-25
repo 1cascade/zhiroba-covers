@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:46:36.862Z",
+  "updatedAt": "2026-12-25T20:47:31.352Z",
   "tracks": [
+    {
+      "id": "fp_gas-gas-gas",
+      "title": "Gas Gas Gas",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gas-gas-gas.mp3",
+      "path": "custom/gas-gas-gas.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10957380,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-25T20:47:31.102Z"
+    },
     {
       "id": "fp_dbckwood-speed",
       "title": "dbckwood speed",
