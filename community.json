@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T09:46:21.338Z",
+  "updatedAt": "2026-12-26T10:20:53.671Z",
   "tracks": [
+    {
+      "id": "fp_my49r29w_toka-ne-bosya",
+      "title": "ТОКА НЕ БОСЯ",
+      "url": "https://music.yandex.ru/album/39788657/track/146305976?utm_source=web&utm_medium=copy_link",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T10:20:53.444Z"
+    },
     {
       "id": "fp_belye-dyadi-v-afrike-rpg",
       "title": "белые дяди в африке рпг",
