@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T10:20:53.671Z",
+  "updatedAt": "2026-12-26T10:23:25.032Z",
   "tracks": [
+    {
+      "id": "fp_my49uaxv_tishiny-khochu",
+      "title": "ТИШИНЫ ХОЧУ",
+      "url": "https://music.yandex.ru/album/5018752/track/39004723?utm_source=web&utm_medium=copy_link",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T10:23:24.643Z"
+    },
     {
       "id": "fp_my49r29w_toka-ne-bosya",
       "title": "ТОКА НЕ БОСЯ",
