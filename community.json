@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:35:35.015Z",
+  "updatedAt": "2026-12-26T21:05:00.942Z",
   "tracks": [
+    {
+      "id": "fp_aleksandr-pistoletov-ya-stal-novym-piratom-hitmo-net",
+      "title": "Александр Пистолетов - я стал новым пиратом (hitmo.net)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/aleksandr-pistoletov-ya-stal-novym-piratom-hitmo-net.mp3",
+      "path": "custom/aleksandr-pistoletov-ya-stal-novym-piratom-hitmo-net.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9649632,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T21:05:00.713Z"
+    },
     {
       "id": "fp_velikiy-vitiok",
       "title": "Velikiy, VITIOK.C - Буду пьяным",
