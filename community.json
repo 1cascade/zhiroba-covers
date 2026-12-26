@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T21:05:00.942Z",
+  "updatedAt": "2026-12-26T21:57:01.484Z",
   "tracks": [
+    {
+      "id": "fp_tri-dnya-dozhdya-demony",
+      "title": "Три дня дождя - Демоны",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tri-dnya-dozhdya-demony.ogg",
+      "path": "custom/tri-dnya-dozhdya-demony.ogg",
+      "format": "OGG",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2830338,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T21:57:01.240Z"
+    },
     {
       "id": "fp_aleksandr-pistoletov-ya-stal-novym-piratom-hitmo-net",
       "title": "Александр Пистолетов - я стал новым пиратом (hitmo.net)",
