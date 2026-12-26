@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:46:55.836Z",
+  "updatedAt": "2026-12-26T13:43:43Z",
   "tracks": [
+    {
+      "id": "fp_israel",
+      "title": "israel",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/israel.mp3",
+      "path": "custom/israel.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 162,
+      "sizeBytes": 3911084,
+      "addedBy": "папа римский",
+      "addedAt": "2026-12-26T13:43:43Z"
+    },
     {
       "id": "fp_tyanet-vniz",
       "title": "тянет вниз",
