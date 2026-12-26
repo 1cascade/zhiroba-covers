@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T21:57:01.484Z",
+  "updatedAt": "2026-12-26T22:04:52Z",
   "tracks": [
+    {
+      "id": "fp_za-dengi-da",
+      "title": "ЗА ДЕНЬГИ ДА",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/za-dengi-da.mp3",
+      "path": "custom/za-dengi-da.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 119,
+      "sizeBytes": 2869100,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T22:04:52Z"
+    },
     {
       "id": "fp_tri-dnya-dozhdya-demony",
       "title": "Три дня дождя - Демоны",
