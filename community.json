@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T17:53:02.670Z",
+  "updatedAt": "2026-12-26T19:35:35.015Z",
   "tracks": [
+    {
+      "id": "fp_velikiy-vitiok",
+      "title": "Velikiy, VITIOK.C - Буду пьяным",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/velikiy-vitiok.ogg",
+      "path": "custom/velikiy-vitiok.ogg",
+      "format": "OGG",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1845858,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T19:35:34.816Z"
+    },
     {
       "id": "fp_3-bam-bam-bam-my-strelyaem-po-hohlam-bassboost-skysound-cc",
       "title": "3_-_Bam_bam_bam_my_strelyaem_po_hohlam_bassboost_(SkySound.cc)",
