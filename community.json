@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:43:43Z",
+  "updatedAt": "2026-12-26T14:52:24Z",
   "tracks": [
+    {
+      "id": "fp_izh-412",
+      "title": "иж 412",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/izh-412.mp3",
+      "path": "custom/izh-412.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 252,
+      "sizeBytes": 6050348,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T14:52:24Z"
+    },
     {
       "id": "fp_israel",
       "title": "israel",
