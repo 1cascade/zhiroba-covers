@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:04:52Z",
+  "updatedAt": "2026-12-26T22:24:55.154Z",
   "tracks": [
+    {
+      "id": "fp_sneg-9-gramm",
+      "title": "снег 9 грамм",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sneg-9-gramm.mp3",
+      "path": "custom/sneg-9-gramm.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6256893,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T22:24:54.672Z"
+    },
     {
       "id": "fp_za-dengi-da",
       "title": "ЗА ДЕНЬГИ ДА",
