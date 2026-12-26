@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T00:52:35Z",
+  "updatedAt": "2026-12-26T01:06:12Z",
   "tracks": [
+    {
+      "id": "fp_tri-dnya-dozhdya-dronami-svo-kaver",
+      "title": "Три дня дождя - Дронами (СВО КАВЕР)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tri-dnya-dozhdya-dronami-svo-kaver.mp3",
+      "path": "custom/tri-dnya-dozhdya-dronami-svo-kaver.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 204,
+      "sizeBytes": 4906412,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-26T01:06:12Z"
+    },
     {
       "id": "fp_cupsize-ty-lyubish-svo-svo-kaver",
       "title": "CUPSIZE - Ты любишь СВО (СВО КАВЕР)",
