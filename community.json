@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T01:18:44Z",
+  "updatedAt": "2026-12-26T09:46:21.338Z",
   "tracks": [
+    {
+      "id": "fp_belye-dyadi-v-afrike-rpg",
+      "title": "белые дяди в африке рпг",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/belye-dyadi-v-afrike-rpg.mp3",
+      "path": "custom/belye-dyadi-v-afrike-rpg.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4750776,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T09:46:21.121Z"
+    },
     {
       "id": "fp_6-kadrov-svo-kaver",
       "title": "6 кадров (СВО КАВЕР)",
