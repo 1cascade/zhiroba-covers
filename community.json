@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T16:13:44Z",
+  "updatedAt": "2026-12-26T17:53:02.670Z",
   "tracks": [
+    {
+      "id": "fp_3-bam-bam-bam-my-strelyaem-po-hohlam-bassboost-skysound-cc",
+      "title": "3_-_Bam_bam_bam_my_strelyaem_po_hohlam_bassboost_(SkySound.cc)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/3-bam-bam-bam-my-strelyaem-po-hohlam-bassboost-skysound-cc.mp3",
+      "path": "custom/3-bam-bam-bam-my-strelyaem-po-hohlam-bassboost-skysound-cc.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6595023,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T17:53:02.146Z"
+    },
     {
       "id": "fp_polskaya-svo-korova",
       "title": "Польская СВО корова",
