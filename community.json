@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T00:02:35.287Z",
+  "updatedAt": "2026-12-26T00:52:35Z",
   "tracks": [
+    {
+      "id": "fp_cupsize-ty-lyubish-svo-svo-kaver",
+      "title": "CUPSIZE - Ты любишь СВО (СВО КАВЕР)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/cupsize-ty-lyubish-svo-svo-kaver.mp3",
+      "path": "custom/cupsize-ty-lyubish-svo-svo-kaver.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 144,
+      "sizeBytes": 3465260,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-26T00:52:35Z"
+    },
     {
       "id": "fp_dyavol-cupsize",
       "title": "Дьявол! - Cupsize",
