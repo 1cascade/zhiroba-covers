@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T23:51:05.284Z",
+  "updatedAt": "2026-12-26T00:02:35.287Z",
   "tracks": [
+    {
+      "id": "fp_dyavol-cupsize",
+      "title": "Дьявол! - Cupsize",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dyavol-cupsize.mp3",
+      "path": "custom/dyavol-cupsize.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8436759,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T00:02:34.899Z"
+    },
     {
       "id": "fp_detskaya-travma-cupsize",
       "title": "детская травма - Cupsize",
