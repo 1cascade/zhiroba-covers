@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T14:52:24Z",
+  "updatedAt": "2026-12-26T16:10:23Z",
   "tracks": [
+    {
+      "id": "fp_polskaya-svo-korova",
+      "title": "Польская СВО корова",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/polskaya-svo-korova.mp3",
+      "path": "custom/polskaya-svo-korova.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 136,
+      "sizeBytes": 3265388,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-26T16:10:23Z"
+    },
     {
       "id": "fp_izh-412",
       "title": "иж 412",
