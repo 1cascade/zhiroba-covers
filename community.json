@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T01:06:12Z",
+  "updatedAt": "2026-12-26T01:11:19Z",
   "tracks": [
+    {
+      "id": "fp_villian-madk1d-dinastiya-svo-kaver",
+      "title": "VILLIAN, madk1d - ДИНАСТИЯ (СВО КАВЕР)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/villian-madk1d-dinastiya-svo-kaver.mp3",
+      "path": "custom/villian-madk1d-dinastiya-svo-kaver.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 163,
+      "sizeBytes": 3921452,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-26T01:11:19Z"
+    },
     {
       "id": "fp_tri-dnya-dozhdya-dronami-svo-kaver",
       "title": "Три дня дождя - Дронами (СВО КАВЕР)",
