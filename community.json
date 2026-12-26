@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T01:11:19Z",
+  "updatedAt": "2026-12-26T01:18:44Z",
   "tracks": [
+    {
+      "id": "fp_6-kadrov-svo-kaver",
+      "title": "6 кадров (СВО КАВЕР)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/6-kadrov-svo-kaver.mp3",
+      "path": "custom/6-kadrov-svo-kaver.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 47,
+      "sizeBytes": 1131884,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-26T01:18:44Z"
+    },
     {
       "id": "fp_villian-madk1d-dinastiya-svo-kaver",
       "title": "VILLIAN, madk1d - ДИНАСТИЯ (СВО КАВЕР)",
