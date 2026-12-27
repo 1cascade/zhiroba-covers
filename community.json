@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:27:14.091Z",
+  "updatedAt": "2026-12-27T21:28:23.733Z",
   "tracks": [
+    {
+      "id": "fp_my6d1bgt_myortvyy-gorod",
+      "title": "мёртвый город",
+      "url": "https://musictime.ru/song/9825572",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:28:23.117Z"
+    },
     {
       "id": "fp_my6cztpq_v-diapazone",
       "title": "в диапазоне",
