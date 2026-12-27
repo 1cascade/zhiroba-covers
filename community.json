@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:53:36Z",
+  "updatedAt": "2026-12-27T01:31:19Z",
   "tracks": [
+    {
+      "id": "fp_bi-2-polkovniku-nikto-ne-pishet",
+      "title": "БИ-2 Полковнику никто не пишет",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bi-2-polkovniku-nikto-ne-pishet.mp3",
+      "path": "custom/bi-2-polkovniku-nikto-ne-pishet.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 243,
+      "sizeBytes": 5838380,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-27T01:31:19Z"
+    },
     {
       "id": "fp_geroi-roa",
       "title": "Герои РОА",
