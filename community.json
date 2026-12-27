@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:17:47Z",
+  "updatedAt": "2026-12-27T21:19:48Z",
   "tracks": [
+    {
+      "id": "fp_99-problems",
+      "title": "99 Problems",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/99-problems.mp3",
+      "path": "custom/99-problems.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 159,
+      "sizeBytes": 3820076,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:19:48Z"
+    },
     {
       "id": "fp_dezhavyu",
       "title": "Дежавю",
