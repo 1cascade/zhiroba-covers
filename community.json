@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:16:27Z",
+  "updatedAt": "2026-12-27T19:21:18.584Z",
   "tracks": [
+    {
+      "id": "fp_my68hvtg_https-zvuk-com-t",
+      "title": "https://zvuk.com/track/160207549",
+      "url": "https://zvuk.com/track/160207549",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T19:21:17.908Z"
+    },
     {
       "id": "fp_https-www-youtube-com-watch-v-azwwlqdy8ne",
       "title": "https://www.youtube.com/watch?v=aZWWlqDy8nE",
