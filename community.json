@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:30:31Z",
+  "updatedAt": "2026-12-27T09:55:49.389Z",
   "tracks": [
+    {
+      "id": "fp_guf-pismo-domoy",
+      "title": "GUF - Письмо домой",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/guf-pismo-domoy.mp3",
+      "path": "custom/guf-pismo-domoy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 11190252,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T09:55:48.762Z"
+    },
     {
       "id": "fp_tvoya-nezhnaya-pokhodka-timur-mutsuraev-tekst-pesni",
       "title": "Твоя нежная походка-Тимур Муцураев.Текст песни",
