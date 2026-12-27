@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:11:11.645Z",
+  "updatedAt": "2026-12-27T20:31:24.108Z",
   "tracks": [
+    {
+      "id": "fp_dj-univxrsel-turn-the-fuck-up",
+      "title": "DJ_UNIVXRSEL_-_TURN_THE_FUCK_UP",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dj-univxrsel-turn-the-fuck-up.mp3",
+      "path": "custom/dj-univxrsel-turn-the-fuck-up.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3317683,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T20:31:23.545Z"
+    },
     {
       "id": "fp_cha-shcha",
       "title": "ча ща",
