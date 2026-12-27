@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:20:15Z",
+  "updatedAt": "2026-12-27T18:24:44Z",
   "tracks": [
+    {
+      "id": "fp_https-storage9-lightaudio-ru-dm-39924482-11921b81d-akim-20ap",
+      "title": "https-storage9-lightaudio-ru-dm-39924482-11921b81d-akim-20ap",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-storage9-lightaudio-ru-dm-39924482-11921b81d-akim-20ap.mp3",
+      "path": "custom/https-storage9-lightaudio-ru-dm-39924482-11921b81d-akim-20ap.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 152,
+      "sizeBytes": 3667641,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T18:24:44Z"
+    },
     {
       "id": "fp_leto-i-arbalety",
       "title": "Лето и Арбалеты",
