@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:11:53.226Z",
+  "updatedAt": "2026-12-27T00:15:50Z",
   "tracks": [
+    {
+      "id": "fp_kavinsky-nightcall-drive",
+      "title": "Kavinsky - Nightcall \"Drive\"",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kavinsky-nightcall-drive.mp3",
+      "path": "custom/kavinsky-nightcall-drive.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 255,
+      "sizeBytes": 6130412,
+      "addedBy": "папа римский",
+      "addedAt": "2026-12-27T00:15:50Z"
+    },
     {
       "id": "fp_my53fq26_vizin-4k",
       "title": "визин 4к",
