@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T22:51:52.114Z",
+  "updatedAt": "2026-12-27T00:09:08Z",
   "tracks": [
+    {
+      "id": "fp_ryzhok-v-krayu-donbassa-svo-kaver",
+      "title": "Рыжок - В краю Донбасса (СВО КАВЕР)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ryzhok-v-krayu-donbassa-svo-kaver.mp3",
+      "path": "custom/ryzhok-v-krayu-donbassa-svo-kaver.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 203,
+      "sizeBytes": 4886252,
+      "addedBy": "1cascade",
+      "addedAt": "2026-12-27T00:09:08Z"
+    },
     {
       "id": "fp_grachi",
       "title": "Грачи",
