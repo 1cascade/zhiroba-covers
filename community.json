@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T10:19:37.956Z",
+  "updatedAt": "2026-12-27T11:15:25.213Z",
   "tracks": [
+    {
+      "id": "fp_v-krayu-magnoliy",
+      "title": "В Краю Магнолий",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/v-krayu-magnoliy.mp3",
+      "path": "custom/v-krayu-magnoliy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8295488,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T11:15:24.638Z"
+    },
     {
       "id": "fp_aleksandr-pistoletov-ya-rossiyskiy-novyy-pirat-hitmo-net",
       "title": "Александр Пистолетов - Я российский новый пират (hitmo.net)",
