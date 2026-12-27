@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:15:25.213Z",
+  "updatedAt": "2026-12-27T11:52:59.052Z",
   "tracks": [
+    {
+      "id": "fp_apachev-akim-leto-i-arbalety-armymusic-ru",
+      "title": "Апачев Аким - Лето и арбалеты (armymusic.ru)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/apachev-akim-leto-i-arbalety-armymusic-ru.mp3",
+      "path": "custom/apachev-akim-leto-i-arbalety-armymusic-ru.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3672441,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T11:52:58.482Z"
+    },
     {
       "id": "fp_v-krayu-magnoliy",
       "title": "В Краю Магнолий",
