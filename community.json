@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:52:59.052Z",
+  "updatedAt": "2026-12-27T12:56:01.762Z",
   "tracks": [
+    {
+      "id": "fp_roman-donskoj-jojo-opening-1-skysound7-com",
+      "title": "Roman_Donskoj_-_JoJo_Opening_1_(SkySound7.com)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/roman-donskoj-jojo-opening-1-skysound7-com.mp3",
+      "path": "custom/roman-donskoj-jojo-opening-1-skysound7-com.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3688365,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T12:56:01.155Z"
+    },
     {
       "id": "fp_apachev-akim-leto-i-arbalety-armymusic-ru",
       "title": "Апачев Аким - Лето и арбалеты (armymusic.ru)",
