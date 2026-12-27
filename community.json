@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:49:35.128Z",
+  "updatedAt": "2026-12-27T07:52:01.657Z",
   "tracks": [
+    {
+      "id": "fp_serega-pirat-fp-na-am",
+      "title": "Серега Пират — Фп на ам.mp3",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/serega-pirat-fp-na-am.mp3",
+      "path": "custom/serega-pirat-fp-na-am.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4288433,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T07:52:01.064Z"
+    },
     {
       "id": "fp_serega-pirat-shkola-ne-nuzhna-zvyki-com",
       "title": "Serega_pirat_-_SHkola_ne_nuzhna_(Zvyki.com)",
