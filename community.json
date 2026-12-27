@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:31:24.108Z",
+  "updatedAt": "2026-12-27T20:36:13.623Z",
   "tracks": [
+    {
+      "id": "fp_diana-gurtskaya-ne-naprasno-ya-muchilas-remix",
+      "title": "диана гурцкая не напрасно я мучилась remix",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/diana-gurtskaya-ne-naprasno-ya-muchilas-remix.mp3",
+      "path": "custom/diana-gurtskaya-ne-naprasno-ya-muchilas-remix.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3704610,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T20:36:13.008Z"
+    },
     {
       "id": "fp_dj-univxrsel-turn-the-fuck-up",
       "title": "DJ_UNIVXRSEL_-_TURN_THE_FUCK_UP",
