@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:13:20Z",
+  "updatedAt": "2026-12-27T19:16:27Z",
   "tracks": [
+    {
+      "id": "fp_https-www-youtube-com-watch-v-azwwlqdy8ne",
+      "title": "https://www.youtube.com/watch?v=aZWWlqDy8nE",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-www-youtube-com-watch-v-azwwlqdy8ne.mp3",
+      "path": "custom/https-www-youtube-com-watch-v-azwwlqdy8ne.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 60,
+      "sizeBytes": 1442348,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T19:16:27Z"
+    },
     {
       "id": "fp_vse-idet-po-planu",
       "title": "Все идет по плану",
