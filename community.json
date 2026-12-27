@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:54:12.083Z",
+  "updatedAt": "2026-12-27T18:55:55.191Z",
   "tracks": [
+    {
+      "id": "fp_sk-rval-dyrku-vivi",
+      "title": "СК рвал дырку виви",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sk-rval-dyrku-vivi.mp3",
+      "path": "custom/sk-rval-dyrku-vivi.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1749813,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T18:55:54.470Z"
+    },
     {
       "id": "fp_baka-baka-mne-sosala-babka-liko",
       "title": "BAKA BAKA мне сосала бабка лико",
