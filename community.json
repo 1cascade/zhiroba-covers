@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:46:03Z",
+  "updatedAt": "2026-12-27T21:50:11Z",
   "tracks": [
+    {
+      "id": "fp_v-krayu-donbassa",
+      "title": "В краю Донбасса",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/v-krayu-donbassa.mp3",
+      "path": "custom/v-krayu-donbassa.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 203,
+      "sizeBytes": 4886252,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-27T21:50:11Z"
+    },
     {
       "id": "fp_vindovs",
       "title": "Виндовс",
