@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:10:45Z",
+  "updatedAt": "2026-12-27T18:13:14Z",
   "tracks": [
+    {
+      "id": "fp_limonka",
+      "title": "Лимонка",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/limonka.mp3",
+      "path": "custom/limonka.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 149,
+      "sizeBytes": 3598316,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T18:13:14Z"
+    },
     {
       "id": "fp_leto-i-arbalety",
       "title": "Лето и Арбалеты",
