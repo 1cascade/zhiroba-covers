@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:04:23.481Z",
+  "updatedAt": "2026-12-27T22:16:30Z",
   "tracks": [
+    {
+      "id": "fp_supermarket",
+      "title": "СУПЕРМАРКЕТ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/supermarket.mp3",
+      "path": "custom/supermarket.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 117,
+      "sizeBytes": 2831660,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T22:16:30Z"
+    },
     {
       "id": "fp_fem-love-fotografiruyu-zakat",
       "title": "Fem.love Фотографирую Закат",
