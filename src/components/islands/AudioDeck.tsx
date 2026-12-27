@@ -117,6 +117,72 @@ function legacyCopy(text: string): boolean {
   }
 }
 
+const ALLOWED_UPLOAD_EXTS = new Set(['mp3', 'ogg', 'wav', 'm4a', 'aac']);
+const MIME_TO_EXT: Record<string, string> = {
+  'audio/mpeg': 'mp3',
+  'audio/mp3': 'mp3',
+  'audio/ogg': 'ogg',
+  'application/ogg': 'ogg',
+  'audio/wav': 'wav',
+  'audio/x-wav': 'wav',
+  'audio/wave': 'wav',
+  'audio/mp4': 'm4a',
+  'audio/x-m4a': 'm4a',
+  'audio/m4a': 'm4a',
+  'audio/aac': 'aac',
+  'audio/x-aac': 'aac',
+};
+
+function stripAudioExt(name: string): string {
+  return name.replace(/\.(mp3|ogg|wav|m4a|aac|mpeg|mpga)$/i, '');
+}
+
+function resolveUploadExt(file: File): string | null {
+  const dotIdx = file.name.lastIndexOf('.');
+  let ext = dotIdx > 0 ? file.name.slice(dotIdx + 1).toLowerCase() : '';
+  if (ext === 'mpeg' || ext === 'mpga') ext = 'mp3';
+  if (ALLOWED_UPLOAD_EXTS.has(ext)) return ext;
+  return MIME_TO_EXT[(file.type || '').toLowerCase()] || null;
+}
+
+function sendXhrPost(
+  url: string,
+  body: string,
+  contentType: string,
+  onProgress?: (loaded: number, total: number) => void
+): Promise<{ status: number; text: string }> {
+  return new Promise((resolve, reject) => {
+    const xhr = new XMLHttpRequest();
+    xhr.open('POST', url, true);
+    xhr.timeout = 180_000;
+    xhr.setRequestHeader('Content-Type', contentType);
+    if (onProgress) {
+      xhr.upload.onprogress = (ev) => {
+        if (ev.lengthComputable) onProgress(ev.loaded, ev.total);
+      };
+    }
+    xhr.onload = () => resolve({ status: xhr.status, text: xhr.responseText || '' });
+    xhr.onerror = () => reject(new TypeError('Failed to fetch'));
+    xhr.ontimeout = () =>
+      reject(new Error('Превышено время ожидания загрузки (3 мин). Проверьте скорость интернета.'));
+    xhr.onabort = () => reject(new Error('Загрузка была прервана.'));
+    xhr.send(body);
+  });
+}
+
+async function probeWorkerReachable(): Promise<boolean> {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 5000);
+  try {
+    const res = await fetch(`${WORKER_URL}/health?t=${Date.now()}`, { signal: ctrl.signal });
+    return res.ok;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 function formatShortDate(iso?: string): string {
   if (!iso) return '';
   const d = new Date(iso);
@@ -162,7 +228,7 @@ export default function AudioDeck() {
   const [upFile, setUpFile] = useState<File | null>(null);
   const [upTitle, setUpTitle] = useState('');
   const [upBusy, setUpBusy] = useState(false);
-  const [upStatus, setUpStatus] = useState<{ text: string; err?: boolean } | null>(null);
+  const [upStatus, setUpStatus] = useState<{ text: string; err?: boolean; progress?: number } | null>(null);
 
   // Direct link / Radio form state
   const [linkTitle, setLinkTitle] = useState('');
@@ -388,8 +454,12 @@ export default function AudioDeck() {
         }
       }
     } catch (err) {
+      const msg = err instanceof Error ? err.message : 'Сетевая ошибка при импорте';
+      const isNet = /failed to fetch|networkerror|load failed/i.test(msg);
       setImpStatus({
-        text: err instanceof Error ? err.message : 'Сетевая ошибка при импорте',
+        text: isNet
+          ? 'Нет связи с сервером импорта (workers.dev может быть ограничен провайдером). Включите VPN / Zapret и повторите.'
+          : msg,
         err: true,
       });
     } finally {
@@ -397,51 +467,122 @@ export default function AudioDeck() {
     }
   };
 
-  // Handler: Upload MP3 / OGG file directly to custom/ + community.json
+  // Handler: Upload MP3 / OGG file via zero-copy streaming Worker (/upload-stream) with progress & retry
   const handleUpload = async (e: React.SyntheticEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!upFile) return;
+
+    if (upFile.size === 0) {
+      setUpStatus({ text: 'Выбранный файл пустой (0 байт).', err: true });
+      return;
+    }
 
     if (upFile.size > 30 * 1024 * 1024) {
       setUpStatus({ text: 'Файл превышает лимит 30 МБ для бумбокса.', err: true });
       return;
     }
 
+    const ext = resolveUploadExt(upFile);
+    if (!ext) {
+      setUpStatus({
+        text: 'Неподдерживаемый формат файла. Разрешены: .mp3, .ogg, .wav, .m4a, .aac.',
+        err: true,
+      });
+      return;
+    }
+
     setUpBusy(true);
-    setUpStatus({ text: 'Загружаю файл в репозиторий и обновляю базу игроков...' });
+    setUpStatus({ text: 'Читаю файл...', progress: 0 });
 
     try {
       const contentBase64 = await new Promise<string>((resolve, reject) => {
         const reader = new FileReader();
-        reader.onload = () => resolve(String(reader.result).split(',')[1] || '');
+        reader.onload = () => {
+          const str = String(reader.result || '');
+          const comma = str.indexOf(',');
+          resolve(comma >= 0 ? str.slice(comma + 1) : str);
+        };
         reader.onerror = () => reject(new Error('Не удалось прочитать файл'));
         reader.readAsDataURL(upFile);
       });
 
-      const ext = (upFile.name.split('.').pop() || 'mp3').toLowerCase();
-      const filename = upTitle.trim()
-        ? `${upTitle.trim().replace(/\.[^.]+$/, '')}.${ext}`
-        : upFile.name;
+      if (!contentBase64) {
+        throw new Error('Не удалось закодировать файл');
+      }
 
-      const res = await fetch(`${WORKER_URL}/upload`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          filename,
-          title: upTitle.trim() || upFile.name.replace(/\.[^.]+$/, ''),
-          addedBy: nickname,
-          contentBase64,
-        }),
+      const cleanTitle = upTitle.trim() || stripAudioExt(upFile.name);
+      const filename = `${stripAudioExt(cleanTitle) || 'track'}.${ext}`;
+      const sizeMb = (upFile.size / (1024 * 1024)).toFixed(1);
+
+      const qs = new URLSearchParams({
+        filename,
+        title: cleanTitle,
+        addedBy: nickname,
+        len: String(contentBase64.length),
+        size: String(upFile.size),
       });
+      const streamUrl = `${WORKER_URL}/upload-stream?${qs.toString()}`;
 
-      const rawResp = await res.text();
+      let resp: { status: number; text: string } | null = null;
+      let lastErr: unknown = null;
+
+      for (let attempt = 1; attempt <= 2; attempt++) {
+        try {
+          if (attempt > 1) {
+            setUpStatus({ text: `Сбой передачи, повторяю отправку (попытка ${attempt}/2)...`, progress: 0 });
+            await new Promise((r) => setTimeout(r, 1500));
+          } else {
+            setUpStatus({ text: `Отправляю файл (${sizeMb} МБ)...`, progress: 1 });
+          }
+
+          const out = await sendXhrPost(streamUrl, contentBase64, 'text/plain', (loaded, total) => {
+            const pct = total > 0 ? Math.min(100, Math.round((loaded / total) * 100)) : 0;
+            if (pct >= 100) {
+              setUpStatus({ text: 'Файл передан, сохраняю в общую базу GitHub...', progress: 100 });
+            } else {
+              const sentMb = ((upFile.size * (loaded / total)) / (1024 * 1024)).toFixed(1);
+              setUpStatus({ text: `Загрузка: ${pct}% (${sentMb} / ${sizeMb} МБ)...`, progress: pct });
+            }
+          });
+
+          // Fallback to legacy JSON endpoint if Worker hasn't rolled out /upload-stream yet
+          if (out.status === 404 || out.status === 405) {
+            setUpStatus({ text: 'Сохраняю через резервный канал...', progress: 50 });
+            resp = await sendXhrPost(
+              `${WORKER_URL}/upload`,
+              JSON.stringify({ filename, title: cleanTitle, addedBy: nickname, contentBase64 }),
+              'application/json'
+            );
+            break;
+          }
+
+          // Retry once on transient 502/503/504/429
+          if ((out.status === 502 || out.status === 503 || out.status === 504 || out.status === 429) && attempt < 2) {
+            lastErr = new Error(`Временная ошибка сервера (${out.status})`);
+            continue;
+          }
+
+          resp = out;
+          break;
+        } catch (err) {
+          lastErr = err;
+          if (attempt >= 2) throw err;
+        }
+      }
+
+      if (!resp) {
+        throw (lastErr instanceof Error ? lastErr : new Error('Failed to fetch'));
+      }
+
       let data: { error?: string; url?: string; track?: TrackItem } = {};
-      try { data = JSON.parse(rawResp); } catch {}
-      if (!res.ok) throw new Error(data.error || `Ошибка загрузки (${res.status})`);
+      try { data = JSON.parse(resp.text); } catch {}
+      if (resp.status < 200 || resp.status >= 300) {
+        throw new Error(data.error || `Ошибка загрузки (${resp.status})`);
+      }
 
       const newTrack: TrackItem = data.track || {
         id: `fp_${Date.now().toString(36)}`,
-        title: upTitle.trim() || upFile.name.replace(/\.[^.]+$/, ''),
+        title: cleanTitle,
         url: data.url || '',
         format: ext.toUpperCase(),
         sourceType: 'upload',
@@ -460,16 +601,25 @@ export default function AudioDeck() {
       ensureSaved(newTrack);
       copyUrl(newTrack.url);
 
-      setUpStatus({ text: `Загружено! Прямая ссылка скопирована и трек добавлен в «★ Мои».` });
+      setUpStatus({ text: 'Загружено! Прямая ссылка скопирована и трек добавлен в «★ Мои».' });
       setUpFile(null);
       setUpTitle('');
       if (fileInputRef.current) fileInputRef.current.value = '';
       setTab('community');
     } catch (err) {
-      setUpStatus({
-        text: err instanceof Error ? err.message : 'Ошибка загрузки файла',
-        err: true,
-      });
+      const rawMsg = err instanceof Error ? err.message : 'Ошибка загрузки файла';
+      const isNetworkErr = /failed to fetch|networkerror|load failed/i.test(rawMsg);
+      if (isNetworkErr) {
+        const reachable = await probeWorkerReachable();
+        setUpStatus({
+          text: reachable
+            ? 'Соединение оборвалось во время отправки файла (нестабильный канал или ограничение провайдера). Повторите попытку, уменьшите размер/битрейт файла или включите VPN / Zapret.'
+            : 'Нет связи с сервером загрузки (workers.dev заблокирован провайдером или обрыв сети). Включите VPN / Zapret и повторите, либо добавьте трек через «Прямой URL».',
+          err: true,
+        });
+      } else {
+        setUpStatus({ text: rawMsg, err: true });
+      }
     } finally {
       setUpBusy(false);
     }
@@ -1157,7 +1307,15 @@ export default function AudioDeck() {
                         : 'border-[var(--color-signal)]/40 bg-[var(--color-signal)]/10 text-[var(--color-signal)]'
                     }`}
                   >
-                    {upStatus.text}
+                    <div>{upStatus.text}</div>
+                    {typeof upStatus.progress === 'number' && !upStatus.err && (
+                      <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-[var(--color-surface-inset)]">
+                        <div
+                          className="h-full rounded-full bg-[var(--color-accent)] transition-[width] duration-200"
+                          style={{ width: `${Math.max(2, upStatus.progress)}%` }}
+                        />
+                      </div>
+                    )}
                   </div>
                 )}
               </form>
