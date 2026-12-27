@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T15:10:58Z",
+  "updatedAt": "2026-12-27T15:13:23Z",
   "tracks": [
+    {
+      "id": "fp_barbi-gyorl",
+      "title": "БАРБИ ГЁРЛ))))))))))",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/barbi-gyorl.mp3",
+      "path": "custom/barbi-gyorl.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 127,
+      "sizeBytes": 3051692,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T15:13:23Z"
+    },
     {
       "id": "fp_gde-on-rabotaet",
       "title": "Где он работает?",
