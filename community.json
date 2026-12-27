@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:52:01.657Z",
+  "updatedAt": "2026-12-27T07:54:31.262Z",
   "tracks": [
+    {
+      "id": "fp_onda-andar-cachalot-81030866",
+      "title": "onda_andar_-_cachalot_81030866",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/onda-andar-cachalot-81030866.mp3",
+      "path": "custom/onda-andar-cachalot-81030866.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4832697,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T07:54:30.643Z"
+    },
     {
       "id": "fp_serega-pirat-fp-na-am",
       "title": "Серега Пират — Фп на ам.mp3",
