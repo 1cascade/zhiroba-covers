@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:33:51.563Z",
+  "updatedAt": "2026-12-27T06:41:10Z",
   "tracks": [
+    {
+      "id": "fp_moya-sueta",
+      "title": "моя суета",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/moya-sueta.mp3",
+      "path": "custom/moya-sueta.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 384,
+      "sizeBytes": 9217196,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T06:41:10Z"
+    },
     {
       "id": "fp_slavsya-respublika-nasha-zakhben-andrey",
       "title": "Славься Республика Наша - ZakhBen & Andrey",
