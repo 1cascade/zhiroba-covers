@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:29:28.373Z",
+  "updatedAt": "2026-12-27T07:49:35.128Z",
   "tracks": [
+    {
+      "id": "fp_serega-pirat-shkola-ne-nuzhna-zvyki-com",
+      "title": "Serega_pirat_-_SHkola_ne_nuzhna_(Zvyki.com)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/serega-pirat-shkola-ne-nuzhna-zvyki-com.mp3",
+      "path": "custom/serega-pirat-shkola-ne-nuzhna-zvyki-com.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1626628,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T07:49:34.545Z"
+    },
     {
       "id": "fp_fjoojgfjofgjo",
       "title": "fjoojgfjofgjo",
