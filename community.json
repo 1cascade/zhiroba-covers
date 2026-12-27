@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:42:02.331Z",
+  "updatedAt": "2026-12-27T21:46:03Z",
   "tracks": [
+    {
+      "id": "fp_vindovs",
+      "title": "Виндовс",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vindovs.mp3",
+      "path": "custom/vindovs.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 173,
+      "sizeBytes": 4160492,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:46:03Z"
+    },
     {
       "id": "fp_my6div3i_https-lmusic-kz-",
       "title": "https://lmusic.kz/mp3/big-baby-tape-kizaru-windows/735807",
