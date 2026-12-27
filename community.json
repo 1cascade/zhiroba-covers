@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:06:03.790Z",
+  "updatedAt": "2026-12-27T19:13:20Z",
   "tracks": [
+    {
+      "id": "fp_vse-idet-po-planu",
+      "title": "Все идет по плану",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vse-idet-po-planu.mp3",
+      "path": "custom/vse-idet-po-planu.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 185,
+      "sizeBytes": 4447340,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T19:13:20Z"
+    },
     {
       "id": "fp_otrakhal",
       "title": "ОТРАХАЛ",
@@ -85,18 +97,6 @@
       "sizeBytes": 3202546,
       "addedBy": "Игрок",
       "addedAt": "2026-12-27T18:51:00.552Z"
-    },
-    {
-      "id": "fp_vse-idet-po-planu",
-      "title": "все идет по плану",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vse-idet-po-planu.mp3",
-      "path": "custom/vse-idet-po-planu.mp3",
-      "format": "MP3",
-      "sourceType": "youtube",
-      "duration": 262,
-      "sizeBytes": 6304364,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-27T18:45:08Z"
     },
     {
       "id": "fp_https-storage9-lightaudio-ru-dm-39924482-11921b81d-akim-20ap",
