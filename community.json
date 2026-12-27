@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T15:13:23Z",
+  "updatedAt": "2026-12-27T17:31:40.559Z",
   "tracks": [
+    {
+      "id": "fp_kuba-vstavay-donbass",
+      "title": "Куба - Вставай Донбасс!",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kuba-vstavay-donbass.m4a",
+      "path": "custom/kuba-vstavay-donbass.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5292594,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T17:31:39.812Z"
+    },
     {
       "id": "fp_barbi-gyorl",
       "title": "БАРБИ ГЁРЛ))))))))))",
