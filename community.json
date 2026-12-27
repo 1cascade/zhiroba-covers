@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:36:19Z",
+  "updatedAt": "2026-12-27T19:54:41.371Z",
   "tracks": [
+    {
+      "id": "fp_frogcore-piss-break-mcgee",
+      "title": "Frogcore - Piss Break Mcgee",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/frogcore-piss-break-mcgee.mp3",
+      "path": "custom/frogcore-piss-break-mcgee.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2947315,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T19:54:40.762Z"
+    },
     {
       "id": "fp_batko-nash-bandera",
       "title": "Batko Nash Bandera",
