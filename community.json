@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T14:58:50Z",
+  "updatedAt": "2026-12-27T15:03:12Z",
   "tracks": [
+    {
+      "id": "fp_yarik-dolbaebov-ya-mazhu-zhopu-vazelinom",
+      "title": "Ярик Долбаебов - я мажу жопу вазелином",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/yarik-dolbaebov-ya-mazhu-zhopu-vazelinom.mp3",
+      "path": "custom/yarik-dolbaebov-ya-mazhu-zhopu-vazelinom.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 157,
+      "sizeBytes": 3771116,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T15:03:12Z"
+    },
     {
       "id": "fp_villian-dinastiya-s-l-o-w-e-d-r-e-v-e-r-b",
       "title": "Villian - ДИНАСТИЯ ( s l o w e d & r e v e r b )",
