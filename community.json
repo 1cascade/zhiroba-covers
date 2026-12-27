@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:55:49.389Z",
+  "updatedAt": "2026-12-27T10:11:44Z",
   "tracks": [
+    {
+      "id": "fp_dzhambo",
+      "title": "джамбо",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dzhambo.mp3",
+      "path": "custom/dzhambo.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 257,
+      "sizeBytes": 6191857,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T10:11:44Z"
+    },
     {
       "id": "fp_guf-pismo-domoy",
       "title": "GUF - Письмо домой",
