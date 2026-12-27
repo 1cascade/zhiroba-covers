@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:56:51.048Z",
+  "updatedAt": "2026-12-27T20:01:54.015Z",
   "tracks": [
+    {
+      "id": "fp_diana-gurtskaya-nezhnaya-remiks",
+      "title": "Диана Гурцкая - Нежная ремикс",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/diana-gurtskaya-nezhnaya-remiks.m4a",
+      "path": "custom/diana-gurtskaya-nezhnaya-remiks.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7486860,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T20:01:53.396Z"
+    },
     {
       "id": "fp_aksid2x-fashion-killa-x-under-you-spell",
       "title": "Aksid2x - Fashion killa x under you spell",
