@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:50:11Z",
+  "updatedAt": "2026-12-27T21:55:27Z",
   "tracks": [
+    {
+      "id": "fp_geroi-roa",
+      "title": "Герои РОА",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/geroi-roa.mp3",
+      "path": "custom/geroi-roa.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 378,
+      "sizeBytes": 9088748,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-27T21:55:27Z"
+    },
     {
       "id": "fp_v-krayu-donbassa",
       "title": "В краю Донбасса",
@@ -924,18 +936,6 @@
       "sizeBytes": 5838380,
       "addedBy": "TalismanGuderian",
       "addedAt": "2026-12-27T01:31:19Z"
-    },
-    {
-      "id": "fp_geroi-roa",
-      "title": "Герои РОА",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/geroi-roa.mp3",
-      "path": "custom/geroi-roa.mp3",
-      "format": "MP3",
-      "sourceType": "youtube",
-      "duration": 378,
-      "sizeBytes": 9088748,
-      "addedBy": "TalismanGuderian",
-      "addedAt": "2026-12-27T00:53:36Z"
     },
     {
       "id": "fp_kino-spokoynaya-noch",
