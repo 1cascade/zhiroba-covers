@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T10:11:44Z",
+  "updatedAt": "2026-12-27T10:19:37.956Z",
   "tracks": [
+    {
+      "id": "fp_aleksandr-pistoletov-ya-rossiyskiy-novyy-pirat-hitmo-net",
+      "title": "Александр Пистолетов - Я российский новый пират (hitmo.net)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/aleksandr-pistoletov-ya-rossiyskiy-novyy-pirat-hitmo-net.mp3",
+      "path": "custom/aleksandr-pistoletov-ya-rossiyskiy-novyy-pirat-hitmo-net.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7052771,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T10:19:37.332Z"
+    },
     {
       "id": "fp_dzhambo",
       "title": "джамбо",
