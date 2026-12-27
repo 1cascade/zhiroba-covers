@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:33:54Z",
+  "updatedAt": "2026-12-27T05:14:19.230Z",
   "tracks": [
+    {
+      "id": "fp_roman-donskoj-jojo-opening-2-skysound7-com",
+      "title": "Roman_Donskoj_-_JoJo_Opening_2_(SkySound7.com)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/roman-donskoj-jojo-opening-2-skysound7-com.mp3",
+      "path": "custom/roman-donskoj-jojo-opening-2-skysound7-com.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3689325,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T05:14:18.658Z"
+    },
     {
       "id": "fp_germanskiy-marsh",
       "title": "Германский Марш",
