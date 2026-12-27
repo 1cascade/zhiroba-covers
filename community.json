@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:51:28.641Z",
+  "updatedAt": "2026-12-27T08:53:35Z",
   "tracks": [
+    {
+      "id": "fp_gruppa-krovi",
+      "title": "Группа крови",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gruppa-krovi.mp3",
+      "path": "custom/gruppa-krovi.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 284,
+      "sizeBytes": 6817580,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T08:53:35Z"
+    },
     {
       "id": "fp_onda-andar-type-london-79999393",
       "title": "ONDA_ANDAR_-_type_london_79999393",
