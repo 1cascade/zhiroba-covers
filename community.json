@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:22:20.222Z",
+  "updatedAt": "2026-12-27T21:23:18.166Z",
   "tracks": [
+    {
+      "id": "fp_my6curos_dalshe-boga-net",
+      "title": "дальше бога нет",
+      "url": "https://musictime.ru/song/787778",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:23:17.548Z"
+    },
     {
       "id": "fp_my6ctiyq_u-batarey",
       "title": "у батарей",
