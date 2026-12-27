@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:52:41.146Z",
+  "updatedAt": "2026-12-27T18:52:54.773Z",
   "tracks": [
+    {
+      "id": "fp_egor-letov-vse-idet-po-planu",
+      "title": "Егор Летов - Все идет по плану",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/egor-letov-vse-idet-po-planu.mp3",
+      "path": "custom/egor-letov-vse-idet-po-planu.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3029830,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T18:52:54.161Z"
+    },
     {
       "id": "fp_zh-8d",
       "title": "Ж 8D",
