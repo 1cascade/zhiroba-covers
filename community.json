@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:31:19Z",
+  "updatedAt": "2026-12-27T01:33:54Z",
   "tracks": [
+    {
+      "id": "fp_germanskiy-marsh",
+      "title": "Германский Марш",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/germanskiy-marsh.mp3",
+      "path": "custom/germanskiy-marsh.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 166,
+      "sizeBytes": 3987692,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-27T01:33:54Z"
+    },
     {
       "id": "fp_bi-2-polkovniku-nikto-ne-pishet",
       "title": "БИ-2 Полковнику никто не пишет",
