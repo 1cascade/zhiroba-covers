@@ -1,19 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:35:33.995Z",
+  "updatedAt": "2026-12-27T00:17:43Z",
   "tracks": [
-    {
-      "id": "fp_smoke",
-      "title": "smoke",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/smoke.mp3",
-      "path": "custom/smoke.mp3",
-      "format": "MP3",
-      "sourceType": "upload",
-      "duration": 0,
-      "sizeBytes": 3,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-27T00:35:33.325Z"
-    },
     {
       "id": "fp_kino-spokoynaya-noch",
       "title": "Кино - Спокойная ночь",
