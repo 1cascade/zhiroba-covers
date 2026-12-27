@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:51:01.147Z",
+  "updatedAt": "2026-12-27T18:52:41.146Z",
   "tracks": [
+    {
+      "id": "fp_zh-8d",
+      "title": "Ж 8D",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zh-8d.mp3",
+      "path": "custom/zh-8d.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1937801,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T18:52:40.304Z"
+    },
     {
       "id": "fp_pipka-chmo",
       "title": "Пипка чмо",
