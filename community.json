@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:01:54.015Z",
+  "updatedAt": "2026-12-27T20:04:57.768Z",
   "tracks": [
+    {
+      "id": "fp_po-grazhdanke-acoustic-mix-nikita-lovich",
+      "title": "По гражданке Acoustic Mix Никита Лович",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/po-grazhdanke-acoustic-mix-nikita-lovich.mp3",
+      "path": "custom/po-grazhdanke-acoustic-mix-nikita-lovich.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7660191,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T20:04:57.176Z"
+    },
     {
       "id": "fp_diana-gurtskaya-nezhnaya-remiks",
       "title": "Диана Гурцкая - Нежная ремикс",
