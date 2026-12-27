@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:24:02.313Z",
+  "updatedAt": "2026-12-27T21:24:41.380Z",
   "tracks": [
+    {
+      "id": "fp_my6cwjw6_rassvet",
+      "title": "рассвет",
+      "url": "https://musictime.ru/song/371303",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:24:40.758Z"
+    },
     {
       "id": "fp_my6cvpny_ikh-tam-net",
       "title": "их там нет",
