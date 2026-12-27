@@ -170,14 +170,27 @@ function sendXhrPost(
   });
 }
 
-async function probeWorkerReachable(): Promise<boolean> {
+type WorkerProbeResult =
+  | { reachable: false; streamV2: false }
+  | { reachable: true; streamV2: boolean };
+
+async function probeWorker(): Promise<WorkerProbeResult> {
   const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 5000);
+  const timer = setTimeout(() => ctrl.abort(), 6000);
   try {
     const res = await fetch(`${WORKER_URL}/health?t=${Date.now()}`, { signal: ctrl.signal });
-    return res.ok;
+    if (res.ok) {
+      try {
+        const d = (await res.json()) as { uploadMode?: string };
+        return { reachable: true, streamV2: d.uploadMode === 'stream-v2' };
+      } catch {
+        return { reachable: true, streamV2: false };
+      }
+    }
+    // Any HTTP response (e.g. 405 from older Worker before /health existed) proves reachability
+    return { reachable: res.status > 0, streamV2: false };
   } catch {
-    return false;
+    return { reachable: false, streamV2: false };
   } finally {
     clearTimeout(timer);
   }
@@ -492,9 +505,20 @@ export default function AudioDeck() {
     }
 
     setUpBusy(true);
-    setUpStatus({ text: 'Читаю файл...', progress: 0 });
+    setUpStatus({ text: 'Проверяю связь с сервером загрузки...', progress: 0 });
 
     try {
+      const probe = await probeWorker();
+      if (!probe.reachable) {
+        setUpStatus({
+          text: 'Нет связи с сервером загрузки (workers.dev заблокирован провайдером или обрыв сети). Включите VPN / Zapret и повторите, либо добавьте трек через «Прямой URL».',
+          err: true,
+        });
+        return;
+      }
+
+      setUpStatus({ text: 'Читаю файл...', progress: 0 });
+
       const contentBase64 = await new Promise<string>((resolve, reject) => {
         const reader = new FileReader();
         reader.onload = () => {
@@ -521,7 +545,14 @@ export default function AudioDeck() {
         len: String(contentBase64.length),
         size: String(upFile.size),
       });
-      const streamUrl = `${WORKER_URL}/upload-stream?${qs.toString()}`;
+      const useStream = probe.streamV2;
+      const targetUrl = useStream
+        ? `${WORKER_URL}/upload-stream?${qs.toString()}`
+        : `${WORKER_URL}/upload`;
+      const targetType = useStream ? 'text/plain' : 'application/json';
+      const targetBody = useStream
+        ? contentBase64
+        : JSON.stringify({ filename, title: cleanTitle, addedBy: nickname, contentBase64 });
 
       let resp: { status: number; text: string } | null = null;
       let lastErr: unknown = null;
@@ -535,7 +566,7 @@ export default function AudioDeck() {
             setUpStatus({ text: `Отправляю файл (${sizeMb} МБ)...`, progress: 1 });
           }
 
-          const out = await sendXhrPost(streamUrl, contentBase64, 'text/plain', (loaded, total) => {
+          const out = await sendXhrPost(targetUrl, targetBody, targetType, (loaded, total) => {
             const pct = total > 0 ? Math.min(100, Math.round((loaded / total) * 100)) : 0;
             if (pct >= 100) {
               setUpStatus({ text: 'Файл передан, сохраняю в общую базу GitHub...', progress: 100 });
@@ -544,17 +575,6 @@ export default function AudioDeck() {
               setUpStatus({ text: `Загрузка: ${pct}% (${sentMb} / ${sizeMb} МБ)...`, progress: pct });
             }
           });
-
-          // Fallback to legacy JSON endpoint if Worker hasn't rolled out /upload-stream yet
-          if (out.status === 404 || out.status === 405) {
-            setUpStatus({ text: 'Сохраняю через резервный канал...', progress: 50 });
-            resp = await sendXhrPost(
-              `${WORKER_URL}/upload`,
-              JSON.stringify({ filename, title: cleanTitle, addedBy: nickname, contentBase64 }),
-              'application/json'
-            );
-            break;
-          }
 
           // Retry once on transient 502/503/504/429
           if ((out.status === 502 || out.status === 503 || out.status === 504 || out.status === 429) && attempt < 2) {
@@ -610,9 +630,9 @@ export default function AudioDeck() {
       const rawMsg = err instanceof Error ? err.message : 'Ошибка загрузки файла';
       const isNetworkErr = /failed to fetch|networkerror|load failed/i.test(rawMsg);
       if (isNetworkErr) {
-        const reachable = await probeWorkerReachable();
+        const afterProbe = await probeWorker();
         setUpStatus({
-          text: reachable
+          text: afterProbe.reachable
             ? 'Соединение оборвалось во время отправки файла (нестабильный канал или ограничение провайдера). Повторите попытку, уменьшите размер/битрейт файла или включите VPN / Zapret.'
             : 'Нет связи с сервером загрузки (workers.dev заблокирован провайдером или обрыв сети). Включите VPN / Zapret и повторите, либо добавьте трек через «Прямой URL».',
           err: true,
