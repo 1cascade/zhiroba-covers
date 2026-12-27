@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:00:09Z",
+  "updatedAt": "2026-12-27T18:01:42Z",
   "tracks": [
+    {
+      "id": "fp_mdk",
+      "title": "мдк",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mdk.mp3",
+      "path": "custom/mdk.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 112,
+      "sizeBytes": 2696300,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T18:01:42Z"
+    },
     {
       "id": "fp_https-storage9-lightaudio-ru-dm-399223f0-9ae14fad-agrarnyy-2",
       "title": "https-storage9-lightaudio-ru-dm-399223f0-9ae14fad-agrarnyy-2",
