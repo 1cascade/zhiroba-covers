@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:33:01.840Z",
+  "updatedAt": "2026-12-27T21:41:40.762Z",
   "tracks": [
+    {
+      "id": "fp_my6dieh5_https-lmusic-kz-",
+      "title": "https://lmusic.kz/mp3/big-baby-tape-kizaru-windows/735807",
+      "url": "https://lmusic.kz/mp3/big-baby-tape-kizaru-windows/735807",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:41:40.169Z"
+    },
     {
       "id": "fp_tri-stati",
       "title": "три статьи",
