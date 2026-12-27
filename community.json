@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:26:12.891Z",
+  "updatedAt": "2026-12-27T21:27:14.091Z",
   "tracks": [
+    {
+      "id": "fp_my6cztpq_v-diapazone",
+      "title": "в диапазоне",
+      "url": "https://musictime.ru/song/3173708",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:27:13.454Z"
+    },
     {
       "id": "fp_my6cyifs_pustoy-vokzal",
       "title": "пустой вокзал",
