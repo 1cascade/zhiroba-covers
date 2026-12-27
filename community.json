@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:28:23.733Z",
+  "updatedAt": "2026-12-27T21:30:45.910Z",
   "tracks": [
+    {
+      "id": "fp_my6d4d51_myortvye-dushi",
+      "title": "мёртвые души",
+      "url": "https://musictime.ru/song/355320",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:30:45.253Z"
+    },
     {
       "id": "fp_my6d1bgt_myortvyy-gorod",
       "title": "мёртвый город",
