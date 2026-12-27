@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:00:35.941Z",
+  "updatedAt": "2026-12-27T22:04:23.481Z",
   "tracks": [
+    {
+      "id": "fp_fem-love-fotografiruyu-zakat",
+      "title": "Fem.love Фотографирую Закат",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fem-love-fotografiruyu-zakat.mp3",
+      "path": "custom/fem-love-fotografiruyu-zakat.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2524401,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T22:04:22.591Z"
+    },
     {
       "id": "fp_pyaniy-dozhd",
       "title": "пяний дождь",
