@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:09:08Z",
+  "updatedAt": "2026-12-27T00:11:38Z",
   "tracks": [
+    {
+      "id": "fp_kino-spokoynaya-noch",
+      "title": "Кино - Спокойная ночь",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kino-spokoynaya-noch.mp3",
+      "path": "custom/kino-spokoynaya-noch.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 438,
+      "sizeBytes": 10528172,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-27T00:11:38Z"
+    },
     {
       "id": "fp_ryzhok-v-krayu-donbassa-svo-kaver",
       "title": "Рыжок - В краю Донбасса (СВО КАВЕР)",
