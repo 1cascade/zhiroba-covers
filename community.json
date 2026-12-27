@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:30:45.910Z",
+  "updatedAt": "2026-12-27T21:32:00.035Z",
   "tracks": [
+    {
+      "id": "fp_titovets-tri-stati",
+      "title": "TITOVETS_Tri_stati",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/titovets-tri-stati.mp3",
+      "path": "custom/titovets-tri-stati.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8514582,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:31:59.356Z"
+    },
     {
       "id": "fp_my6d4d51_myortvye-dushi",
       "title": "мёртвые души",
