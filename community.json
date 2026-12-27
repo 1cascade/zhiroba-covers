@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:06:55.860Z",
+  "updatedAt": "2026-12-27T06:33:51.563Z",
   "tracks": [
+    {
+      "id": "fp_slavsya-respublika-nasha-zakhben-andrey",
+      "title": "Славься Республика Наша - ZakhBen & Andrey",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/slavsya-respublika-nasha-zakhben-andrey.mp3",
+      "path": "custom/slavsya-respublika-nasha-zakhben-andrey.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4188001,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T06:33:50.971Z"
+    },
     {
       "id": "fp_gsn-rossiyskiy-spetsnaz",
       "title": "ГСН-Российский спецназ.",
