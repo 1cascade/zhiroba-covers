@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:12:23.726Z",
+  "updatedAt": "2026-12-27T09:30:31Z",
   "tracks": [
+    {
+      "id": "fp_tvoya-nezhnaya-pokhodka-timur-mutsuraev-tekst-pesni",
+      "title": "Твоя нежная походка-Тимур Муцураев.Текст песни",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tvoya-nezhnaya-pokhodka-timur-mutsuraev-tekst-pesni.mp3",
+      "path": "custom/tvoya-nezhnaya-pokhodka-timur-mutsuraev-tekst-pesni.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 193,
+      "sizeBytes": 4653548,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T09:30:31Z"
+    },
     {
       "id": "fp_onda-andar-de-survivor-80847813",
       "title": "ONDA_ANDAR_-_de_survivor_80847813",
