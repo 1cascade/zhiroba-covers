@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:25:58.181Z",
+  "updatedAt": "2026-12-27T07:27:46.554Z",
   "tracks": [
+    {
+      "id": "fp_serega-pirat-fp-na-am-www-lightaudio-ru",
+      "title": "Серега Пират — Фп на ам (www.lightaudio.ru)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/serega-pirat-fp-na-am-www-lightaudio-ru.m4a",
+      "path": "custom/serega-pirat-fp-na-am-www-lightaudio-ru.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4288433,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T07:27:45.953Z"
+    },
     {
       "id": "fp_serega-pirat-shkola-ne-nuzhna",
       "title": "серега пират - школа не нужна",
