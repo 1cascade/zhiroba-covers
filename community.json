@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:21:18.584Z",
+  "updatedAt": "2026-12-27T19:21:58.025Z",
   "tracks": [
+    {
+      "id": "fp_na-vse-gotova-dj-trippie-flameboy-5mewmet-forhub-soundcloud-",
+      "title": "na_vse_gotova_dj_trippie_flameboy_5mewmet_forhub_soundcloud_to_mp3_forhub_soundcloud_to_mp",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/na-vse-gotova-dj-trippie-flameboy-5mewmet-forhub-soundcloud-.mp3",
+      "path": "custom/na-vse-gotova-dj-trippie-flameboy-5mewmet-forhub-soundcloud-.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2806396,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T19:21:57.425Z"
+    },
     {
       "id": "fp_my68hvtg_https-zvuk-com-t",
       "title": "https://zvuk.com/track/160207549",
