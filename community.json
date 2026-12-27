@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:36:13.623Z",
+  "updatedAt": "2026-12-27T20:43:15Z",
   "tracks": [
+    {
+      "id": "fp_sektor-gaza-bomzh",
+      "title": "сектор газа ( бомж )",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sektor-gaza-bomzh.mp3",
+      "path": "custom/sektor-gaza-bomzh.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 210,
+      "sizeBytes": 5054444,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T20:43:15Z"
+    },
     {
       "id": "fp_diana-gurtskaya-ne-naprasno-ya-muchilas-remix",
       "title": "диана гурцкая не напрасно я мучилась remix",
