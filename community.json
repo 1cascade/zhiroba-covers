@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T17:34:01.264Z",
+  "updatedAt": "2026-12-27T18:00:09Z",
   "tracks": [
+    {
+      "id": "fp_https-storage9-lightaudio-ru-dm-399223f0-9ae14fad-agrarnyy-2",
+      "title": "https-storage9-lightaudio-ru-dm-399223f0-9ae14fad-agrarnyy-2",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-storage9-lightaudio-ru-dm-399223f0-9ae14fad-agrarnyy-2.mp3",
+      "path": "custom/https-storage9-lightaudio-ru-dm-399223f0-9ae14fad-agrarnyy-2.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 90,
+      "sizeBytes": 2162576,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T18:00:09Z"
+    },
     {
       "id": "fp_kuba-vstavay-donbass",
       "title": "Куба - Вставай Донбасс!",
