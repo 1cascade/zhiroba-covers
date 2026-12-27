@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:56:21.998Z",
+  "updatedAt": "2026-12-27T22:00:35.941Z",
   "tracks": [
+    {
+      "id": "fp_pyaniy-dozhd",
+      "title": "пяний дождь",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pyaniy-dozhd.mp3",
+      "path": "custom/pyaniy-dozhd.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7829632,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T22:00:35.310Z"
+    },
     {
       "id": "fp_obormot-svo-kaver",
       "title": "Обормот - СВО КАВЕР",
