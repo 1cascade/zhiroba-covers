@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:44:15Z",
+  "updatedAt": "2026-12-27T07:25:58.181Z",
   "tracks": [
+    {
+      "id": "fp_serega-pirat-shkola-ne-nuzhna",
+      "title": "серега пират - школа не нужна",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/serega-pirat-shkola-ne-nuzhna.m4a",
+      "path": "custom/serega-pirat-shkola-ne-nuzhna.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1626628,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T07:25:57.617Z"
+    },
     {
       "id": "fp_andegraund",
       "title": "андеграунд",
