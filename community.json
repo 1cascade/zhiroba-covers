@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T15:04:38Z",
+  "updatedAt": "2026-12-27T15:10:58Z",
   "tracks": [
+    {
+      "id": "fp_gde-on-rabotaet",
+      "title": "Где он работает?",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gde-on-rabotaet.mp3",
+      "path": "custom/gde-on-rabotaet.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 18,
+      "sizeBytes": 436652,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T15:10:58Z"
+    },
     {
       "id": "fp_tonu",
       "title": "Тону",
