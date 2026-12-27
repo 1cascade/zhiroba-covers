@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T08:53:35Z",
+  "updatedAt": "2026-12-27T09:12:23.726Z",
   "tracks": [
+    {
+      "id": "fp_onda-andar-de-survivor-80847813",
+      "title": "ONDA_ANDAR_-_de_survivor_80847813",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/onda-andar-de-survivor-80847813.mp3",
+      "path": "custom/onda-andar-de-survivor-80847813.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7863591,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T09:12:23.140Z"
+    },
     {
       "id": "fp_gruppa-krovi",
       "title": "Группа крови",
