@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:04:57.768Z",
+  "updatedAt": "2026-12-27T20:11:11.645Z",
   "tracks": [
+    {
+      "id": "fp_cha-shcha",
+      "title": "ча ща",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/cha-shcha.mp3",
+      "path": "custom/cha-shcha.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6158224,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T20:11:11.055Z"
+    },
     {
       "id": "fp_po-grazhdanke-acoustic-mix-nikita-lovich",
       "title": "По гражданке Acoustic Mix Никита Лович",
