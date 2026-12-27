@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:07:49.928Z",
+  "updatedAt": "2026-12-27T18:10:45Z",
   "tracks": [
+    {
+      "id": "fp_leto-i-arbalety",
+      "title": "Лето и Арбалеты",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/leto-i-arbalety.mp3",
+      "path": "custom/leto-i-arbalety.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 90,
+      "sizeBytes": 2162576,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T18:10:45Z"
+    },
     {
       "id": "fp_my65vdvy_dora-vtyurilas",
       "title": "дора-втюрилась",
