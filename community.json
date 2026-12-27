@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:55:27Z",
+  "updatedAt": "2026-12-27T21:56:21.998Z",
   "tracks": [
+    {
+      "id": "fp_obormot-svo-kaver",
+      "title": "Обормот - СВО КАВЕР",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/obormot-svo-kaver.mp3",
+      "path": "custom/obormot-svo-kaver.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5799405,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-27T21:56:21.365Z"
+    },
     {
       "id": "fp_geroi-roa",
       "title": "Герои РОА",
