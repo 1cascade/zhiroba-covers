@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:43:17.829Z",
+  "updatedAt": "2026-12-27T14:05:17Z",
   "tracks": [
+    {
+      "id": "fp_i-really-want-to-stay-at-your-house",
+      "title": "i really want to stay at your house",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/i-really-want-to-stay-at-your-house.mp3",
+      "path": "custom/i-really-want-to-stay-at-your-house.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 246,
+      "sizeBytes": 5921900,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T14:05:17Z"
+    },
     {
       "id": "fp_my5wf750_nashe-radio",
       "title": "наше радио",
