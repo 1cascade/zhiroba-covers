@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T12:56:01.762Z",
+  "updatedAt": "2026-12-27T13:43:17.829Z",
   "tracks": [
+    {
+      "id": "fp_my5wf750_nashe-radio",
+      "title": "наше радио",
+      "url": "http://nashe.streamr.ru/nashe-128.mp3",
+      "format": "MP3",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T13:43:17.220Z"
+    },
     {
       "id": "fp_roman-donskoj-jojo-opening-1-skysound7-com",
       "title": "Roman_Donskoj_-_JoJo_Opening_1_(SkySound7.com)",
