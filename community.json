@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T14:51:37Z",
+  "updatedAt": "2026-12-27T14:53:25Z",
   "tracks": [
+    {
+      "id": "fp_chiki-chiki",
+      "title": "chiki chiki",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/chiki-chiki.mp3",
+      "path": "custom/chiki-chiki.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 139,
+      "sizeBytes": 3344300,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T14:53:25Z"
+    },
     {
       "id": "fp_m-neskin-i-wanna-be-your-slave",
       "title": "Måneskin - I WANNA BE YOUR SLAVE",
