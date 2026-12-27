@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T18:55:55.191Z",
+  "updatedAt": "2026-12-27T19:02:11.457Z",
   "tracks": [
+    {
+      "id": "fp_khavayu-eyo-pizdyonku",
+      "title": "Хаваю её пиздёнку",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/khavayu-eyo-pizdyonku.mp3",
+      "path": "custom/khavayu-eyo-pizdyonku.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1722568,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T19:02:10.807Z"
+    },
     {
       "id": "fp_sk-rval-dyrku-vivi",
       "title": "СК рвал дырку виви",
