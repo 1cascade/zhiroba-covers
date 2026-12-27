@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:27:46.554Z",
+  "updatedAt": "2026-12-27T07:29:28.373Z",
   "tracks": [
+    {
+      "id": "fp_fjoojgfjofgjo",
+      "title": "fjoojgfjofgjo",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fjoojgfjofgjo.mp3",
+      "path": "custom/fjoojgfjofgjo.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3680965,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T07:29:27.751Z"
+    },
     {
       "id": "fp_serega-pirat-fp-na-am-www-lightaudio-ru",
       "title": "Серега Пират — Фп на ам (www.lightaudio.ru)",
