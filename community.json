@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T21:32:00.035Z",
+  "updatedAt": "2026-12-27T21:33:01.840Z",
   "tracks": [
+    {
+      "id": "fp_tri-stati",
+      "title": "три статьи",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tri-stati.mp3",
+      "path": "custom/tri-stati.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8514582,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:33:01.215Z"
+    },
     {
       "id": "fp_titovets-tri-stati",
       "title": "TITOVETS_Tri_stati",
