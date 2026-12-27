@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:54:31.262Z",
+  "updatedAt": "2026-12-27T08:13:37.835Z",
   "tracks": [
+    {
+      "id": "fp_lil-sky",
+      "title": "Lil sky",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lil-sky.mp3",
+      "path": "custom/lil-sky.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4995813,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T08:13:37.239Z"
+    },
     {
       "id": "fp_onda-andar-cachalot-81030866",
       "title": "onda_andar_-_cachalot_81030866",
