@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:43:15Z",
+  "updatedAt": "2026-12-27T21:17:47Z",
   "tracks": [
+    {
+      "id": "fp_dezhavyu",
+      "title": "Дежавю",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dezhavyu.mp3",
+      "path": "custom/dezhavyu.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 173,
+      "sizeBytes": 4170860,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-27T21:17:47Z"
+    },
     {
       "id": "fp_sektor-gaza-bomzh",
       "title": "сектор газа ( бомж )",
