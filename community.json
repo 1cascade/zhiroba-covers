@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:51:15Z",
+  "updatedAt": "2026-12-28T10:57:44.533Z",
   "tracks": [
+    {
+      "id": "fp_dima-doma",
+      "title": "ДИМА ДОМА",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dima-doma.mp3",
+      "path": "custom/dima-doma.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5232893,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T10:57:43.932Z"
+    },
     {
       "id": "fp_mne-pokhuy",
       "title": "mne  pokhuy",
