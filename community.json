@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T08:15:35.698Z",
+  "updatedAt": "2026-12-28T08:39:18.831Z",
   "tracks": [
+    {
+      "id": "fp_my7104fo_eq",
+      "title": "[eq",
+      "url": "https://music.yandex.ru/collection",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T08:39:18.132Z"
+    },
     {
       "id": "fp_zlye-gnomy-ya-lyublyu",
       "title": "Злые гномы - Я люблю",
