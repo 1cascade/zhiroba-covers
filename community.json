@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T11:58:29Z",
+  "updatedAt": "2026-12-28T12:19:16Z",
   "tracks": [
+    {
+      "id": "fp_neebicheskiy-rep-battl-l-putin-vs-gitler",
+      "title": "Неебический Рэп Баттл l Путин VS Гитлер",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/neebicheskiy-rep-battl-l-putin-vs-gitler.mp3",
+      "path": "custom/neebicheskiy-rep-battl-l-putin-vs-gitler.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 156,
+      "sizeBytes": 3756716,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T12:19:16Z"
+    },
     {
       "id": "fp_111111111111111111111111",
       "title": "111111111111111111111111",
