@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:57:10.851Z",
+  "updatedAt": "2026-12-28T10:22:41Z",
   "tracks": [
+    {
+      "id": "fp_https-soundcloud-com-coldsiemens-dd-caramel-si-55810d5c0a004",
+      "title": "https-soundcloud-com-coldsiemens-dd-caramel-si-55810d5c0a004",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-soundcloud-com-coldsiemens-dd-caramel-si-55810d5c0a004.mp3",
+      "path": "custom/https-soundcloud-com-coldsiemens-dd-caramel-si-55810d5c0a004.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 159,
+      "sizeBytes": 3830888,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T10:22:41Z"
+    },
     {
       "id": "fp_raspyat",
       "title": "Распять",
