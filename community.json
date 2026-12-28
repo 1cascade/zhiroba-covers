@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T19:12:27.546Z",
+  "updatedAt": "2026-12-28T19:12:39.404Z",
   "tracks": [
+    {
+      "id": "fp_soundcloud-forhub-soundcloud-to-mp3-forhub-soundcloud-to-mp3",
+      "title": "soundcloud_forhub_soundcloud_to_mp3_forhub_soundcloud_to_mp3",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/soundcloud-forhub-soundcloud-to-mp3-forhub-soundcloud-to-mp3.mp3",
+      "path": "custom/soundcloud-forhub-soundcloud-to-mp3-forhub-soundcloud-to-mp3.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2816368,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T19:12:38.814Z"
+    },
     {
       "id": "fp_v-22-godu-pod-buchey-forhub-soundcloud-to-mp3",
       "title": "в_22_году_под_бучей_forhub_soundcloud_to_mp3",
