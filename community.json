@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T08:46:11.815Z",
+  "updatedAt": "2026-12-28T09:09:15.023Z",
   "tracks": [
+    {
+      "id": "fp_zlye-gnomy-ya-razlagayus",
+      "title": "Злые гномы - Я разлагаюсь",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zlye-gnomy-ya-razlagayus.mp3",
+      "path": "custom/zlye-gnomy-ya-razlagayus.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6592933,
+      "addedBy": "AnderFu11",
+      "addedAt": "2026-12-28T09:09:14.411Z"
+    },
     {
       "id": "fp_z",
       "title": "z",
