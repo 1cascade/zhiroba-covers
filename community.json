@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:25:20Z",
+  "updatedAt": "2026-12-28T17:28:37.814Z",
   "tracks": [
+    {
+      "id": "fp_popstar",
+      "title": "popstar",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/popstar.mp3",
+      "path": "custom/popstar.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3500025,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T17:28:37.182Z"
+    },
     {
       "id": "fp_windows",
       "title": "Windows",
