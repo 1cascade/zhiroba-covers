@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:42:36.557Z",
+  "updatedAt": "2026-12-28T09:50:41.313Z",
   "tracks": [
+    {
+      "id": "fp_dalnoboyshchiki",
+      "title": "дальнобойщики",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dalnoboyshchiki.mp3",
+      "path": "custom/dalnoboyshchiki.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4113273,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T09:50:40.707Z"
+    },
     {
       "id": "fp_tyanki",
       "title": "Тянки",
