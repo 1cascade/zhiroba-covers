@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:08:30.942Z",
+  "updatedAt": "2026-12-28T17:20:53.680Z",
   "tracks": [
+    {
+      "id": "fp_my7jmvr5_windows",
+      "title": "Windows",
+      "url": "https://www.youtube.com/watch?v=H_6Ks--WJ5g",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T17:20:53.057Z"
+    },
     {
       "id": "fp_vechno-molodoy-vechno-pyanyy",
       "title": "вечно молодой вечно пьяный",
