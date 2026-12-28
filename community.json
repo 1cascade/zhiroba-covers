@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:55:47.204Z",
+  "updatedAt": "2026-12-28T14:56:30.879Z",
   "tracks": [
+    {
+      "id": "fp_day-mne-sobratsya",
+      "title": "ДАЙ МНЕ СОБРАТЬСЯ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/day-mne-sobratsya.m4a",
+      "path": "custom/day-mne-sobratsya.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6591755,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T14:56:30.275Z"
+    },
     {
       "id": "fp_sekayroten",
       "title": "СЕКАЙРОТЕН",
