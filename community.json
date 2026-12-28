@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T05:29:07Z",
+  "updatedAt": "2026-12-28T05:35:56Z",
   "tracks": [
+    {
+      "id": "fp_diskoteka-avariya-novogodnyaya",
+      "title": "Дискотека Авария — Новогодняя",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/diskoteka-avariya-novogodnyaya.mp3",
+      "path": "custom/diskoteka-avariya-novogodnyaya.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 244,
+      "sizeBytes": 5863724,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-28T05:35:56Z"
+    },
     {
       "id": "fp_solo-tu",
       "title": "Solo Tu",
