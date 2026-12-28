@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:16:33.066Z",
+  "updatedAt": "2026-12-28T15:22:56.827Z",
   "tracks": [
+    {
+      "id": "fp_333-s-nochi-do-zari",
+      "title": "333 с ночи до зари",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/333-s-nochi-do-zari.m4a",
+      "path": "custom/333-s-nochi-do-zari.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5213815,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T15:22:56.212Z"
+    },
     {
       "id": "fp_spokoynaya-noch",
       "title": "Спокойная ночь",
