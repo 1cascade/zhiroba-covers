@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T12:48:52Z",
+  "updatedAt": "2026-12-28T13:14:57.658Z",
   "tracks": [
+    {
+      "id": "fp_divizhion-1",
+      "title": "дивижион 1",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/divizhion-1.mp3",
+      "path": "custom/divizhion-1.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 19112877,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T13:14:57.021Z"
+    },
     {
       "id": "fp_rossiya-lishilas-tsarya",
       "title": "Россия лишилась царя",
