@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T08:05:47Z",
+  "updatedAt": "2026-12-28T08:15:35.698Z",
   "tracks": [
+    {
+      "id": "fp_zlye-gnomy-ya-lyublyu",
+      "title": "Злые гномы - Я люблю",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zlye-gnomy-ya-lyublyu.mp3",
+      "path": "custom/zlye-gnomy-ya-lyublyu.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2187434,
+      "addedBy": "AnderFu11",
+      "addedAt": "2026-12-28T08:15:35.058Z"
+    },
     {
       "id": "fp_delfini",
       "title": "дельфини",
