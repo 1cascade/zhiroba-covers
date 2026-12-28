@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:47:50Z",
+  "updatedAt": "2026-12-28T14:54:26.109Z",
   "tracks": [
+    {
+      "id": "fp_tayp-london",
+      "title": "ТАЙП ЛОНДОН",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tayp-london.mp3",
+      "path": "custom/tayp-london.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2092930,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T14:54:25.486Z"
+    },
     {
       "id": "fp_https-soundcloud-com-vladimir-telenga-sets-a-ty-paxnesh-czve",
       "title": "https-soundcloud-com-vladimir-telenga-sets-a-ty-paxnesh-czve",
