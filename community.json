@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:09:44.414Z",
+  "updatedAt": "2026-12-28T06:19:24.836Z",
   "tracks": [
+    {
+      "id": "fp_radio-artimona-4-gangstas-paradise",
+      "title": "Радио Артимона №4 Gangstas_Paradise",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/radio-artimona-4-gangstas-paradise.mp3",
+      "path": "custom/radio-artimona-4-gangstas-paradise.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9743069,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T06:19:24.265Z"
+    },
     {
       "id": "fp_radio-artimona-3-ej-gigante-de-hierro",
       "title": "Радио Артимона №3 Ej_Gigante_de_Hierro",
