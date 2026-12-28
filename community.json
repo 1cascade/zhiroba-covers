@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T19:12:39.404Z",
+  "updatedAt": "2026-12-28T20:00:05.776Z",
   "tracks": [
+    {
+      "id": "fp_pavel-plamenev-nenavist-plamenev",
+      "title": "Павел Пламенев - Ненависть! Plamenev",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pavel-plamenev-nenavist-plamenev.mp3",
+      "path": "custom/pavel-plamenev-nenavist-plamenev.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3159885,
+      "addedBy": "Nermex45",
+      "addedAt": "2026-12-28T20:00:04.987Z"
+    },
     {
       "id": "fp_soundcloud-forhub-soundcloud-to-mp3-forhub-soundcloud-to-mp3",
       "title": "soundcloud_forhub_soundcloud_to_mp3_forhub_soundcloud_to_mp3",
