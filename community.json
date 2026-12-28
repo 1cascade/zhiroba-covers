@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:06:52.445Z",
+  "updatedAt": "2026-12-28T06:07:48.330Z",
   "tracks": [
+    {
+      "id": "fp_radio-artimona-2-mister-bombastik-bombofontasta",
+      "title": "Радио Артимона №2 Мистер бомбастик бомбофонтаста",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/radio-artimona-2-mister-bombastik-bombofontasta.mp3",
+      "path": "custom/radio-artimona-2-mister-bombastik-bombofontasta.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6576676,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T06:07:47.752Z"
+    },
     {
       "id": "fp_radio-artimona-1-viski-kola-i-ratiya",
       "title": "Радио Артимона №1 Виски кола и ратия",
