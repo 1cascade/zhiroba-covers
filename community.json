@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:43:09.539Z",
+  "updatedAt": "2026-12-28T17:43:29.001Z",
   "tracks": [
+    {
+      "id": "fp_aleksandr-pistoletov-ya-pirat-remix-by-hecatexm",
+      "title": "Александр_Пистолетов_Я_пират_remix_by_hecatexm_",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/aleksandr-pistoletov-ya-pirat-remix-by-hecatexm.mp3",
+      "path": "custom/aleksandr-pistoletov-ya-pirat-remix-by-hecatexm.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2459565,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T17:43:28.319Z"
+    },
     {
       "id": "fp_aleksandr-pistoletov-novyy-pirat-bassboosted-by-retardbot-ga",
       "title": "Александр_Пистолетов_–_Новый_пират_bassboosted_by_retardbot,_gain",
