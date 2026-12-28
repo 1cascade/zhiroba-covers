@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:58:39.687Z",
+  "updatedAt": "2026-12-28T16:27:54.993Z",
   "tracks": [
+    {
+      "id": "fp_romantichiskaya-muzyka",
+      "title": "романтичиская музыка",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/romantichiskaya-muzyka.mp3",
+      "path": "custom/romantichiskaya-muzyka.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 305776,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T16:27:54.268Z"
+    },
     {
       "id": "fp_o-bozhe-kakoy-muzhchina-b-t-r",
       "title": "О боже какой мужчина B.T.R",
