@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:22:56.827Z",
+  "updatedAt": "2026-12-28T15:29:39.926Z",
   "tracks": [
+    {
+      "id": "fp_doradura",
+      "title": "ДораДура",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/doradura.mp3",
+      "path": "custom/doradura.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5448559,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T15:29:39.242Z"
+    },
     {
       "id": "fp_333-s-nochi-do-zari",
       "title": "333 с ночи до зари",
