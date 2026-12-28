@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:57:44.533Z",
+  "updatedAt": "2026-12-28T11:03:12.397Z",
   "tracks": [
+    {
+      "id": "fp_my76566q_moy-trek",
+      "title": "Мой трек",
+      "url": "https://files.catbox.moe/el4gj2.mp3",
+      "format": "MP3",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T11:03:11.762Z"
+    },
     {
       "id": "fp_dima-doma",
       "title": "ДИМА ДОМА",
