@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:54:53.141Z",
+  "updatedAt": "2026-12-28T14:55:14.836Z",
   "tracks": [
+    {
+      "id": "fp_da-poshlo-vse",
+      "title": "ДА ПОШЛО ВСЕ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/da-poshlo-vse.mp3",
+      "path": "custom/da-poshlo-vse.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1659678,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T14:55:14.242Z"
+    },
     {
       "id": "fp_veys-riskuyu",
       "title": "ВЭЙС РИСКУЮ",
