@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:33:44.729Z",
+  "updatedAt": "2026-12-28T05:04:36.099Z",
   "tracks": [
+    {
+      "id": "fp_nezhegol",
+      "title": "Нежеголь",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nezhegol.mp3",
+      "path": "custom/nezhegol.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9283962,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T05:04:35.480Z"
+    },
     {
       "id": "fp_4k-vizin-hitmos-fm",
       "title": "4К - Визин (hitmos.fm)",
