@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T13:45:53.759Z",
+  "updatedAt": "2026-12-28T14:12:56Z",
   "tracks": [
+    {
+      "id": "fp_https-soundcloud-com-van-hoenhaim-rf8tcl14gq0v-in-juventu-51",
+      "title": "https-soundcloud-com-van-hoenhaim-rf8tcl14gq0v-in-juventu-51",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-soundcloud-com-van-hoenhaim-rf8tcl14gq0v-in-juventu-51.mp3",
+      "path": "custom/https-soundcloud-com-van-hoenhaim-rf8tcl14gq0v-in-juventu-51.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 269,
+      "sizeBytes": 6467753,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T14:12:56Z"
+    },
     {
       "id": "fp_vstavay-donbass",
       "title": "Вставай, Донбасс!",
