@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:54:26.109Z",
+  "updatedAt": "2026-12-28T14:54:53.141Z",
   "tracks": [
+    {
+      "id": "fp_veys-riskuyu",
+      "title": "ВЭЙС РИСКУЮ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/veys-riskuyu.mp3",
+      "path": "custom/veys-riskuyu.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1957355,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T14:54:52.550Z"
+    },
     {
       "id": "fp_tayp-london",
       "title": "ТАЙП ЛОНДОН",
