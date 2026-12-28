@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:28:37.814Z",
+  "updatedAt": "2026-12-28T17:42:40.586Z",
   "tracks": [
+    {
+      "id": "fp_zhmurki",
+      "title": "жмурки",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zhmurki.mp3",
+      "path": "custom/zhmurki.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3968610,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T17:42:39.149Z"
+    },
     {
       "id": "fp_popstar",
       "title": "popstar",
