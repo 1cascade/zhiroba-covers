@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:57:43.352Z",
+  "updatedAt": "2026-12-28T15:58:39.687Z",
   "tracks": [
+    {
+      "id": "fp_o-bozhe-kakoy-muzhchina-b-t-r",
+      "title": "О боже какой мужчина B.T.R",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/o-bozhe-kakoy-muzhchina-b-t-r.mp3",
+      "path": "custom/o-bozhe-kakoy-muzhchina-b-t-r.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6430346,
+      "addedBy": "Nermex45",
+      "addedAt": "2026-12-28T15:58:39.024Z"
+    },
     {
       "id": "fp_ya-ne-khochu-voyny",
       "title": "я не хочу войны",
