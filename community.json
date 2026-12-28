@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T21:47:57.472Z",
+  "updatedAt": "2026-12-28T21:50:27Z",
   "tracks": [
+    {
+      "id": "fp_platina-korol",
+      "title": "Платина - Король",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/platina-korol.mp3",
+      "path": "custom/platina-korol.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 129,
+      "sizeBytes": 3113324,
+      "addedBy": "Gribochek3",
+      "addedAt": "2026-12-28T21:50:27Z"
+    },
     {
       "id": "fp_salam",
       "title": "САЛАМ",
