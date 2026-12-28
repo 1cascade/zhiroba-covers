@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T13:14:57.658Z",
+  "updatedAt": "2026-12-28T13:45:53.759Z",
   "tracks": [
+    {
+      "id": "fp_vstavay-donbass",
+      "title": "Вставай, Донбасс!",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vstavay-donbass.mp3",
+      "path": "custom/vstavay-donbass.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6894994,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T13:45:53.110Z"
+    },
     {
       "id": "fp_divizhion-1",
       "title": "дивижион 1",
