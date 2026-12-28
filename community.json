@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T21:02:30.812Z",
+  "updatedAt": "2026-12-28T21:47:57.472Z",
   "tracks": [
+    {
+      "id": "fp_salam",
+      "title": "САЛАМ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/salam.m4a",
+      "path": "custom/salam.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4252777,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T21:47:56.864Z"
+    },
     {
       "id": "fp_pesnya-pro-pivo",
       "title": "песня про пиво",
