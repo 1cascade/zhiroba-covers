@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:02:54Z",
+  "updatedAt": "2026-12-28T17:08:30.942Z",
   "tracks": [
+    {
+      "id": "fp_vechno-molodoy-vechno-pyanyy",
+      "title": "вечно молодой вечно пьяный",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vechno-molodoy-vechno-pyanyy.mp3",
+      "path": "custom/vechno-molodoy-vechno-pyanyy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7888593,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T17:08:30.145Z"
+    },
     {
       "id": "fp_wham-last-christmas-official-video",
       "title": "Wham! - Last Christmas (Official Video)",
