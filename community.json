@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T05:04:36.099Z",
+  "updatedAt": "2026-12-28T05:29:07Z",
   "tracks": [
+    {
+      "id": "fp_solo-tu",
+      "title": "Solo Tu",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/solo-tu.mp3",
+      "path": "custom/solo-tu.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 226,
+      "sizeBytes": 5442092,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-28T05:29:07Z"
+    },
     {
       "id": "fp_nezhegol",
       "title": "Нежеголь",
