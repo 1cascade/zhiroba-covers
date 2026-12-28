@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T20:05:09Z",
+  "updatedAt": "2026-12-28T21:02:30.812Z",
   "tracks": [
+    {
+      "id": "fp_pesnya-pro-pivo",
+      "title": "песня про пиво",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pesnya-pro-pivo.mp3",
+      "path": "custom/pesnya-pro-pivo.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7174269,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T21:02:29.457Z"
+    },
     {
       "id": "fp_nichego-na-svete-luchshe-netu-chem",
       "title": "ничего на свете лучше нету чем",
