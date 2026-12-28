@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T08:39:18.831Z",
+  "updatedAt": "2026-12-28T08:42:04Z",
   "tracks": [
+    {
+      "id": "fp_luna-palmira-official-audio",
+      "title": "Луна - Пальмира (Official Audio)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/luna-palmira-official-audio.mp3",
+      "path": "custom/luna-palmira-official-audio.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 252,
+      "sizeBytes": 6073388,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T08:42:04Z"
+    },
     {
       "id": "fp_my7104fo_eq",
       "title": "[eq",
