@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T12:41:47Z",
+  "updatedAt": "2026-12-28T12:43:27Z",
   "tracks": [
+    {
+      "id": "fp_oksimiron-masha-i-medved-kolybelnaya-meshap-oxxxymix-mashup",
+      "title": "ОКСИМИРОН - МАША И МЕДВЕДЬ (колыбельная) мэшап / oxxxymix / mashup",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/oksimiron-masha-i-medved-kolybelnaya-meshap-oxxxymix-mashup.mp3",
+      "path": "custom/oksimiron-masha-i-medved-kolybelnaya-meshap-oxxxymix-mashup.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 64,
+      "sizeBytes": 1548908,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T12:43:27Z"
+    },
     {
       "id": "fp_hava-nagila-with-lyrics-hebrew-transliteration-english",
       "title": "Hava Nagila with lyrics (Hebrew, Transliteration, English)",
