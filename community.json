@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:40:07.603Z",
+  "updatedAt": "2026-12-28T06:42:11.725Z",
   "tracks": [
+    {
+      "id": "fp_dm-90-fendy-drip",
+      "title": "Dm 90 - FENDY DRIP",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dm-90-fendy-drip.mp3",
+      "path": "custom/dm-90-fendy-drip.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5325509,
+      "addedBy": "AnderFu11",
+      "addedAt": "2026-12-28T06:42:11.077Z"
+    },
     {
       "id": "fp_radio-artimona-9-mas-que-nada",
       "title": "Радио Артимона №9 Mas_Que_Nada",
