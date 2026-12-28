@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:57:00.069Z",
+  "updatedAt": "2026-12-28T15:57:43.352Z",
   "tracks": [
+    {
+      "id": "fp_ya-ne-khochu-voyny",
+      "title": "я не хочу войны",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ya-ne-khochu-voyny.mp3",
+      "path": "custom/ya-ne-khochu-voyny.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6253758,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T15:57:42.778Z"
+    },
     {
       "id": "fp_razvedka-boem-remaster-2026-kruchina-groove",
       "title": "Разведка боем (Remaster 2026) Кручина Groove",
