@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T16:28:00.168Z",
+  "updatedAt": "2026-12-28T16:30:33.926Z",
   "tracks": [
+    {
+      "id": "fp_yosyp",
+      "title": "йосып",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/yosyp.mp3",
+      "path": "custom/yosyp.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 299898,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T16:30:33.228Z"
+    },
     {
       "id": "fp_v-22-godu-pod-buchey",
       "title": "в 22 году под бучей",
