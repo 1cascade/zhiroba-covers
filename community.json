@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:56:30.879Z",
+  "updatedAt": "2026-12-28T14:57:07.592Z",
   "tracks": [
+    {
+      "id": "fp_polyarnyy-polyus",
+      "title": "ПОЛЯРНЫЙ ПОЛЮС",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/polyarnyy-polyus.mp3",
+      "path": "custom/polyarnyy-polyus.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2946924,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T14:57:07.021Z"
+    },
     {
       "id": "fp_day-mne-sobratsya",
       "title": "ДАЙ МНЕ СОБРАТЬСЯ",
