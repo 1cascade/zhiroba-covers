@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:57:07.592Z",
+  "updatedAt": "2026-12-28T14:57:35.026Z",
   "tracks": [
+    {
+      "id": "fp_gubam",
+      "title": "ГУБАМ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gubam.mp3",
+      "path": "custom/gubam.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1955117,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T14:57:34.453Z"
+    },
     {
       "id": "fp_polyarnyy-polyus",
       "title": "ПОЛЯРНЫЙ ПОЛЮС",
