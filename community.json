@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:30:41.481Z",
+  "updatedAt": "2026-12-28T06:40:07.603Z",
   "tracks": [
+    {
+      "id": "fp_radio-artimona-9-mas-que-nada",
+      "title": "Радио Артимона №9 Mas_Que_Nada",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/radio-artimona-9-mas-que-nada.mp3",
+      "path": "custom/radio-artimona-9-mas-que-nada.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7405654,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T06:40:06.994Z"
+    },
     {
       "id": "fp_radio-artimona-8-evreyskie-budni",
       "title": "Радио Артимона №8 Еврейские будни",
