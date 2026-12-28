@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T16:30:33.926Z",
+  "updatedAt": "2026-12-28T17:02:54Z",
   "tracks": [
+    {
+      "id": "fp_wham-last-christmas-official-video",
+      "title": "Wham! - Last Christmas (Official Video)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/wham-last-christmas-official-video.mp3",
+      "path": "custom/wham-last-christmas-official-video.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 278,
+      "sizeBytes": 6682220,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T17:02:54Z"
+    },
     {
       "id": "fp_yosyp",
       "title": "йосып",
