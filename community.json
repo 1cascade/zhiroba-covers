@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:26:00.493Z",
+  "updatedAt": "2026-12-28T06:29:44.016Z",
   "tracks": [
+    {
+      "id": "fp_radio-artimona-7-nightcore-rockefeller-street",
+      "title": "Радио Артимона №7 Nightcore_-_Rockefeller_Street",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/radio-artimona-7-nightcore-rockefeller-street.mp3",
+      "path": "custom/radio-artimona-7-nightcore-rockefeller-street.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2357011,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T06:29:43.135Z"
+    },
     {
       "id": "fp_radio-artimona-6-paint-it-black",
       "title": "Радио Артимона №6 Paint_It_Black",
