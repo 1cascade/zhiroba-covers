@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:42:40.586Z",
+  "updatedAt": "2026-12-28T17:43:09.539Z",
   "tracks": [
+    {
+      "id": "fp_aleksandr-pistoletov-novyy-pirat-bassboosted-by-retardbot-ga",
+      "title": "Александр_Пистолетов_–_Новый_пират_bassboosted_by_retardbot,_gain",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/aleksandr-pistoletov-novyy-pirat-bassboosted-by-retardbot-ga.mp3",
+      "path": "custom/aleksandr-pistoletov-novyy-pirat-bassboosted-by-retardbot-ga.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3527853,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T17:43:08.807Z"
+    },
     {
       "id": "fp_zhmurki",
       "title": "жмурки",
