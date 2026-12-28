@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T11:05:27Z",
+  "updatedAt": "2026-12-28T11:42:14.531Z",
   "tracks": [
+    {
+      "id": "fp_ot-vinta",
+      "title": "ot-vinta",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ot-vinta.mp3",
+      "path": "custom/ot-vinta.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 174041,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T11:42:13.921Z"
+    },
     {
       "id": "fp_myulee",
       "title": "myulee)",
