@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:20:53.680Z",
+  "updatedAt": "2026-12-28T17:22:50Z",
   "tracks": [
+    {
+      "id": "fp_windows",
+      "title": "Windows",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/windows.mp3",
+      "path": "custom/windows.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 173,
+      "sizeBytes": 4160492,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T17:22:50Z"
+    },
     {
       "id": "fp_my7jmvr5_windows",
       "title": "Windows",
