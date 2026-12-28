@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T11:03:19.402Z",
+  "updatedAt": "2026-12-28T11:05:27Z",
   "tracks": [
+    {
+      "id": "fp_myulee",
+      "title": "myulee)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/myulee.mp3",
+      "path": "custom/myulee.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 97,
+      "sizeBytes": 2335511,
+      "addedBy": "Eq1za",
+      "addedAt": "2026-12-28T11:05:27Z"
+    },
     {
       "id": "fp_my765bid_moy-trek",
       "title": "Мой трек",
