@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:56:46Z",
+  "updatedAt": "2026-12-28T08:05:47Z",
   "tracks": [
+    {
+      "id": "fp_delfini",
+      "title": "дельфини",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/delfini.mp3",
+      "path": "custom/delfini.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 291,
+      "sizeBytes": 6994988,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T08:05:47Z"
+    },
     {
       "id": "fp_volhey-milo-materishsya-official-audio",
       "title": "volhey - мило материшься (official audio)",
