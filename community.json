@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T12:40:21Z",
+  "updatedAt": "2026-12-28T12:41:47Z",
   "tracks": [
+    {
+      "id": "fp_hava-nagila-with-lyrics-hebrew-transliteration-english",
+      "title": "Hava Nagila with lyrics (Hebrew, Transliteration, English)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/hava-nagila-with-lyrics-hebrew-transliteration-english.mp3",
+      "path": "custom/hava-nagila-with-lyrics-hebrew-transliteration-english.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 133,
+      "sizeBytes": 3194540,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T12:41:47Z"
+    },
     {
       "id": "fp_indihome-paket-phoenix-memes",
       "title": "Indihome Paket Phoenix Memes",
