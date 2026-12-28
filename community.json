@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:51:35.913Z",
+  "updatedAt": "2026-12-28T15:57:00.069Z",
   "tracks": [
+    {
+      "id": "fp_razvedka-boem-remaster-2026-kruchina-groove",
+      "title": "Разведка боем (Remaster 2026) Кручина Groove",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/razvedka-boem-remaster-2026-kruchina-groove.mp3",
+      "path": "custom/razvedka-boem-remaster-2026-kruchina-groove.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9602655,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T15:56:59.444Z"
+    },
     {
       "id": "fp_333-s-nochi-do-zari",
       "title": "333 с ночи до зари",
