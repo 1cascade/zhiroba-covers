@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:09:15.023Z",
+  "updatedAt": "2026-12-28T09:42:36.557Z",
   "tracks": [
+    {
+      "id": "fp_tyanki",
+      "title": "Тянки",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tyanki.mp3",
+      "path": "custom/tyanki.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2953520,
+      "addedBy": "AnderFu11",
+      "addedAt": "2026-12-28T09:42:35.947Z"
+    },
     {
       "id": "fp_zlye-gnomy-ya-razlagayus",
       "title": "Злые гномы - Я разлагаюсь",
