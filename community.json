@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T16:27:54.993Z",
+  "updatedAt": "2026-12-28T16:28:00.168Z",
   "tracks": [
+    {
+      "id": "fp_v-22-godu-pod-buchey",
+      "title": "в 22 году под бучей",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/v-22-godu-pod-buchey.mp3",
+      "path": "custom/v-22-godu-pod-buchey.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3614345,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T16:27:59.502Z"
+    },
     {
       "id": "fp_romantichiskaya-muzyka",
       "title": "романтичиская музыка",
