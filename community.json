@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T21:50:27Z",
+  "updatedAt": "2026-12-28T23:54:17Z",
   "tracks": [
+    {
+      "id": "fp_a-dlya-vas-ya-nikto",
+      "title": "а для вас я никто",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/a-dlya-vas-ya-nikto.mp3",
+      "path": "custom/a-dlya-vas-ya-nikto.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 215,
+      "sizeBytes": 5166188,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T23:54:17Z"
+    },
     {
       "id": "fp_platina-korol",
       "title": "Платина - Король",
