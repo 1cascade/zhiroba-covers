@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T05:35:56Z",
+  "updatedAt": "2026-12-28T06:06:52.445Z",
   "tracks": [
+    {
+      "id": "fp_radio-artimona-1-viski-kola-i-ratiya",
+      "title": "Радио Артимона №1 Виски кола и ратия",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/radio-artimona-1-viski-kola-i-ratiya.mp3",
+      "path": "custom/radio-artimona-1-viski-kola-i-ratiya.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7859567,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T06:06:51.868Z"
+    },
     {
       "id": "fp_diskoteka-avariya-novogodnyaya",
       "title": "Дискотека Авария — Новогодняя",
