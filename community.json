@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:42:11.725Z",
+  "updatedAt": "2026-12-28T07:56:46Z",
   "tracks": [
+    {
+      "id": "fp_volhey-milo-materishsya-official-audio",
+      "title": "volhey - мило материшься (official audio)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/volhey-milo-materishsya-official-audio.mp3",
+      "path": "custom/volhey-milo-materishsya-official-audio.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 120,
+      "sizeBytes": 2881772,
+      "addedBy": "Gribochek3",
+      "addedAt": "2026-12-28T07:56:46Z"
+    },
     {
       "id": "fp_dm-90-fendy-drip",
       "title": "Dm 90 - FENDY DRIP",
