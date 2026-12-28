@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:55:14.836Z",
+  "updatedAt": "2026-12-28T14:55:47.204Z",
   "tracks": [
+    {
+      "id": "fp_sekayroten",
+      "title": "СЕКАЙРОТЕН",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sekayroten.mp3",
+      "path": "custom/sekayroten.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4904359,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T14:55:46.606Z"
+    },
     {
       "id": "fp_da-poshlo-vse",
       "title": "ДА ПОШЛО ВСЕ",
