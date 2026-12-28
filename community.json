@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T12:43:27Z",
+  "updatedAt": "2026-12-28T12:48:52Z",
   "tracks": [
+    {
+      "id": "fp_rossiya-lishilas-tsarya",
+      "title": "Россия лишилась царя",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/rossiya-lishilas-tsarya.mp3",
+      "path": "custom/rossiya-lishilas-tsarya.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 49,
+      "sizeBytes": 1199852,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T12:48:52Z"
+    },
     {
       "id": "fp_oksimiron-masha-i-medved-kolybelnaya-meshap-oxxxymix-mashup",
       "title": "ОКСИМИРОН - МАША И МЕДВЕДЬ (колыбельная) мэшап / oxxxymix / mashup",
