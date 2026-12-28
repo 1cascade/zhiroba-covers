@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T18:32:59Z",
+  "updatedAt": "2026-12-28T18:50:00.247Z",
   "tracks": [
+    {
+      "id": "fp_gimn-tvicha",
+      "title": "Гимн твича",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gimn-tvicha.m4a",
+      "path": "custom/gimn-tvicha.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5199969,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T18:49:59.641Z"
+    },
     {
       "id": "fp_https-dl4s5-bazamp3-com-ahr0cdovl2yubxazcg9pc2submv0l21wmy8w",
       "title": "https-dl4s5-bazamp3-com-ahr0cdovl2yubxazcg9pc2submv0l21wmy8w",
