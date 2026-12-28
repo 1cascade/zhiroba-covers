@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:31:25.451Z",
+  "updatedAt": "2026-12-28T01:33:44.729Z",
   "tracks": [
+    {
+      "id": "fp_4k-vizin-hitmos-fm",
+      "title": "4К - Визин (hitmos.fm)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/4k-vizin-hitmos-fm.mp3",
+      "path": "custom/4k-vizin-hitmos-fm.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9884803,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T01:33:43.875Z"
+    },
     {
       "id": "fp_31-35hz-4k-cosmo-sound-production-esli-che-low-bass-by-matri",
       "title": "[31-35Hz] 4К [COSMO SOUND PRODUCTION] — Если чё [Low Bass By Matrix] (www.lightaudio.ru)",
