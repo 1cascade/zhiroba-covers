@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:45:00.485Z",
+  "updatedAt": "2026-12-28T17:50:25Z",
   "tracks": [
+    {
+      "id": "fp_separatist",
+      "title": "сепаратист",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/separatist.mp3",
+      "path": "custom/separatist.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 74,
+      "sizeBytes": 1778732,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T17:50:25Z"
+    },
     {
       "id": "fp_aleksandr-pistoletov-ya-rossiyskiy-novyy-pirat-hitmo-net",
       "title": "Александр Пистолетов - Я российский новый пират (hitmo.net)",
