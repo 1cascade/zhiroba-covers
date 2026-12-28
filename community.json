@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:50:41.313Z",
+  "updatedAt": "2026-12-28T09:57:10.851Z",
   "tracks": [
+    {
+      "id": "fp_raspyat",
+      "title": "Распять",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/raspyat.m4a",
+      "path": "custom/raspyat.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1949456,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T09:57:10.256Z"
+    },
     {
       "id": "fp_dalnoboyshchiki",
       "title": "дальнобойщики",
