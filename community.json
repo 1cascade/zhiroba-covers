@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T20:00:05.776Z",
+  "updatedAt": "2026-12-28T20:05:09Z",
   "tracks": [
+    {
+      "id": "fp_nichego-na-svete-luchshe-netu-chem",
+      "title": "ничего на свете лучше нету чем",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nichego-na-svete-luchshe-netu-chem.mp3",
+      "path": "custom/nichego-na-svete-luchshe-netu-chem.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 98,
+      "sizeBytes": 2361644,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T20:05:09Z"
+    },
     {
       "id": "fp_pavel-plamenev-nenavist-plamenev",
       "title": "Павел Пламенев - Ненависть! Plamenev",
