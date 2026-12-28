@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:12:56Z",
+  "updatedAt": "2026-12-28T14:47:50Z",
   "tracks": [
+    {
+      "id": "fp_https-soundcloud-com-vladimir-telenga-sets-a-ty-paxnesh-czve",
+      "title": "https-soundcloud-com-vladimir-telenga-sets-a-ty-paxnesh-czve",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-soundcloud-com-vladimir-telenga-sets-a-ty-paxnesh-czve.mp3",
+      "path": "custom/https-soundcloud-com-vladimir-telenga-sets-a-ty-paxnesh-czve.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 98,
+      "sizeBytes": 2376867,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T14:47:50Z"
+    },
     {
       "id": "fp_https-soundcloud-com-van-hoenhaim-rf8tcl14gq0v-in-juventu-51",
       "title": "https-soundcloud-com-van-hoenhaim-rf8tcl14gq0v-in-juventu-51",
