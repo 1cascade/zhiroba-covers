@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T11:42:14.531Z",
+  "updatedAt": "2026-12-28T11:56:55.189Z",
   "tracks": [
+    {
+      "id": "fp_fotografiruyu-zakat",
+      "title": "фотографирую закат",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fotografiruyu-zakat.mp3",
+      "path": "custom/fotografiruyu-zakat.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2549804,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T11:56:54.572Z"
+    },
     {
       "id": "fp_ot-vinta",
       "title": "ot-vinta",
