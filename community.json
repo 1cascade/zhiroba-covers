@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:07:48.330Z",
+  "updatedAt": "2026-12-28T06:09:44.414Z",
   "tracks": [
+    {
+      "id": "fp_radio-artimona-3-ej-gigante-de-hierro",
+      "title": "Радио Артимона №3 Ej_Gigante_de_Hierro",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/radio-artimona-3-ej-gigante-de-hierro.mp3",
+      "path": "custom/radio-artimona-3-ej-gigante-de-hierro.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8687743,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T06:09:43.809Z"
+    },
     {
       "id": "fp_radio-artimona-2-mister-bombastik-bombofontasta",
       "title": "Радио Артимона №2 Мистер бомбастик бомбофонтаста",
