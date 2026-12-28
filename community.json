@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:44:38Z",
+  "updatedAt": "2026-12-28T10:47:02Z",
   "tracks": [
     {
       "id": "fp_mne-pokhuy",
-      "title": "Мне похуй",
+      "title": "мне похуй",
       "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mne-pokhuy.ogg",
       "path": "custom/mne-pokhuy.ogg",
       "format": "OGG",
       "sourceType": "import",
-      "duration": 210,
-      "sizeBytes": 3461031,
+      "duration": 160,
+      "sizeBytes": 3079592,
       "addedBy": "Eq1za",
-      "addedAt": "2026-12-28T10:44:38Z"
+      "addedAt": "2026-12-28T10:47:02Z"
     },
     {
       "id": "fp_go-go-tape",
