@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:57:35.026Z",
+  "updatedAt": "2026-12-28T15:16:33.066Z",
   "tracks": [
+    {
+      "id": "fp_spokoynaya-noch",
+      "title": "Спокойная ночь",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/spokoynaya-noch.mp3",
+      "path": "custom/spokoynaya-noch.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 15394165,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T15:16:32.415Z"
+    },
     {
       "id": "fp_gubam",
       "title": "ГУБАМ",
