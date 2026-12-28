@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:21:21.405Z",
+  "updatedAt": "2026-12-28T06:26:00.493Z",
   "tracks": [
+    {
+      "id": "fp_radio-artimona-6-paint-it-black",
+      "title": "Радио Артимона №6 Paint_It_Black",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/radio-artimona-6-paint-it-black.mp3",
+      "path": "custom/radio-artimona-6-paint-it-black.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7879620,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T06:25:59.880Z"
+    },
     {
       "id": "fp_radio-artimona-5-mozhno-ya-s-toboy",
       "title": "Радио Артимона №5 Можно я с тобой",
