@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T18:20:49Z",
+  "updatedAt": "2026-12-28T18:32:59Z",
   "tracks": [
+    {
+      "id": "fp_https-dl4s5-bazamp3-com-ahr0cdovl2yubxazcg9pc2submv0l21wmy8w",
+      "title": "https-dl4s5-bazamp3-com-ahr0cdovl2yubxazcg9pc2submv0l21wmy8w",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-dl4s5-bazamp3-com-ahr0cdovl2yubxazcg9pc2submv0l21wmy8w.mp3",
+      "path": "custom/https-dl4s5-bazamp3-com-ahr0cdovl2yubxazcg9pc2submv0l21wmy8w.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 106,
+      "sizeBytes": 2567357,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T18:32:59Z"
+    },
     {
       "id": "fp_separatist",
       "title": "сепаратист",
