@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:19:24.836Z",
+  "updatedAt": "2026-12-28T06:21:21.405Z",
   "tracks": [
+    {
+      "id": "fp_radio-artimona-5-mozhno-ya-s-toboy",
+      "title": "Радио Артимона №5 Можно я с тобой",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/radio-artimona-5-mozhno-ya-s-toboy.mp3",
+      "path": "custom/radio-artimona-5-mozhno-ya-s-toboy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2143427,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-28T06:21:20.739Z"
+    },
     {
       "id": "fp_radio-artimona-4-gangstas-paradise",
       "title": "Радио Артимона №4 Gangstas_Paradise",
