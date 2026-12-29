@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:22:24Z",
+  "updatedAt": "2026-12-29T15:33:50Z",
   "tracks": [
+    {
+      "id": "fp_belyy-polyus",
+      "title": "Белый полюс",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/belyy-polyus.mp3",
+      "path": "custom/belyy-polyus.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 199,
+      "sizeBytes": 4798700,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T15:33:50Z"
+    },
     {
       "id": "fp_doldem",
       "title": "Doldem",
