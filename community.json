@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:18:50Z",
+  "updatedAt": "2026-12-29T13:22:58.445Z",
   "tracks": [
+    {
+      "id": "fp_let-it-snow",
+      "title": "Let it snow",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/let-it-snow.mp3",
+      "path": "custom/let-it-snow.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4763181,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T13:22:57.846Z"
+    },
     {
       "id": "fp_pachka",
       "title": "Пачка",
