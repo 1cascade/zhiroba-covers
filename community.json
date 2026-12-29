@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:32:41.258Z",
+  "updatedAt": "2026-12-29T13:48:46.382Z",
   "tracks": [
+    {
+      "id": "fp_moy-marmeladnyy",
+      "title": "Мой мармеладный",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/moy-marmeladnyy.mp3",
+      "path": "custom/moy-marmeladnyy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4823666,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T13:48:45.794Z"
+    },
     {
       "id": "fp_strangers",
       "title": "Strangers",
