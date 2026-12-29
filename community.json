@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:20:14Z",
+  "updatedAt": "2026-12-29T07:32:45.538Z",
   "tracks": [
+    {
+      "id": "fp_lynchesque-extended-version",
+      "title": "lynchesque extended version",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lynchesque-extended-version.mp3",
+      "path": "custom/lynchesque-extended-version.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9749569,
+      "addedBy": "AnderFu11",
+      "addedAt": "2026-12-29T07:32:44.927Z"
+    },
     {
       "id": "fp_sedaja-noch",
       "title": "Sedaja noch",
