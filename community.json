@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:51:54.728Z",
+  "updatedAt": "2026-12-29T15:58:05Z",
   "tracks": [
+    {
+      "id": "fp_malo-tebya",
+      "title": "Мало тебя",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/malo-tebya.mp3",
+      "path": "custom/malo-tebya.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 223,
+      "sizeBytes": 5368100,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T15:58:05Z"
+    },
     {
       "id": "fp_my8vwafw_malo-tebya",
       "title": "мало тебя",
