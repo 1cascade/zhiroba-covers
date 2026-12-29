@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:53:06.367Z",
+  "updatedAt": "2026-12-29T10:59:03.779Z",
   "tracks": [
+    {
+      "id": "fp_ya-lyublyu-tebya-sergey",
+      "title": "Я люблю тебя сергей",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ya-lyublyu-tebya-sergey.mp3",
+      "path": "custom/ya-lyublyu-tebya-sergey.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4286069,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T10:59:03.141Z"
+    },
     {
       "id": "fp_zabyla-ne-pomnyu-hardtekk",
       "title": "Забыла, не помню hardtekk",
