@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:49:44.934Z",
+  "updatedAt": "2026-12-29T10:51:32.396Z",
   "tracks": [
+    {
+      "id": "fp_potroshu-tebya",
+      "title": "Потрошу тебя",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/potroshu-tebya.m4a",
+      "path": "custom/potroshu-tebya.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7977005,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T10:51:31.779Z"
+    },
     {
       "id": "fp_ya-lyublyu-tebya-sergey",
       "title": "Я люблю тебя сергей",
