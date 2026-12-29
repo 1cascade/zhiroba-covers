@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:54:39.586Z",
+  "updatedAt": "2026-12-29T18:56:40.763Z",
   "tracks": [
+    {
+      "id": "fp_peremen",
+      "title": "перемен",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/peremen.mp3",
+      "path": "custom/peremen.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 11759617,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T18:56:40.058Z"
+    },
     {
       "id": "fp_kino-peremen",
       "title": "кино перемен",
