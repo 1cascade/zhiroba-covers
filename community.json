@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:13:25.649Z",
+  "updatedAt": "2026-12-29T10:26:41.063Z",
   "tracks": [
+    {
+      "id": "fp_my8ka20f_https-lmusic-kz-",
+      "title": "https://lmusic.kz/mp3/korza-na-pole-boya/340981",
+      "url": "https://lmusic.kz/mp3/korza-na-pole-boya/340981",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T10:26:40.431Z"
+    },
     {
       "id": "fp_koss-plutto-zemlyak-koss-plutto-populars-music-ru",
       "title": "Koss, ПЛУТТО - Земляк - Koss, ПЛУТТО (populars-music.ru)",
