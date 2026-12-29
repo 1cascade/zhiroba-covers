@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T19:33:42.839Z",
+  "updatedAt": "2026-12-29T19:44:19Z",
   "tracks": [
+    {
+      "id": "fp_trek-grase",
+      "title": "трек GRASE",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/trek-grase.mp3",
+      "path": "custom/trek-grase.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 311,
+      "sizeBytes": 7478828,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T19:44:19Z"
+    },
     {
       "id": "fp_zvezda",
       "title": "звезда",
