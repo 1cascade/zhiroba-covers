@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:05:05Z",
+  "updatedAt": "2026-12-29T14:09:20.255Z",
   "tracks": [
+    {
+      "id": "fp_sky-exe",
+      "title": "SKY.exe",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sky-exe.mp3",
+      "path": "custom/sky-exe.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3146925,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T14:09:19.516Z"
+    },
     {
       "id": "fp_mystery-girl",
       "title": "Mystery girl",
