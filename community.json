@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:22:58.445Z",
+  "updatedAt": "2026-12-29T13:30:09.440Z",
   "tracks": [
+    {
+      "id": "fp_ankle-breaker",
+      "title": "Ankle breaker",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ankle-breaker.mp3",
+      "path": "custom/ankle-breaker.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2276091,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T13:30:08.597Z"
+    },
     {
       "id": "fp_let-it-snow",
       "title": "Let it snow",
