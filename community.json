@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:07:59Z",
+  "updatedAt": "2026-12-29T13:14:02.671Z",
   "tracks": [
+    {
+      "id": "fp_nezhegol-khel",
+      "title": "нежегол  хель",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nezhegol-khel.mp3",
+      "path": "custom/nezhegol-khel.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10288373,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T13:14:02.105Z"
+    },
     {
       "id": "fp_moskva",
       "title": "Москва",
