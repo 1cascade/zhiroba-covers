@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:06:18Z",
+  "updatedAt": "2026-12-29T16:08:40.755Z",
   "tracks": [
+    {
+      "id": "fp_l-khtariki",
+      "title": "Ліхтарики",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/l-khtariki.mp3",
+      "path": "custom/l-khtariki.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6002086,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T16:08:40.129Z"
+    },
     {
       "id": "fp_dvenadtsatyy-den",
       "title": "Двенадцатый день",
