@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:27:17.115Z",
+  "updatedAt": "2026-12-29T10:49:44.934Z",
   "tracks": [
+    {
+      "id": "fp_ya-lyublyu-tebya-sergey",
+      "title": "Я люблю тебя сергей",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ya-lyublyu-tebya-sergey.m4a",
+      "path": "custom/ya-lyublyu-tebya-sergey.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8679725,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T10:49:44.142Z"
+    },
     {
       "id": "fp_na-pole-boya-korza",
       "title": "На поле боя - КОРЗА",
