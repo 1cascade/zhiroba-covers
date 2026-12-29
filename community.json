@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:41:56.579Z",
+  "updatedAt": "2026-12-29T14:46:15Z",
   "tracks": [
+    {
+      "id": "fp_belyy-fosfor",
+      "title": "Белый Фосфор",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/belyy-fosfor.mp3",
+      "path": "custom/belyy-fosfor.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 199,
+      "sizeBytes": 4796972,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T14:46:15Z"
+    },
     {
       "id": "fp_belyy-polyus",
       "title": "Белый Полюс",
