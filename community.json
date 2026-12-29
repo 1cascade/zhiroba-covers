@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:58:05Z",
+  "updatedAt": "2026-12-29T16:06:18Z",
   "tracks": [
+    {
+      "id": "fp_dvenadtsatyy-den",
+      "title": "Двенадцатый день",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dvenadtsatyy-den.mp3",
+      "path": "custom/dvenadtsatyy-den.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 191,
+      "sizeBytes": 4603436,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T16:06:18Z"
+    },
     {
       "id": "fp_malo-tebya",
       "title": "Мало тебя",
