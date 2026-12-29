@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:24:27.517Z",
+  "updatedAt": "2026-12-29T20:24:48.565Z",
   "tracks": [
+    {
+      "id": "fp_molodoy",
+      "title": "молодой",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/molodoy.mp3",
+      "path": "custom/molodoy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8812022,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T20:24:47.929Z"
+    },
     {
       "id": "fp_doroga",
       "title": "дорога",
