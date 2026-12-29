@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T19:03:58.071Z",
+  "updatedAt": "2026-12-29T19:09:54.710Z",
   "tracks": [
+    {
+      "id": "fp_lyalyalya1",
+      "title": "ляляля1",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lyalyalya1.mp3",
+      "path": "custom/lyalyalya1.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6275657,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T19:09:54.056Z"
+    },
     {
       "id": "fp_lyalyalya",
       "title": "ляляля",
