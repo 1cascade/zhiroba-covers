@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:14:02.671Z",
+  "updatedAt": "2026-12-29T13:18:50Z",
   "tracks": [
+    {
+      "id": "fp_pachka",
+      "title": "Пачка",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pachka.mp3",
+      "path": "custom/pachka.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 266,
+      "sizeBytes": 6386213,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T13:18:50Z"
+    },
     {
       "id": "fp_nezhegol-khel",
       "title": "нежегол  хель",
