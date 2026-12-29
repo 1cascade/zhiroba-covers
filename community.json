@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:27:17.705Z",
+  "updatedAt": "2026-12-29T11:28:52.093Z",
   "tracks": [
+    {
+      "id": "fp_my8mi0v3_vvv",
+      "title": "ввв",
+      "url": "https://music.yandex.ru/album/41851306/track/150882984?utm_source=web&utm_medium=copy_link",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T11:28:51.423Z"
+    },
     {
       "id": "fp_my8mg01t_zvyozdochka",
       "title": "ЗВЁЗДОЧКА",
