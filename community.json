@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:31:16.223Z",
+  "updatedAt": "2026-12-29T13:32:41.258Z",
   "tracks": [
+    {
+      "id": "fp_strangers",
+      "title": "Strangers",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/strangers.mp3",
+      "path": "custom/strangers.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3933549,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T13:32:40.636Z"
+    },
     {
       "id": "fp_dotarep",
       "title": "dotarep",
