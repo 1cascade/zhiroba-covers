@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T22:26:37.877Z",
+  "updatedAt": "2026-12-29T22:38:33Z",
   "tracks": [
+    {
+      "id": "fp_kolovrat-heroes-of-roa-geroi-roa",
+      "title": "Kolovrat - Heroes of ROA / Герои РОА",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kolovrat-heroes-of-roa-geroi-roa.mp3",
+      "path": "custom/kolovrat-heroes-of-roa-geroi-roa.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 378,
+      "sizeBytes": 9088748,
+      "addedBy": "Veless",
+      "addedAt": "2026-12-29T22:38:33Z"
+    },
     {
       "id": "fp_polkovniku-nikto-ne-pishet",
       "title": "Полковнику никто не пишет",
