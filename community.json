@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:59:45.514Z",
+  "updatedAt": "2026-12-29T11:00:14.588Z",
   "tracks": [
+    {
+      "id": "fp_ne-pomnyu",
+      "title": "Не помню",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ne-pomnyu.mp3",
+      "path": "custom/ne-pomnyu.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2036078,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T11:00:13.970Z"
+    },
     {
       "id": "fp_potroshu-tebya",
       "title": "Потрошу тебя",
