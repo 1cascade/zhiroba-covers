@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:36:22.712Z",
+  "updatedAt": "2026-12-29T18:12:57.043Z",
   "tracks": [
+    {
+      "id": "fp_soyuznaya-sila-radio-tapok",
+      "title": "Союзная сила радио тапок",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/soyuznaya-sila-radio-tapok.mp3",
+      "path": "custom/soyuznaya-sila-radio-tapok.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8664705,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T18:12:56.242Z"
+    },
     {
       "id": "fp_instruktor-zdes-imperatora-net-musmore-org",
       "title": "INSTRUKTOR_-_Zdes_Imperatora_Net_(musmore.org)",
