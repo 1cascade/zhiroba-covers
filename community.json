@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:35:36.483Z",
+  "updatedAt": "2026-12-29T11:38:04.105Z",
   "tracks": [
+    {
+      "id": "fp_dulo",
+      "title": "дуло",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dulo.mp3",
+      "path": "custom/dulo.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3077092,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T11:38:03.348Z"
+    },
     {
       "id": "fp_dinero",
       "title": "динеро",
