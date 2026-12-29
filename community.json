@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:20:13Z",
+  "updatedAt": "2026-12-29T18:22:59Z",
   "tracks": [
+    {
+      "id": "fp_c34-kontrakt",
+      "title": "C34 - Контракт",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/c34-kontrakt.mp3",
+      "path": "custom/c34-kontrakt.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 168,
+      "sizeBytes": 4036076,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T18:22:59Z"
+    },
     {
       "id": "fp_ksb-music-a-ty-budesh-moey-zhenoy",
       "title": "KSB music А ты будеш моей женой",
