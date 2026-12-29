@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:50:05.739Z",
+  "updatedAt": "2026-12-29T17:31:35Z",
   "tracks": [
+    {
+      "id": "fp_moy-dedushka",
+      "title": "мой дедушка",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/moy-dedushka.mp3",
+      "path": "custom/moy-dedushka.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 101,
+      "sizeBytes": 2444012,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T17:31:35Z"
+    },
     {
       "id": "fp_vlast",
       "title": "ВЛАСТЬ",
