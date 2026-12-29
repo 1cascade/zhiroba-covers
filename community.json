@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:35:14Z",
+  "updatedAt": "2026-12-29T11:35:36.483Z",
   "tracks": [
+    {
+      "id": "fp_dinero",
+      "title": "динеро",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dinero.mp3",
+      "path": "custom/dinero.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3791725,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T11:35:35.877Z"
+    },
     {
       "id": "fp_magnoliy",
       "title": "магнолий",
