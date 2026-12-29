@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:30:09.440Z",
+  "updatedAt": "2026-12-29T13:31:16.223Z",
   "tracks": [
+    {
+      "id": "fp_dotarep",
+      "title": "dotarep",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dotarep.mp3",
+      "path": "custom/dotarep.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2276091,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T13:31:15.398Z"
+    },
     {
       "id": "fp_ankle-breaker",
       "title": "Ankle breaker",
