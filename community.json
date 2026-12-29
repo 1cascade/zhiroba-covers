@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:55:45.253Z",
+  "updatedAt": "2026-12-29T10:13:25.649Z",
   "tracks": [
+    {
+      "id": "fp_koss-plutto-zemlyak-koss-plutto-populars-music-ru",
+      "title": "Koss, ПЛУТТО - Земляк - Koss, ПЛУТТО (populars-music.ru)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/koss-plutto-zemlyak-koss-plutto-populars-music-ru.mp3",
+      "path": "custom/koss-plutto-zemlyak-koss-plutto-populars-music-ru.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4275117,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T10:13:25.014Z"
+    },
     {
       "id": "fp_podvodnaya-lodka",
       "title": "Подводная лодка",
