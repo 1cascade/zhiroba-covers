@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:15:44.459Z",
+  "updatedAt": "2026-12-29T11:25:32Z",
   "tracks": [
+    {
+      "id": "fp_https-soundcloud-com-suharb-v-22-godu-pod-tuchej",
+      "title": "https-soundcloud-com-suharb-v-22-godu-pod-tuchej",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-soundcloud-com-suharb-v-22-godu-pod-tuchej.mp3",
+      "path": "custom/https-soundcloud-com-suharb-v-22-godu-pod-tuchej.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 128,
+      "sizeBytes": 3094711,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T11:25:32Z"
+    },
     {
       "id": "fp_fillini",
       "title": "филлини",
