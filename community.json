@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:18:09.965Z",
+  "updatedAt": "2026-12-29T18:20:13Z",
   "tracks": [
+    {
+      "id": "fp_ksb-music-a-ty-budesh-moey-zhenoy",
+      "title": "KSB music А ты будеш моей женой",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ksb-music-a-ty-budesh-moey-zhenoy.mp3",
+      "path": "custom/ksb-music-a-ty-budesh-moey-zhenoy.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 156,
+      "sizeBytes": 3760172,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T18:20:13Z"
+    },
     {
       "id": "fp_moryak",
       "title": "Моряк",
