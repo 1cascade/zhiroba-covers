@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:17:01.967Z",
+  "updatedAt": "2026-12-29T18:17:38.768Z",
   "tracks": [
+    {
+      "id": "fp_sharik",
+      "title": "Шарик",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sharik.m4a",
+      "path": "custom/sharik.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4053918,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T18:17:37.620Z"
+    },
     {
       "id": "fp_meduza",
       "title": "Медуза",
