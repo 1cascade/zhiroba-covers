@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:43:31.614Z",
+  "updatedAt": "2026-12-29T16:50:05.739Z",
   "tracks": [
+    {
+      "id": "fp_vlast",
+      "title": "ВЛАСТЬ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vlast.mp3",
+      "path": "custom/vlast.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10315008,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T16:50:05.084Z"
+    },
     {
       "id": "fp_eksponat",
       "title": "ЭКСПОНАТ",
