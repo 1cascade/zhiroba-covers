@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T19:00:05Z",
+  "updatedAt": "2026-12-29T19:03:58.071Z",
   "tracks": [
+    {
+      "id": "fp_lyalyalya",
+      "title": "ляляля",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lyalyalya.m4a",
+      "path": "custom/lyalyalya.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5264553,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T19:03:57.387Z"
+    },
     {
       "id": "fp_oh-my-litle-babby-boy",
       "title": "Oh my litle babby boy",
