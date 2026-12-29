@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:25:32Z",
+  "updatedAt": "2026-12-29T11:27:17.705Z",
   "tracks": [
+    {
+      "id": "fp_my8mg01t_zvyozdochka",
+      "title": "ЗВЁЗДОЧКА",
+      "url": "https://music.yandex.ru/album/41851306/track/150882984?utm_source=web&utm_medium=copy_link\">Звездочка в стакане</a> — <a href=",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T11:27:17.057Z"
+    },
     {
       "id": "fp_https-soundcloud-com-suharb-v-22-godu-pod-tuchej",
       "title": "https-soundcloud-com-suharb-v-22-godu-pod-tuchej",
