@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:26:41.063Z",
+  "updatedAt": "2026-12-29T10:27:17.115Z",
   "tracks": [
+    {
+      "id": "fp_na-pole-boya-korza",
+      "title": "На поле боя - КОРЗА",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/na-pole-boya-korza.mp3",
+      "path": "custom/na-pole-boya-korza.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5945289,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T10:27:16.509Z"
+    },
     {
       "id": "fp_my8ka20f_https-lmusic-kz-",
       "title": "https://lmusic.kz/mp3/korza-na-pole-boya/340981",
