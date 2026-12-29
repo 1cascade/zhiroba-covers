@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T19:48:43Z",
+  "updatedAt": "2026-12-29T20:24:27.517Z",
   "tracks": [
+    {
+      "id": "fp_doroga",
+      "title": "дорога",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/doroga.mp3",
+      "path": "custom/doroga.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8132796,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T20:24:26.866Z"
+    },
     {
       "id": "fp_ataka-mertvetsov",
       "title": "Атака мертвецов",
