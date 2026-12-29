@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:54:17Z",
+  "updatedAt": "2026-12-29T07:13:03.142Z",
   "tracks": [
+    {
+      "id": "fp_serega-pirat-prosti-ya-ne-znayu",
+      "title": "Серега Пират - Прости Я Не знаю",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/serega-pirat-prosti-ya-ne-znayu.mp3",
+      "path": "custom/serega-pirat-prosti-ya-ne-znayu.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5482249,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T07:13:02.339Z"
+    },
     {
       "id": "fp_a-dlya-vas-ya-nikto",
       "title": "а для вас я никто",
