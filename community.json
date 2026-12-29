@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:22:59Z",
+  "updatedAt": "2026-12-29T18:54:39.586Z",
   "tracks": [
+    {
+      "id": "fp_kino-peremen",
+      "title": "кино перемен",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kino-peremen.mp3",
+      "path": "custom/kino-peremen.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 13834152,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T18:54:38.984Z"
+    },
     {
       "id": "fp_c34-kontrakt",
       "title": "C34 - Контракт",
