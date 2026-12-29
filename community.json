@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:14:34Z",
+  "updatedAt": "2026-12-29T15:22:24Z",
   "tracks": [
+    {
+      "id": "fp_doldem",
+      "title": "Doldem",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/doldem.mp3",
+      "path": "custom/doldem.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 154,
+      "sizeBytes": 3716772,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T15:22:24Z"
+    },
     {
       "id": "fp_motostrelki",
       "title": "Мотострелки",
