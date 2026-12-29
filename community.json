@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:09:20.255Z",
+  "updatedAt": "2026-12-29T14:13:00.892Z",
   "tracks": [
+    {
+      "id": "fp_my8sd49t_dolldemm",
+      "title": "DollDemm",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mystery-girl.mp3",
+      "format": "MP3",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T14:13:00.257Z"
+    },
     {
       "id": "fp_sky-exe",
       "title": "SKY.exe",
@@ -13,18 +24,6 @@
       "sizeBytes": 3146925,
       "addedBy": "Игрок",
       "addedAt": "2026-12-29T14:09:19.516Z"
-    },
-    {
-      "id": "fp_mystery-girl",
-      "title": "Mystery girl",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mystery-girl.mp3",
-      "path": "custom/mystery-girl.mp3",
-      "format": "MP3",
-      "sourceType": "import",
-      "duration": 176,
-      "sizeBytes": 4242009,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-29T14:05:05Z"
     },
     {
       "id": "fp_shansonetka",
