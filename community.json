@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:32:45.538Z",
+  "updatedAt": "2026-12-29T08:08:29Z",
   "tracks": [
+    {
+      "id": "fp_russian-most-wanted",
+      "title": "Russian Most Wanted",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/russian-most-wanted.mp3",
+      "path": "custom/russian-most-wanted.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 192,
+      "sizeBytes": 4626950,
+      "addedBy": "Eq1za",
+      "addedAt": "2026-12-29T08:08:29Z"
+    },
     {
       "id": "fp_lynchesque-extended-version",
       "title": "lynchesque extended version",
