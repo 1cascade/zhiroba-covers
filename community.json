@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:13:03.142Z",
+  "updatedAt": "2026-12-29T07:20:14Z",
   "tracks": [
+    {
+      "id": "fp_sedaja-noch",
+      "title": "Sedaja noch",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sedaja-noch.mp3",
+      "path": "custom/sedaja-noch.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 313,
+      "sizeBytes": 7526060,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T07:20:14Z"
+    },
     {
       "id": "fp_serega-pirat-prosti-ya-ne-znayu",
       "title": "Серега Пират - Прости Я Не знаю",
