@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:33:31.215Z",
+  "updatedAt": "2026-12-29T17:36:22.712Z",
   "tracks": [
+    {
+      "id": "fp_instruktor-zdes-imperatora-net-musmore-org",
+      "title": "INSTRUKTOR_-_Zdes_Imperatora_Net_(musmore.org)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/instruktor-zdes-imperatora-net-musmore-org.mp3",
+      "path": "custom/instruktor-zdes-imperatora-net-musmore-org.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8656081,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T17:36:22.076Z"
+    },
     {
       "id": "fp_loli",
       "title": "лоли",
