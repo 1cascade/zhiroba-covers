@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T19:44:19Z",
+  "updatedAt": "2026-12-29T19:48:43Z",
   "tracks": [
+    {
+      "id": "fp_ataka-mertvetsov",
+      "title": "Атака мертвецов",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ataka-mertvetsov.mp3",
+      "path": "custom/ataka-mertvetsov.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 236,
+      "sizeBytes": 5674220,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T19:48:43Z"
+    },
     {
       "id": "fp_trek-grase",
       "title": "трек GRASE",
