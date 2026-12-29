@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:29:03.146Z",
+  "updatedAt": "2026-12-29T11:31:07.465Z",
   "tracks": [
+    {
+      "id": "fp_zvezdochka",
+      "title": "звездочка",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zvezdochka.mp3",
+      "path": "custom/zvezdochka.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7362832,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T11:31:06.855Z"
+    },
     {
       "id": "fp_22-forhub-soundcloud-to-mp3-forhub-soundcloud-to-mp3",
       "title": "22_forhub_soundcloud_to_mp3_forhub_soundcloud_to_mp3",
