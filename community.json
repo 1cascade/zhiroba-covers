@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:11:07.597Z",
+  "updatedAt": "2026-12-29T08:18:12Z",
   "tracks": [
+    {
+      "id": "fp_plan-bukhaster",
+      "title": "план бухастер",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/plan-bukhaster.mp3",
+      "path": "custom/plan-bukhaster.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 310,
+      "sizeBytes": 7450604,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T08:18:12Z"
+    },
     {
       "id": "fp_anna-salivanchuk-sofiya-stetsenko-tsvetochek",
       "title": "Анна Саливанчук, София Стеценко - Цветочек",
