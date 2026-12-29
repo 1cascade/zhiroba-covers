@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:24:15.515Z",
+  "updatedAt": "2026-12-29T14:31:32.754Z",
   "tracks": [
+    {
+      "id": "fp_back-in-black",
+      "title": "back in black",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/back-in-black.mp3",
+      "path": "custom/back-in-black.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6256221,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T14:31:32.058Z"
+    },
     {
       "id": "fp_boys-dont-cry",
       "title": "Boys dont cry",
