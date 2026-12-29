@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:50:02Z",
+  "updatedAt": "2026-12-29T09:53:22Z",
   "tracks": [
+    {
+      "id": "fp_https-r2be-ru-hcuwwcn-r-wd",
+      "title": "https-r2be-ru-hcuwwcn-r-wd",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-r2be-ru-hcuwwcn-r-wd.mp3",
+      "path": "custom/https-r2be-ru-hcuwwcn-r-wd.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 175,
+      "sizeBytes": 4221324,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T09:53:22Z"
+    },
     {
       "id": "fp_leto-i-arbalety",
       "title": "лето и арбалеты",
