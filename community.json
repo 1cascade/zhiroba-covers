@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:33:50Z",
+  "updatedAt": "2026-12-29T15:51:04Z",
   "tracks": [
+    {
+      "id": "fp_stalnoy-dozhd",
+      "title": "Стальной Дождь",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/stalnoy-dozhd.mp3",
+      "path": "custom/stalnoy-dozhd.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 265,
+      "sizeBytes": 6366572,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T15:51:04Z"
+    },
     {
       "id": "fp_belyy-polyus",
       "title": "Белый полюс",
