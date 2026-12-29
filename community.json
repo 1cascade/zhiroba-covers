@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T10:51:32.396Z",
+  "updatedAt": "2026-12-29T10:53:06.367Z",
   "tracks": [
+    {
+      "id": "fp_zabyla-ne-pomnyu-hardtekk",
+      "title": "Забыла, не помню hardtekk",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zabyla-ne-pomnyu-hardtekk.mp3",
+      "path": "custom/zabyla-ne-pomnyu-hardtekk.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3341570,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T10:53:05.704Z"
+    },
     {
       "id": "fp_potroshu-tebya",
       "title": "Потрошу тебя",
