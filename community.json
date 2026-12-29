@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:46:15Z",
+  "updatedAt": "2026-12-29T15:14:34Z",
   "tracks": [
+    {
+      "id": "fp_motostrelki",
+      "title": "Мотострелки",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/motostrelki.mp3",
+      "path": "custom/motostrelki.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 254,
+      "sizeBytes": 6109676,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T15:14:34Z"
+    },
     {
       "id": "fp_belyy-fosfor",
       "title": "Белый Фосфор",
