@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T08:18:12Z",
+  "updatedAt": "2026-12-29T09:09:07.480Z",
   "tracks": [
+    {
+      "id": "fp_lyubi-menya-do-groba-korza",
+      "title": "Люби меня до гроба - КОРЗА",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lyubi-menya-do-groba-korza.mp3",
+      "path": "custom/lyubi-menya-do-groba-korza.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6779751,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T09:09:06.682Z"
+    },
     {
       "id": "fp_plan-bukhaster",
       "title": "план бухастер",
