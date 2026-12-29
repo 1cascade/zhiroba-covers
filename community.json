@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:32:38.038Z",
+  "updatedAt": "2026-12-29T16:43:31.614Z",
   "tracks": [
+    {
+      "id": "fp_eksponat",
+      "title": "ЭКСПОНАТ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/eksponat.mp3",
+      "path": "custom/eksponat.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3981649,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T16:43:30.959Z"
+    },
     {
       "id": "fp_fantom-chizh",
       "title": "Фантом-Чиж",
