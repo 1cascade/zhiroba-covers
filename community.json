@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:13:33.583Z",
+  "updatedAt": "2026-12-29T14:24:15.515Z",
   "tracks": [
+    {
+      "id": "fp_boys-dont-cry",
+      "title": "Boys dont cry",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/boys-dont-cry.mp3",
+      "path": "custom/boys-dont-cry.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6263834,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T14:24:14.615Z"
+    },
     {
       "id": "fp_my8sdthf_dolldemm2",
       "title": "DollDemm2",
