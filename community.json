@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:55:18.526Z",
+  "updatedAt": "2026-12-29T13:58:23.289Z",
   "tracks": [
+    {
+      "id": "fp_shansonetka",
+      "title": "шансоньетка",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/shansonetka.mp3",
+      "path": "custom/shansonetka.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10782279,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T13:58:22.590Z"
+    },
     {
       "id": "fp_killer",
       "title": "киллер",
