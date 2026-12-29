@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:29:35.757Z",
+  "updatedAt": "2026-12-29T16:32:38.038Z",
   "tracks": [
+    {
+      "id": "fp_fantom-chizh",
+      "title": "Фантом-Чиж",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fantom-chizh.mp3",
+      "path": "custom/fantom-chizh.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8572292,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T16:32:37.377Z"
+    },
     {
       "id": "fp_hard-bass-raz-raz-raz-eto-khardbass-hitmo-net",
       "title": "Hard Bass - Раз раз раз это хардбасс (hitmo.net)",
