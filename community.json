@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:42:44.771Z",
+  "updatedAt": "2026-12-29T09:50:02Z",
   "tracks": [
+    {
+      "id": "fp_leto-i-arbalety",
+      "title": "лето и арбалеты",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/leto-i-arbalety.mp3",
+      "path": "custom/leto-i-arbalety.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 102,
+      "sizeBytes": 2461292,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T09:50:02Z"
+    },
     {
       "id": "fp_skwlkr-myortvye-dushi-hitmos-fm",
       "title": "Skwlkr - Мёртвые души (hitmos.fm)",
@@ -1619,18 +1631,6 @@
       "sizeBytes": 3667641,
       "addedBy": "Игрок",
       "addedAt": "2026-12-27T18:24:44Z"
-    },
-    {
-      "id": "fp_leto-i-arbalety",
-      "title": "Лето и Арбалеты",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/leto-i-arbalety.mp3",
-      "path": "custom/leto-i-arbalety.mp3",
-      "format": "MP3",
-      "sourceType": "import",
-      "duration": 152,
-      "sizeBytes": 3667641,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-27T18:20:15Z"
     },
     {
       "id": "fp_limonka",
