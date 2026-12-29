@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:08:40.755Z",
+  "updatedAt": "2026-12-29T16:29:35.757Z",
   "tracks": [
+    {
+      "id": "fp_hard-bass-raz-raz-raz-eto-khardbass-hitmo-net",
+      "title": "Hard Bass - Раз раз раз это хардбасс (hitmo.net)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/hard-bass-raz-raz-raz-eto-khardbass-hitmo-net.mp3",
+      "path": "custom/hard-bass-raz-raz-raz-eto-khardbass-hitmo-net.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2770099,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T16:29:35.140Z"
+    },
     {
       "id": "fp_l-khtariki",
       "title": "Ліхтарики",
