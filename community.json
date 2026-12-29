@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:12:57.043Z",
+  "updatedAt": "2026-12-29T18:16:30.505Z",
   "tracks": [
+    {
+      "id": "fp_in-love",
+      "title": "In Love",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/in-love.m4a",
+      "path": "custom/in-love.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4897226,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T18:16:29.849Z"
+    },
     {
       "id": "fp_soyuznaya-sila-radio-tapok",
       "title": "Союзная сила радио тапок",
