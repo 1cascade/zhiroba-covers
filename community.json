@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:31:07.465Z",
+  "updatedAt": "2026-12-29T11:35:14Z",
   "tracks": [
+    {
+      "id": "fp_magnoliy",
+      "title": "магнолий",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/magnoliy.mp3",
+      "path": "custom/magnoliy.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 207,
+      "sizeBytes": 4974956,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-29T11:35:14Z"
+    },
     {
       "id": "fp_zvezdochka",
       "title": "звездочка",
