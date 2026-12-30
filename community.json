@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T22:20:06Z",
+  "updatedAt": "2026-12-30T22:44:26Z",
   "tracks": [
+    {
+      "id": "fp_voyadzher-noyz",
+      "title": "Вояджер нойз",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/voyadzher-noyz.mp3",
+      "path": "custom/voyadzher-noyz.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 218,
+      "sizeBytes": 5255468,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T22:44:26Z"
+    },
     {
       "id": "fp_slavyano",
       "title": "Славяно",
