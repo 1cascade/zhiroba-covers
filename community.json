@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:33:52.536Z",
+  "updatedAt": "2026-12-30T12:46:08.082Z",
   "tracks": [
+    {
+      "id": "fp_doroga-za-lentu-kaser",
+      "title": "Дорога за ленту касер",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/doroga-za-lentu-kaser.mp3",
+      "path": "custom/doroga-za-lentu-kaser.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5618511,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T12:46:07.479Z"
+    },
     {
       "id": "fp_kasper",
       "title": "каспер",
