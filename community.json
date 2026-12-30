@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:11:08.446Z",
+  "updatedAt": "2026-12-30T12:17:06.772Z",
   "tracks": [
+    {
+      "id": "fp_artileriya",
+      "title": "Артилерия",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/artileriya.m4a",
+      "path": "custom/artileriya.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6996358,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T12:17:06.137Z"
+    },
     {
       "id": "fp_zvuk-zhenskiy-ston-naslazhdenie-seks",
       "title": "Звук Женский стон, наслаждение, секс",
