@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:29:55.750Z",
+  "updatedAt": "2026-12-30T08:40:21.308Z",
   "tracks": [
+    {
+      "id": "fp_big-baby-tape-windows-ft-kizaru",
+      "title": "Big Baby Tape — Windows ft Kizaru",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/big-baby-tape-windows-ft-kizaru.mp3",
+      "path": "custom/big-baby-tape-windows-ft-kizaru.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4160493,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T08:40:20.687Z"
+    },
     {
       "id": "fp_tima-belorusskikh-iskry",
       "title": "Тима Белорусских - Искры.",
