@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:30:18.625Z",
+  "updatedAt": "2026-12-30T18:31:39.579Z",
   "tracks": [
+    {
+      "id": "fp_v-krayu-magnoliy",
+      "title": "В краю магнолий",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/v-krayu-magnoliy.mp3",
+      "path": "custom/v-krayu-magnoliy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3317486,
+      "addedBy": "MrSAMURAI",
+      "addedAt": "2026-12-30T18:31:38.894Z"
+    },
     {
       "id": "fp_v-krayu-magnoliyv-krayu-magnoliy",
       "title": "В краю магнолийВ краю магнолий",
@@ -3633,18 +3645,6 @@
       "sizeBytes": 3672441,
       "addedBy": "Игрок",
       "addedAt": "2026-12-27T11:52:58.482Z"
-    },
-    {
-      "id": "fp_v-krayu-magnoliy",
-      "title": "В Краю Магнолий",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/v-krayu-magnoliy.mp3",
-      "path": "custom/v-krayu-magnoliy.mp3",
-      "format": "MP3",
-      "sourceType": "upload",
-      "duration": 0,
-      "sizeBytes": 8295488,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-27T11:15:24.638Z"
     },
     {
       "id": "fp_dzhambo",
