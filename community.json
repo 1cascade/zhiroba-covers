@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:54:02.269Z",
+  "updatedAt": "2026-12-30T19:03:14.572Z",
   "tracks": [
+    {
+      "id": "fp_zeyanc-d1m3ns10n-tiktok-version",
+      "title": "zeyanc – D1M3NS10N (Tiktok Version)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zeyanc-d1m3ns10n-tiktok-version.mp3",
+      "path": "custom/zeyanc-d1m3ns10n-tiktok-version.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3010286,
+      "addedBy": "MrSAMURAI",
+      "addedAt": "2026-12-30T19:03:13.908Z"
+    },
     {
       "id": "fp_butyl",
       "title": "бутыль",
