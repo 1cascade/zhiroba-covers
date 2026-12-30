@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T14:59:46.309Z",
+  "updatedAt": "2026-12-30T15:05:21Z",
   "tracks": [
+    {
+      "id": "fp_donbas",
+      "title": "донбас",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/donbas.mp3",
+      "path": "custom/donbas.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 177,
+      "sizeBytes": 4251500,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T15:05:21Z"
+    },
     {
       "id": "fp_s",
       "title": "s",
