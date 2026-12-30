@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T23:09:34.271Z",
+  "updatedAt": "2026-12-30T23:21:50Z",
   "tracks": [
+    {
+      "id": "fp_vodila",
+      "title": "vodila",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vodila.mp3",
+      "path": "custom/vodila.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 110,
+      "sizeBytes": 2664044,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T23:21:50Z"
+    },
     {
       "id": "fp_barbisayz",
       "title": "Барбисайз",
