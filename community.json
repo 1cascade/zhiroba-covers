@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:30:50.022Z",
+  "updatedAt": "2026-12-30T12:33:52.536Z",
   "tracks": [
+    {
+      "id": "fp_kasper",
+      "title": "каспер",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kasper.mp3",
+      "path": "custom/kasper.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5920070,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T12:33:51.934Z"
+    },
     {
       "id": "fp_visokosnyjj-god-tikhijj-ogonjok-48192466",
       "title": "Visokosnyjj_God_-_Tikhijj_ogonjok_48192466",
