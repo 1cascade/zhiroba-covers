@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:43:40.958Z",
+  "updatedAt": "2026-12-30T08:45:36.057Z",
   "tracks": [
+    {
+      "id": "fp_save-that-shit",
+      "title": "Save That Shit",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/save-that-shit.mp3",
+      "path": "custom/save-that-shit.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9427884,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T08:45:35.149Z"
+    },
     {
       "id": "fp_my9w1g2k_save-that-shit",
       "title": "save that shit",
