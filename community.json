@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T20:42:36Z",
+  "updatedAt": "2026-12-30T21:01:39.387Z",
   "tracks": [
+    {
+      "id": "fp_budet-krasnoy",
+      "title": "Будет красной!",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/budet-krasnoy.mp3",
+      "path": "custom/budet-krasnoy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9362329,
+      "addedBy": "Nermex45",
+      "addedAt": "2026-12-30T21:01:38.792Z"
+    },
     {
       "id": "fp_sela-dala",
       "title": "села дала",
