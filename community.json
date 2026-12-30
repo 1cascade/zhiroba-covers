@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:44:04.391Z",
+  "updatedAt": "2026-12-30T16:45:49.723Z",
   "tracks": [
+    {
+      "id": "fp_muzhestvo-vedet-na-nebesa",
+      "title": "Мужество ведет на небеса",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/muzhestvo-vedet-na-nebesa.mp3",
+      "path": "custom/muzhestvo-vedet-na-nebesa.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5245942,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T16:45:49.100Z"
+    },
     {
       "id": "fp_nord-division-klinton",
       "title": "Nord Division - Клинтон",
