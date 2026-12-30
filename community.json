@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:47:09.664Z",
+  "updatedAt": "2026-12-30T12:49:04.628Z",
   "tracks": [
+    {
+      "id": "fp_proletayut-dni",
+      "title": "пролетают дни",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/proletayut-dni.mp3",
+      "path": "custom/proletayut-dni.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4875075,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T12:49:03.764Z"
+    },
     {
       "id": "fp_doroga-za-lentu",
       "title": "дорога за ленту",
