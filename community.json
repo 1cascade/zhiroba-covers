@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:38:18.122Z",
+  "updatedAt": "2026-12-30T16:41:24Z",
   "tracks": [
+    {
+      "id": "fp_morg-navaln",
+      "title": "morg navaln",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/morg-navaln.ogg",
+      "path": "custom/morg-navaln.ogg",
+      "format": "OGG",
+      "sourceType": "youtube",
+      "duration": 68,
+      "sizeBytes": 1360382,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T16:41:24Z"
+    },
     {
       "id": "fp_nord-division-voyna-ne-ostanavlivaetsya",
       "title": "Nord Division - Война Не Останавливается.mp3",
