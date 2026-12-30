@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T11:36:42.059Z",
+  "updatedAt": "2026-12-30T11:52:15Z",
   "tracks": [
+    {
+      "id": "fp_nezhegol-solntsa-luchi-2005-perezaliv",
+      "title": "Нежеголь - Солнца Лучи (2005) перезалив",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nezhegol-solntsa-luchi-2005-perezaliv.mp3",
+      "path": "custom/nezhegol-solntsa-luchi-2005-perezaliv.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 180,
+      "sizeBytes": 4340780,
+      "addedBy": "Veless",
+      "addedAt": "2026-12-30T11:52:15Z"
+    },
     {
       "id": "fp_mya27y65_pochemu-newhefne",
       "title": "ПОЧЕМУ? newhefner, aqumardn",
