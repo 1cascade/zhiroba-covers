@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T14:26:49Z",
+  "updatedAt": "2026-12-30T14:30:27Z",
   "tracks": [
+    {
+      "id": "fp_jockii-drude-nod",
+      "title": "jockii drude - іноді",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/jockii-drude-nod.mp3",
+      "path": "custom/jockii-drude-nod.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 212,
+      "sizeBytes": 5090884,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T14:30:27Z"
+    },
     {
       "id": "fp_ya-poglyanu-tob-v-och-ya-maslinitisya-tak-ne-khochu",
       "title": "Я погляну тобі в очі Я маслинитися так не хочу",
