@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T19:52:55.934Z",
+  "updatedAt": "2026-12-30T19:55:43.959Z",
   "tracks": [
+    {
+      "id": "fp_tikhiy-ogonek",
+      "title": "тихий огонек",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tikhiy-ogonek.mp3",
+      "path": "custom/tikhiy-ogonek.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4117177,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T19:55:43.367Z"
+    },
     {
       "id": "fp_dal",
       "title": "дал",
@@ -4588,18 +4600,6 @@
       "sizeBytes": 5766380,
       "addedBy": "Игрок",
       "addedAt": "2026-12-17T09:52:29Z"
-    },
-    {
-      "id": "fp_tikhiy-ogonek",
-      "title": "Тихий огонек",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tikhiy-ogonek.mp3",
-      "path": "custom/tikhiy-ogonek.mp3",
-      "format": "MP3",
-      "sourceType": "youtube",
-      "duration": 256,
-      "sizeBytes": 6164396,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-17T00:33:47Z"
     },
     {
       "id": "fp_mxqtpdm5_artimon-tikhiy-o",
