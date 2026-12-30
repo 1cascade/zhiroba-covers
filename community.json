@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T04:10:19.458Z",
+  "updatedAt": "2026-12-30T04:12:04.670Z",
   "tracks": [
+    {
+      "id": "fp_ural-gaysin-svyashennaya-voyna",
+      "title": "урал гайсин свяшенная война",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ural-gaysin-svyashennaya-voyna.mp3",
+      "path": "custom/ural-gaysin-svyashennaya-voyna.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4095405,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T04:12:04.046Z"
+    },
     {
       "id": "fp_svyashchenaya-voyna",
       "title": "Священая Война",
