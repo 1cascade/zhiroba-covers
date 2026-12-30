@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:06:00.445Z",
+  "updatedAt": "2026-12-30T17:09:21Z",
   "tracks": [
+    {
+      "id": "fp_che-patsany-anime",
+      "title": "ЧЕ ПАЦАНЫ АНИМЕ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/che-patsany-anime.mp3",
+      "path": "custom/che-patsany-anime.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 98,
+      "sizeBytes": 2364524,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T17:09:21Z"
+    },
     {
       "id": "fp_myadzfrd_nord-division-vo",
       "title": "NORD DIVISION - ВОЙНА НЕ ОСТАНАВЛИВАЕТСЯ",
