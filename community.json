@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T06:19:53Z",
+  "updatedAt": "2026-12-30T06:37:36.096Z",
   "tracks": [
+    {
+      "id": "fp_lavash-govyadina",
+      "title": "ЛАВАШ ГОВЯДИНА",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lavash-govyadina.mp3",
+      "path": "custom/lavash-govyadina.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4409841,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T06:37:35.508Z"
+    },
     {
       "id": "fp_ya-tebya-mognu",
       "title": "я тебя могну",
