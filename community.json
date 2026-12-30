@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:07:56Z",
+  "updatedAt": "2026-12-30T18:19:44Z",
   "tracks": [
+    {
+      "id": "fp_dumal-budet-tyl",
+      "title": "Думал, будет тыл?",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dumal-budet-tyl.mp3",
+      "path": "custom/dumal-budet-tyl.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 110,
+      "sizeBytes": 2657132,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T18:19:44Z"
+    },
     {
       "id": "fp_vanka-vstanka",
       "title": "ВАНЬКА ВСТАНЬКА",
