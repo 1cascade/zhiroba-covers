@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T06:06:41Z",
+  "updatedAt": "2026-12-30T06:19:53Z",
   "tracks": [
+    {
+      "id": "fp_ya-tebya-mognu",
+      "title": "я тебя могну",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ya-tebya-mognu.mp3",
+      "path": "custom/ya-tebya-mognu.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 83,
+      "sizeBytes": 1997575,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T06:19:53Z"
+    },
     {
       "id": "fp_17-yj-tds",
       "title": "17 yj;tds",
