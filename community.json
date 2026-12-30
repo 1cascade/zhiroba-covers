@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:40:21.308Z",
+  "updatedAt": "2026-12-30T08:43:40.958Z",
   "tracks": [
+    {
+      "id": "fp_my9w1g2k_save-that-shit",
+      "title": "save that shit",
+      "url": "https://1cascade.github.io/zhiroba-covers/",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T08:43:40.316Z"
+    },
     {
       "id": "fp_big-baby-tape-windows-ft-kizaru",
       "title": "Big Baby Tape — Windows ft Kizaru",
