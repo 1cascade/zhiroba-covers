@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T14:01:40.120Z",
+  "updatedAt": "2026-12-30T14:26:49Z",
   "tracks": [
+    {
+      "id": "fp_ya-poglyanu-tob-v-och-ya-maslinitisya-tak-ne-khochu",
+      "title": "Я погляну тобі в очі Я маслинитися так не хочу",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ya-poglyanu-tob-v-och-ya-maslinitisya-tak-ne-khochu.mp3",
+      "path": "custom/ya-poglyanu-tob-v-och-ya-maslinitisya-tak-ne-khochu.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 145,
+      "sizeBytes": 3500341,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T14:26:49Z"
+    },
     {
       "id": "fp_give-me-your-love",
       "title": "Give me Your Love",
