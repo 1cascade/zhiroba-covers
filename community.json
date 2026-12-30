@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:16:40.921Z",
+  "updatedAt": "2026-12-30T17:19:54.992Z",
   "tracks": [
+    {
+      "id": "fp_kombinatsiya-american-boy-gogy-jay-deep-house-remix-muzfold-",
+      "title": "kombinatsiya-american-boy-gogy-jay-deep-house-remix_(muzfold.net)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kombinatsiya-american-boy-gogy-jay-deep-house-remix-muzfold-.mp3",
+      "path": "custom/kombinatsiya-american-boy-gogy-jay-deep-house-remix-muzfold-.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9428339,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T17:19:53.171Z"
+    },
     {
       "id": "fp_avtosport-tolko-ne-domoy",
       "title": "Автоспорт - только не домой",
