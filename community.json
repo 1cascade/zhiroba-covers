@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:54:40Z",
+  "updatedAt": "2026-12-30T17:56:15.646Z",
   "tracks": [
+    {
+      "id": "fp_ss",
+      "title": "ss",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ss.mp3",
+      "path": "custom/ss.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1494766,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T17:56:14.945Z"
+    },
     {
       "id": "fp_akhegao",
       "title": "АХЕГАО",
