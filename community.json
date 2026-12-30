@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T09:26:19Z",
+  "updatedAt": "2026-12-30T09:27:55.588Z",
   "tracks": [
+    {
+      "id": "fp_prygay-dura-cupsize",
+      "title": "прыгай, дура! - CUPSIZE",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/prygay-dura-cupsize.mp3",
+      "path": "custom/prygay-dura-cupsize.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4866930,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T09:27:54.954Z"
+    },
     {
       "id": "fp_ataka-mertvetsov",
       "title": "Атака мертвецов",
