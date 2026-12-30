@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:23:04.217Z",
+  "updatedAt": "2026-12-30T17:46:20Z",
   "tracks": [
+    {
+      "id": "fp_prime",
+      "title": "PRIME",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/prime.mp3",
+      "path": "custom/prime.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 73,
+      "sizeBytes": 1767788,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T17:46:20Z"
+    },
     {
       "id": "fp_russian-girls-kombinatsiya",
       "title": "Russian Girls - Комбинация",
