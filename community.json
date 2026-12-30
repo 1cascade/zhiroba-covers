@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T04:12:04.670Z",
+  "updatedAt": "2026-12-30T05:33:20Z",
   "tracks": [
+    {
+      "id": "fp_sluchayno",
+      "title": "случайно",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sluchayno.mp3",
+      "path": "custom/sluchayno.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 96,
+      "sizeBytes": 2316059,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T05:33:20Z"
+    },
     {
       "id": "fp_ural-gaysin-svyashennaya-voyna",
       "title": "урал гайсин свяшенная война",
