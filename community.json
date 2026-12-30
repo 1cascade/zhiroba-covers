@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T15:05:21Z",
+  "updatedAt": "2026-12-30T15:14:05Z",
   "tracks": [
+    {
+      "id": "fp_sezon-okhoty",
+      "title": "сезон охоты",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sezon-okhoty.mp3",
+      "path": "custom/sezon-okhoty.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 110,
+      "sizeBytes": 2650796,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T15:14:05Z"
+    },
     {
       "id": "fp_donbas",
       "title": "донбас",
