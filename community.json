@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T23:21:50Z",
+  "updatedAt": "2026-12-30T23:57:24.153Z",
   "tracks": [
+    {
+      "id": "fp_bushido-zho-vodila-293141-musmore-org",
+      "title": "BUSHIDO_ZHO_-_vodila_293141(musmore.org)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bushido-zho-vodila-293141-musmore-org.mp3",
+      "path": "custom/bushido-zho-vodila-293141-musmore-org.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4465350,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T23:57:23.567Z"
+    },
     {
       "id": "fp_vodila",
       "title": "vodila",
