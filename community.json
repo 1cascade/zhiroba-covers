@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T09:51:58.953Z",
+  "updatedAt": "2026-12-30T10:20:31.462Z",
   "tracks": [
+    {
+      "id": "fp_drum-pad-machine-epic-christmas-trailer-synthferatu-www-ligh",
+      "title": "Drum Pad Machine — Epic Christmas Trailer (Synthferatu) (www.lightaudio.ru)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/drum-pad-machine-epic-christmas-trailer-synthferatu-www-ligh.m4a",
+      "path": "custom/drum-pad-machine-epic-christmas-trailer-synthferatu-www-ligh.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1054501,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T10:20:30.864Z"
+    },
     {
       "id": "fp_vagner-2-0-akafist",
       "title": "Вагнер 2.0 Акафист",
