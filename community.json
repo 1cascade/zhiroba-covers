@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:45:36.057Z",
+  "updatedAt": "2026-12-30T08:52:53.480Z",
   "tracks": [
+    {
+      "id": "fp_benz-truck",
+      "title": "benz truck",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/benz-truck.mp3",
+      "path": "custom/benz-truck.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6565908,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T08:52:52.866Z"
+    },
     {
       "id": "fp_save-that-shit",
       "title": "Save That Shit",
