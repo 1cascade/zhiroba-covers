@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T14:41:59.378Z",
+  "updatedAt": "2026-12-30T14:59:46.309Z",
   "tracks": [
+    {
+      "id": "fp_s",
+      "title": "s",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/s.mp3",
+      "path": "custom/s.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2983118,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T14:59:45.561Z"
+    },
     {
       "id": "fp_garons-shellshock-74373056",
       "title": "Garons_-_Shellshock_74373056",
