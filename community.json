@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T13:20:54.494Z",
+  "updatedAt": "2026-12-30T13:22:40.816Z",
   "tracks": [
+    {
+      "id": "fp_ah-ah-sylendanna-slowed",
+      "title": "AH?AH – Sylendanna (slowed)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ah-ah-sylendanna-slowed.mp3",
+      "path": "custom/ah-ah-sylendanna-slowed.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2351582,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T13:22:40.162Z"
+    },
     {
       "id": "fp_ah-ah-sylendanna-slowed",
       "title": "AH?AH – Sylendanna (slowed)",
