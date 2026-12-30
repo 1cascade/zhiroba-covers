@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T13:45:20Z",
+  "updatedAt": "2026-12-30T14:01:40.120Z",
   "tracks": [
+    {
+      "id": "fp_give-me-your-love",
+      "title": "Give me Your Love",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/give-me-your-love.mp3",
+      "path": "custom/give-me-your-love.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3921855,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T14:01:39.268Z"
+    },
     {
       "id": "fp_ayp",
       "title": "аып",
