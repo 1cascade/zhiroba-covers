@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:16:10Z",
+  "updatedAt": "2026-12-30T08:29:55.750Z",
   "tracks": [
+    {
+      "id": "fp_tima-belorusskikh-iskry",
+      "title": "Тима Белорусских - Искры.",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tima-belorusskikh-iskry.mp3",
+      "path": "custom/tima-belorusskikh-iskry.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7226429,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T08:29:55.144Z"
+    },
     {
       "id": "fp_kino-spokoynaya-noch",
       "title": "Кино, Спокойная Ночь",
