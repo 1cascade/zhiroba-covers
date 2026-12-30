@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:08:31Z",
+  "updatedAt": "2026-12-30T08:10:21.722Z",
   "tracks": [
+    {
+      "id": "fp_mladshiy-leytenant",
+      "title": "младший лейтенант",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mladshiy-leytenant.mp3",
+      "path": "custom/mladshiy-leytenant.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5447948,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T08:10:20.310Z"
+    },
     {
       "id": "fp_kino-spokoynaya-noch",
       "title": "Кино, Спокойная Ночь",
