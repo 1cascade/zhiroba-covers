@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T22:49:05.928Z",
+  "updatedAt": "2026-12-30T23:09:34.271Z",
   "tracks": [
+    {
+      "id": "fp_barbisayz",
+      "title": "Барбисайз",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/barbisayz.mp3",
+      "path": "custom/barbisayz.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7415298,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T23:09:33.554Z"
+    },
     {
       "id": "fp_kenshi-yonezu-iris-out",
       "title": "米津玄師 Kenshi Yonezu - IRIS OUT",
