@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:21:49.326Z",
+  "updatedAt": "2026-12-30T10:23:05.536Z",
   "tracks": [
+    {
+      "id": "fp_fairy-ring-at-dawn-2",
+      "title": "fairy-ring-at-dawn-2",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fairy-ring-at-dawn-2.mp3",
+      "path": "custom/fairy-ring-at-dawn-2.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2740420,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T10:23:04.731Z"
+    },
     {
       "id": "fp_yopt-155-shagov-po-lezviyu",
       "title": "Yopt - 155 шагов по лезвию",
