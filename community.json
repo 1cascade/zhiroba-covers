@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:49:38.906Z",
+  "updatedAt": "2026-12-30T16:59:13.408Z",
   "tracks": [
+    {
+      "id": "fp_rodoljub-roki-vulovic-panteri-1994-skysound7-com",
+      "title": "Rodoljub_Roki_Vulovic_-_Panteri_1994_(SkySound7.com)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/rodoljub-roki-vulovic-panteri-1994-skysound7-com.mp3",
+      "path": "custom/rodoljub-roki-vulovic-panteri-1994-skysound7-com.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 26211100,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T16:59:12.747Z"
+    },
     {
       "id": "fp_kombinatsiya-bukhgalter-original-naya-versiya-muzfold-net",
       "title": "kombinatsiya-bukhgalter-original-naya-versiya_(muzfold.net)",
