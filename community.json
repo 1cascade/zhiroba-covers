@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T21:01:39.387Z",
+  "updatedAt": "2026-12-30T22:14:08.003Z",
   "tracks": [
+    {
+      "id": "fp_toc-toc",
+      "title": "toc toc",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/toc-toc.mp3",
+      "path": "custom/toc-toc.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3393136,
+      "addedBy": "MrSAMURAI",
+      "addedAt": "2026-12-30T22:14:07.249Z"
+    },
     {
       "id": "fp_budet-krasnoy",
       "title": "Будет красной!",
