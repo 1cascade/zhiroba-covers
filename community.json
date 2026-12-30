@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T22:44:26Z",
+  "updatedAt": "2026-12-30T22:49:05.928Z",
   "tracks": [
+    {
+      "id": "fp_kenshi-yonezu-iris-out",
+      "title": "米津玄師 Kenshi Yonezu - IRIS OUT",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kenshi-yonezu-iris-out.mp3",
+      "path": "custom/kenshi-yonezu-iris-out.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3677667,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T22:49:05.323Z"
+    },
     {
       "id": "fp_voyadzher-noyz",
       "title": "Вояджер нойз",
