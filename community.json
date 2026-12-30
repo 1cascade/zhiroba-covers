@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:52:25.896Z",
+  "updatedAt": "2026-12-30T18:53:06.940Z",
   "tracks": [
+    {
+      "id": "fp_avtomatami",
+      "title": "автоматами",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/avtomatami.mp3",
+      "path": "custom/avtomatami.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4733037,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T18:53:06.063Z"
+    },
     {
       "id": "fp_noize-mc-lyudi-s-avtomatami-live-feat-monetochka",
       "title": "Noize Mc Люди С Автоматами (Live) (Feat. Монеточка)",
