@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T09:27:55.588Z",
+  "updatedAt": "2026-12-30T09:51:58.953Z",
   "tracks": [
+    {
+      "id": "fp_vagner-2-0-akafist",
+      "title": "Вагнер 2.0 Акафист",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vagner-2-0-akafist.mp3",
+      "path": "custom/vagner-2-0-akafist.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6907393,
+      "addedBy": "Nermex45",
+      "addedAt": "2026-12-30T09:51:58.283Z"
+    },
     {
       "id": "fp_prygay-dura-cupsize",
       "title": "прыгай, дура! - CUPSIZE",
