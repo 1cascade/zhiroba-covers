@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:28:09.001Z",
+  "updatedAt": "2026-12-30T10:41:14.586Z",
   "tracks": [
+    {
+      "id": "fp_zaharov57-spoy-mne-pro-voynu",
+      "title": "ZAHAROV57 - СПОЙ МНЕ ПРО ВОЙНУ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zaharov57-spoy-mne-pro-voynu.m4a",
+      "path": "custom/zaharov57-spoy-mne-pro-voynu.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9072065,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T10:41:13.681Z"
+    },
     {
       "id": "fp_azbuka-po-polyam",
       "title": "АЗБУКА - ПО ПОЛЯМ",
