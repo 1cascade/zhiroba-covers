@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T20:04:28.342Z",
+  "updatedAt": "2026-12-30T20:42:36Z",
   "tracks": [
+    {
+      "id": "fp_sela-dala",
+      "title": "села дала",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sela-dala.mp3",
+      "path": "custom/sela-dala.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 123,
+      "sizeBytes": 2969324,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T20:42:36Z"
+    },
     {
       "id": "fp_laskaviy-traven-plashch-palto",
       "title": "Ласкавий травень - Плащ Пальто",
