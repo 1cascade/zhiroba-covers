@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:23:05.536Z",
+  "updatedAt": "2026-12-30T10:28:09.001Z",
   "tracks": [
+    {
+      "id": "fp_azbuka-po-polyam",
+      "title": "АЗБУКА - ПО ПОЛЯМ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/azbuka-po-polyam.mp3",
+      "path": "custom/azbuka-po-polyam.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6128001,
+      "addedBy": "Danjl",
+      "addedAt": "2026-12-30T10:28:08.365Z"
+    },
     {
       "id": "fp_fairy-ring-at-dawn-2",
       "title": "fairy-ring-at-dawn-2",
