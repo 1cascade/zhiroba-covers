@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:09:21Z",
+  "updatedAt": "2026-12-30T17:16:40.921Z",
   "tracks": [
+    {
+      "id": "fp_avtosport-tolko-ne-domoy",
+      "title": "Автоспорт - только не домой",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/avtosport-tolko-ne-domoy.mp3",
+      "path": "custom/avtosport-tolko-ne-domoy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7458481,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T17:16:39.930Z"
+    },
     {
       "id": "fp_che-patsany-anime",
       "title": "ЧЕ ПАЦАНЫ АНИМЕ",
