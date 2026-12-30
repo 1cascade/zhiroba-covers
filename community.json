@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:31:39.579Z",
+  "updatedAt": "2026-12-30T18:43:58.704Z",
   "tracks": [
+    {
+      "id": "fp_snezhinka",
+      "title": "снежинка",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/snezhinka.mp3",
+      "path": "custom/snezhinka.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4599640,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T18:43:58.138Z"
+    },
     {
       "id": "fp_v-krayu-magnoliy",
       "title": "В краю магнолий",
