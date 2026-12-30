@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:04:16.687Z",
+  "updatedAt": "2026-12-30T16:23:10Z",
   "tracks": [
+    {
+      "id": "fp_modern-warfare-ii-official-call-of-duty-modern-warfare-ii-so",
+      "title": "Modern Warfare II - Official Call of Duty: Modern Warfare II Soundtrack (Sarah Schachner)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/modern-warfare-ii-official-call-of-duty-modern-warfare-ii-so.mp3",
+      "path": "custom/modern-warfare-ii-official-call-of-duty-modern-warfare-ii-so.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 170,
+      "sizeBytes": 4089644,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T16:23:10Z"
+    },
     {
       "id": "fp_prilyot-nord-division",
       "title": "Прилёт - Nord Division",
