@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:49:04.628Z",
+  "updatedAt": "2026-12-30T12:52:17Z",
   "tracks": [
+    {
+      "id": "fp_https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
+      "title": "https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-raw-githubusercontent-com-1cascade-zhiroba-covers-main.mp3",
+      "path": "custom/https-raw-githubusercontent-com-1cascade-zhiroba-covers-main.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 203,
+      "sizeBytes": 4876372,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T12:52:17Z"
+    },
     {
       "id": "fp_proletayut-dni",
       "title": "пролетают дни",
@@ -3833,18 +3845,6 @@
       "sizeBytes": 4225580,
       "addedBy": "Игрок",
       "addedAt": "2026-12-24T22:08:28Z"
-    },
-    {
-      "id": "fp_https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
-      "title": "https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-raw-githubusercontent-com-1cascade-zhiroba-covers-main.mp3",
-      "path": "custom/https-raw-githubusercontent-com-1cascade-zhiroba-covers-main.mp3",
-      "format": "MP3",
-      "sourceType": "import",
-      "duration": 145,
-      "sizeBytes": 3488300,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-24T22:04:56Z"
     },
     {
       "id": "fp_ded-blond-vsego-lish-drug",
