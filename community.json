@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T19:55:43.959Z",
+  "updatedAt": "2026-12-30T20:04:28.342Z",
   "tracks": [
+    {
+      "id": "fp_laskaviy-traven-plashch-palto",
+      "title": "Ласкавий травень - Плащ Пальто",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/laskaviy-traven-plashch-palto.mp3",
+      "path": "custom/laskaviy-traven-plashch-palto.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6704088,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T20:04:27.725Z"
+    },
     {
       "id": "fp_tikhiy-ogonek",
       "title": "тихий огонек",
