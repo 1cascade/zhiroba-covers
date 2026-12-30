@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T08:10:21.722Z",
+  "updatedAt": "2026-12-30T08:13:23.413Z",
   "tracks": [
+    {
+      "id": "fp_mladshiy-leytenant-fiks",
+      "title": "Младший лейтенант фикс",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mladshiy-leytenant-fiks.mp3",
+      "path": "custom/mladshiy-leytenant-fiks.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8769872,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T08:13:22.415Z"
+    },
     {
       "id": "fp_mladshiy-leytenant",
       "title": "младший лейтенант",
