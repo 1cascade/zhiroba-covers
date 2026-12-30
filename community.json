@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T01:17:21.666Z",
+  "updatedAt": "2026-12-30T01:19:30.807Z",
   "tracks": [
+    {
+      "id": "fp_bekha",
+      "title": "бэха",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bekha.m4a",
+      "path": "custom/bekha.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2855508,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T01:19:30.174Z"
+    },
     {
       "id": "fp_edem-v-bekhe",
       "title": "едем в бэхе",
