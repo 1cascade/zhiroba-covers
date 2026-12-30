@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:53:06.940Z",
+  "updatedAt": "2026-12-30T18:54:02.269Z",
   "tracks": [
+    {
+      "id": "fp_butyl",
+      "title": "бутыль",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/butyl.mp3",
+      "path": "custom/butyl.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4144572,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T18:54:01.658Z"
+    },
     {
       "id": "fp_avtomatami",
       "title": "автоматами",
