@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:43:56Z",
+  "updatedAt": "2026-12-30T16:44:04.391Z",
   "tracks": [
+    {
+      "id": "fp_nord-division-klinton",
+      "title": "Nord Division - Клинтон",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nord-division-klinton.mp3",
+      "path": "custom/nord-division-klinton.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 19942893,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T16:44:03.765Z"
+    },
     {
       "id": "fp_m8l8th-muzhestvo-vedet-na-nebesa",
       "title": "M8L8TH - Мужество Ведет На Небеса",
