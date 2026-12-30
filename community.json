@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:19:44Z",
+  "updatedAt": "2026-12-30T18:27:58.968Z",
   "tracks": [
+    {
+      "id": "fp_v-krayu-magnoliy",
+      "title": "В краю магнолий",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/v-krayu-magnoliy.m4a",
+      "path": "custom/v-krayu-magnoliy.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3353463,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T18:27:58.020Z"
+    },
     {
       "id": "fp_dumal-budet-tyl",
       "title": "Думал, будет тыл?",
