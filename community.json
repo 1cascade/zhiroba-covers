@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:29:31.431Z",
+  "updatedAt": "2026-12-30T12:30:50.022Z",
   "tracks": [
+    {
+      "id": "fp_visokosnyjj-god-tikhijj-ogonjok-48192466",
+      "title": "Visokosnyjj_God_-_Tikhijj_ogonjok_48192466",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/visokosnyjj-god-tikhijj-ogonjok-48192466.mp3",
+      "path": "custom/visokosnyjj-god-tikhijj-ogonjok-48192466.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10505844,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T12:30:49.407Z"
+    },
     {
       "id": "fp_mya43vot_pakhnet-dermom-s",
       "title": "ПАХНЕТ ДЕРЬМОМ Superboyvasek",
