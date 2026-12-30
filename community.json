@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:49:13.835Z",
+  "updatedAt": "2026-12-30T17:54:40Z",
   "tracks": [
+    {
+      "id": "fp_akhegao",
+      "title": "АХЕГАО",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/akhegao.mp3",
+      "path": "custom/akhegao.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 145,
+      "sizeBytes": 3495212,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T17:54:40Z"
+    },
     {
       "id": "fp_poshel-ty-nakhu-staryy-god",
       "title": "пошел ты наху старый год",
