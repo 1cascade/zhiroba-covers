@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:27:58.968Z",
+  "updatedAt": "2026-12-30T18:30:18.625Z",
   "tracks": [
+    {
+      "id": "fp_v-krayu-magnoliyv-krayu-magnoliy",
+      "title": "В краю магнолийВ краю магнолий",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/v-krayu-magnoliyv-krayu-magnoliy.m4a",
+      "path": "custom/v-krayu-magnoliyv-krayu-magnoliy.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3353463,
+      "addedBy": "MrSAMURAI",
+      "addedAt": "2026-12-30T18:30:17.906Z"
+    },
     {
       "id": "fp_v-krayu-magnoliy",
       "title": "В краю магнолий",
