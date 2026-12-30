@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T01:19:30.807Z",
+  "updatedAt": "2026-12-30T01:21:00.075Z",
   "tracks": [
+    {
+      "id": "fp_bratva",
+      "title": "братва",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bratva.m4a",
+      "path": "custom/bratva.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8345389,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T01:20:59.453Z"
+    },
     {
       "id": "fp_bekha",
       "title": "бэха",
