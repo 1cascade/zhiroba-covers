@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T05:33:20Z",
+  "updatedAt": "2026-12-30T06:06:41Z",
   "tracks": [
+    {
+      "id": "fp_17-yj-tds",
+      "title": "17 yj;tds",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/17-yj-tds.mp3",
+      "path": "custom/17-yj-tds.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 138,
+      "sizeBytes": 3331700,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T06:06:41Z"
+    },
     {
       "id": "fp_sluchayno",
       "title": "случайно",
