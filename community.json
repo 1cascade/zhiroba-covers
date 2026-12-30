@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:20:31.462Z",
+  "updatedAt": "2026-12-30T10:21:49.326Z",
   "tracks": [
+    {
+      "id": "fp_yopt-155-shagov-po-lezviyu",
+      "title": "Yopt - 155 шагов по лезвию",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/yopt-155-shagov-po-lezviyu.m4a",
+      "path": "custom/yopt-155-shagov-po-lezviyu.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6469186,
+      "addedBy": "Danjl",
+      "addedAt": "2026-12-30T10:21:48.698Z"
+    },
     {
       "id": "fp_drum-pad-machine-epic-christmas-trailer-synthferatu-www-ligh",
       "title": "Drum Pad Machine — Epic Christmas Trailer (Synthferatu) (www.lightaudio.ru)",
