@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:59:21Z",
+  "updatedAt": "2026-12-30T18:04:07.220Z",
   "tracks": [
+    {
+      "id": "fp_bogi-voyny",
+      "title": "Боги войны",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bogi-voyny.mp3",
+      "path": "custom/bogi-voyny.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3947041,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T18:04:06.593Z"
+    },
     {
       "id": "fp_vanka-vstanka",
       "title": "ВАНЬКА ВСТАНЬКА",
