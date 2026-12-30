@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T04:04:30.743Z",
+  "updatedAt": "2026-12-30T04:10:19.458Z",
   "tracks": [
+    {
+      "id": "fp_svyashchenaya-voyna",
+      "title": "Священая Война",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/svyashchenaya-voyna.mp3",
+      "path": "custom/svyashchenaya-voyna.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8510445,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T04:10:18.847Z"
+    },
     {
       "id": "fp_yuriy-shatunov-sedaya-noch",
       "title": "Юрий Шатунов -- Седая ночь",
