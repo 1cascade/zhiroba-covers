@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:45:49.723Z",
+  "updatedAt": "2026-12-30T16:46:02.299Z",
   "tracks": [
+    {
+      "id": "fp_fpv-na-volchansk",
+      "title": "ФПВ на Волчанск",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fpv-na-volchansk.mp3",
+      "path": "custom/fpv-na-volchansk.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5796819,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T16:46:01.472Z"
+    },
     {
       "id": "fp_muzhestvo-vedet-na-nebesa",
       "title": "Мужество ведет на небеса",
