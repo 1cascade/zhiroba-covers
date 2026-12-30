@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T14:30:27Z",
+  "updatedAt": "2026-12-30T14:41:59.378Z",
   "tracks": [
+    {
+      "id": "fp_garons-shellshock-74373056",
+      "title": "Garons_-_Shellshock_74373056",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/garons-shellshock-74373056.mp3",
+      "path": "custom/garons-shellshock-74373056.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 12856886,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T14:41:58.796Z"
+    },
     {
       "id": "fp_jockii-drude-nod",
       "title": "jockii drude - іноді",
