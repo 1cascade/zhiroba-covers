@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T22:38:33Z",
+  "updatedAt": "2026-12-30T01:17:21.666Z",
   "tracks": [
+    {
+      "id": "fp_edem-v-bekhe",
+      "title": "едем в бэхе",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/edem-v-bekhe.m4a",
+      "path": "custom/edem-v-bekhe.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3836178,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T01:17:21.081Z"
+    },
     {
       "id": "fp_kolovrat-heroes-of-roa-geroi-roa",
       "title": "Kolovrat - Heroes of ROA / Герои РОА",
