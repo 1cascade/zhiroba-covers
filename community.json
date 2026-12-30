@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T01:21:00.075Z",
+  "updatedAt": "2026-12-30T04:04:30.743Z",
   "tracks": [
+    {
+      "id": "fp_yuriy-shatunov-sedaya-noch",
+      "title": "Юрий Шатунов -- Седая ночь",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/yuriy-shatunov-sedaya-noch.m4a",
+      "path": "custom/yuriy-shatunov-sedaya-noch.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7264047,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T04:04:30.140Z"
+    },
     {
       "id": "fp_bratva",
       "title": "братва",
