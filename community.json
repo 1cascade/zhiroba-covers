@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:46:20Z",
+  "updatedAt": "2026-12-30T17:49:13.835Z",
   "tracks": [
+    {
+      "id": "fp_poshel-ty-nakhu-staryy-god",
+      "title": "пошел ты наху старый год",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/poshel-ty-nakhu-staryy-god.mp3",
+      "path": "custom/poshel-ty-nakhu-staryy-god.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6021888,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-30T17:49:13.166Z"
+    },
     {
       "id": "fp_prime",
       "title": "PRIME",
