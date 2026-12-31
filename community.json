@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T00:49:26.984Z",
+  "updatedAt": "2026-12-31T00:51:45.593Z",
   "tracks": [
+    {
+      "id": "fp_syava-menya-vstavlyaet-dym",
+      "title": "Сява - Меня вставляет дым",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/syava-menya-vstavlyaet-dym.mp3",
+      "path": "custom/syava-menya-vstavlyaet-dym.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6656180,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T00:51:44.793Z"
+    },
     {
       "id": "fp_ak-47-syava-krugom-obman",
       "title": "АК 47 Сява - Кругом обман",
