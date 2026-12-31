@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T18:33:05Z",
+  "updatedAt": "2026-12-31T18:58:06Z",
   "tracks": [
+    {
+      "id": "fp_pleylist-krutykh-pesen",
+      "title": "🎧 Плейлист крутых песен",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pleylist-krutykh-pesen.mp3",
+      "path": "custom/pleylist-krutykh-pesen.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 1340,
+      "sizeBytes": 21443756,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T18:58:06Z"
+    },
     {
       "id": "fp_wutufuk",
       "title": "wutufuk",
