@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:22:54.207Z",
+  "updatedAt": "2026-12-31T14:52:45Z",
   "tracks": [
+    {
+      "id": "fp_bayangmu-yang-dihatiku",
+      "title": "bayangmu yang dihatiku",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bayangmu-yang-dihatiku.mp3",
+      "path": "custom/bayangmu-yang-dihatiku.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 118,
+      "sizeBytes": 2854124,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T14:52:45Z"
+    },
     {
       "id": "fp_asdasdasdasd",
       "title": "asdasdasdasd",
