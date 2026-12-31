@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T19:52:42.245Z",
+  "updatedAt": "2026-12-31T19:57:27.734Z",
   "tracks": [
+    {
+      "id": "fp_kasper-minuvshi-dni",
+      "title": "Каспер Минувши дни",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kasper-minuvshi-dni.mp3",
+      "path": "custom/kasper-minuvshi-dni.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6751524,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T19:57:27.133Z"
+    },
     {
       "id": "fp_kasper-minuvshie-dni",
       "title": "Каспер минувшие дни",
