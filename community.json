@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:55:40.331Z",
+  "updatedAt": "2026-12-31T21:19:26.604Z",
   "tracks": [
+    {
+      "id": "fp_the-lost-song",
+      "title": "the lost song",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/the-lost-song.mp3",
+      "path": "custom/the-lost-song.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5488922,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T21:19:25.990Z"
+    },
     {
       "id": "fp_prazdnik-k-nam-prikhodit-coca-cola",
       "title": "Праздник к нам приходит Coca-Cola",
