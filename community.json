@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:35:58.298Z",
+  "updatedAt": "2026-12-31T06:42:00.992Z",
   "tracks": [
+    {
+      "id": "fp_zavtra-voyna-kino",
+      "title": "Завтра война  Кино",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zavtra-voyna-kino.mp3",
+      "path": "custom/zavtra-voyna-kino.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1297806,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:42:00.381Z"
+    },
     {
       "id": "fp_myb6x22a_krylya-nautilus-",
       "title": "Крылья Nautilus Pompilius",
