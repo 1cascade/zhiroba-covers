@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T21:19:26.604Z",
+  "updatedAt": "2026-12-31T21:24:27Z",
   "tracks": [
+    {
+      "id": "fp_belaya-gvardiya",
+      "title": "белая гвардия",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/belaya-gvardiya.mp3",
+      "path": "custom/belaya-gvardiya.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 189,
+      "sizeBytes": 4537772,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T21:24:27Z"
+    },
     {
       "id": "fp_the-lost-song",
       "title": "the lost song",
