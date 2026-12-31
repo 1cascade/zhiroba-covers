@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T15:36:44.047Z",
+  "updatedAt": "2026-12-31T15:47:46Z",
   "tracks": [
+    {
+      "id": "fp_kis-kis-mochi-svo-kaver",
+      "title": "Кис Кис - Мочи (СВО КАВЕР)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kis-kis-mochi-svo-kaver.mp3",
+      "path": "custom/kis-kis-mochi-svo-kaver.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 199,
+      "sizeBytes": 4787756,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-31T15:47:46Z"
+    },
     {
       "id": "fp_lida-aspirin-myz-fm",
       "title": "lida_-_aspirin_(Myz.fm)",
