@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T18:08:30.323Z",
+  "updatedAt": "2026-12-31T18:08:52.857Z",
   "tracks": [
+    {
+      "id": "fp_plamenev-russkiy-ne-pobezhden",
+      "title": "Plamenev - Русский не побежден",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/plamenev-russkiy-ne-pobezhden.mp3",
+      "path": "custom/plamenev-russkiy-ne-pobezhden.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6917121,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T18:08:52.275Z"
+    },
     {
       "id": "fp_yamych-vostochnyy-okrug-chipachip-raspizdyay",
       "title": "Ямыч Восточный Округ, ChipaChip - Распиздяй",
