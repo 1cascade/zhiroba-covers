@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:42:59.345Z",
+  "updatedAt": "2026-12-31T06:43:41.698Z",
   "tracks": [
+    {
+      "id": "fp_kino-sledi-za-soboy",
+      "title": "Кино - Следи за собой",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kino-sledi-za-soboy.mp3",
+      "path": "custom/kino-sledi-za-soboy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 11954721,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:43:41.114Z"
+    },
     {
       "id": "fp_kino-zvezda-po-imeni-solntse",
       "title": "Кино - Звезда по имени солнце",
