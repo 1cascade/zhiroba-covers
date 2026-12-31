@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:51:12.546Z",
+  "updatedAt": "2026-12-31T07:27:07Z",
   "tracks": [
+    {
+      "id": "fp_ksb-muzic-salto-svo-kaver",
+      "title": "KSB muzic - Сальто (СВО КАВЕР)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ksb-muzic-salto-svo-kaver.mp3",
+      "path": "custom/ksb-muzic-salto-svo-kaver.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 130,
+      "sizeBytes": 3140972,
+      "addedBy": "_Keem_",
+      "addedAt": "2026-12-31T07:27:07Z"
+    },
     {
       "id": "fp_nautilius-krylya",
       "title": "Наутилиус - Крылья",
