@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:09:49.100Z",
+  "updatedAt": "2026-12-31T08:51:12Z",
   "tracks": [
+    {
+      "id": "fp_ksb-muzic-voyna",
+      "title": "KSB muzic - Война",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ksb-muzic-voyna.mp3",
+      "path": "custom/ksb-muzic-voyna.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 198,
+      "sizeBytes": 4757804,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T08:51:12Z"
+    },
     {
       "id": "fp_zvuk-sploshnaya-prigorok-po-kh-i",
       "title": "Звук - сплошная пригорок по х#и",
