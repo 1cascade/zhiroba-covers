@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T23:57:24.153Z",
+  "updatedAt": "2026-12-31T00:06:21Z",
   "tracks": [
+    {
+      "id": "fp_egor-letov-neskolko-trekov",
+      "title": "Егор летов несколько треков",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/egor-letov-neskolko-trekov.mp3",
+      "path": "custom/egor-letov-neskolko-trekov.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 1796,
+      "sizeBytes": 28739756,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T00:06:21Z"
+    },
     {
       "id": "fp_bushido-zho-vodila-293141-musmore-org",
       "title": "BUSHIDO_ZHO_-_vodila_293141(musmore.org)",
