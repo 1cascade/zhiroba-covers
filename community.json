@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:56:06.607Z",
+  "updatedAt": "2026-12-31T12:06:01.836Z",
   "tracks": [
+    {
+      "id": "fp_cupsize-shakhashakha-bazamp3-com",
+      "title": "Cupsize - ШАхАшАхА (bazamp3.com)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/cupsize-shakhashakha-bazamp3-com.mp3",
+      "path": "custom/cupsize-shakhashakha-bazamp3-com.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6952941,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T12:06:01.203Z"
+    },
     {
       "id": "fp_1796350035-2xmbmprtmp794068148848",
       "title": "1796350035_2xmbmprtmp794068148848",
