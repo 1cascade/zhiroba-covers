@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:48:53.634Z",
+  "updatedAt": "2026-12-31T06:49:15.841Z",
   "tracks": [
+    {
+      "id": "fp_nautilius-progulki-po-vode",
+      "title": "Наутилиус - Прогулки по воде",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nautilius-progulki-po-vode.mp3",
+      "path": "custom/nautilius-progulki-po-vode.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3600384,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:49:15.233Z"
+    },
     {
       "id": "fp_nautilius-krugovaya-poruka",
       "title": "Наутилиус  - Круговая порука",
