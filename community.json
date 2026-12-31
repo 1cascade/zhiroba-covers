@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T18:12:40Z",
+  "updatedAt": "2026-12-31T18:33:05Z",
   "tracks": [
+    {
+      "id": "fp_wutufuk",
+      "title": "wutufuk",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/wutufuk.mp3",
+      "path": "custom/wutufuk.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 152,
+      "sizeBytes": 3672765,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T18:33:05Z"
+    },
     {
       "id": "fp_littel-bay",
       "title": "littel bay",
