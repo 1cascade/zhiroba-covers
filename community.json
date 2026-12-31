@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:17:49.038Z",
+  "updatedAt": "2026-12-31T14:21:21.188Z",
   "tracks": [
+    {
+      "id": "fp_pozharniki",
+      "title": "Пожарники",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pozharniki.mp3",
+      "path": "custom/pozharniki.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8821192,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T14:21:20.579Z"
+    },
     {
       "id": "fp_vonyaet-khuy-2-67-porno",
       "title": "воняет хуй 2 67 порно",
