@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:47:23.600Z",
+  "updatedAt": "2026-12-31T06:47:52.954Z",
   "tracks": [
+    {
+      "id": "fp_kino-peremen",
+      "title": "Кино - Перемен",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kino-peremen.mp3",
+      "path": "custom/kino-peremen.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 12029953,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:47:52.331Z"
+    },
     {
       "id": "fp_slot-krugi-na-vode",
       "title": "СЛОТ - Круги на воде",
@@ -1516,18 +1528,6 @@
       "sizeBytes": 11759617,
       "addedBy": "Игрок",
       "addedAt": "2026-12-29T18:56:40.058Z"
-    },
-    {
-      "id": "fp_kino-peremen",
-      "title": "кино перемен",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kino-peremen.mp3",
-      "path": "custom/kino-peremen.mp3",
-      "format": "MP3",
-      "sourceType": "upload",
-      "duration": 0,
-      "sizeBytes": 13834152,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-29T18:54:38.984Z"
     },
     {
       "id": "fp_c34-kontrakt",
