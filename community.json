@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:53:46.017Z",
+  "updatedAt": "2026-12-31T08:54:45.487Z",
   "tracks": [
+    {
+      "id": "fp_diskoteka-avariya-novogodnyaya",
+      "title": "Дискотека авария-Новогодняя",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/diskoteka-avariya-novogodnyaya.mp3",
+      "path": "custom/diskoteka-avariya-novogodnyaya.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10238697,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T08:54:44.652Z"
+    },
     {
       "id": "fp_serdyuchka-novogodnyaya",
       "title": "Сердючка-Новогодняя",
@@ -3499,18 +3511,6 @@
       "sizeBytes": 7859567,
       "addedBy": "Игрок",
       "addedAt": "2026-12-28T06:06:51.868Z"
-    },
-    {
-      "id": "fp_diskoteka-avariya-novogodnyaya",
-      "title": "Дискотека Авария — Новогодняя",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/diskoteka-avariya-novogodnyaya.mp3",
-      "path": "custom/diskoteka-avariya-novogodnyaya.mp3",
-      "format": "MP3",
-      "sourceType": "youtube",
-      "duration": 244,
-      "sizeBytes": 5863724,
-      "addedBy": "TalismanGuderian",
-      "addedAt": "2026-12-28T05:35:56Z"
     },
     {
       "id": "fp_solo-tu",
