@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T15:18:19Z",
+  "updatedAt": "2026-12-31T15:36:44.047Z",
   "tracks": [
+    {
+      "id": "fp_lida-aspirin-myz-fm",
+      "title": "lida_-_aspirin_(Myz.fm)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lida-aspirin-myz-fm.m4a",
+      "path": "custom/lida-aspirin-myz-fm.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5499118,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T15:36:43.167Z"
+    },
     {
       "id": "fp_polkovniku-nikto-ne-pishet",
       "title": "Полковнику никто не пишет",
