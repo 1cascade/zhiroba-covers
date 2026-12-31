@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:13:23.747Z",
+  "updatedAt": "2026-12-31T20:44:16Z",
   "tracks": [
+    {
+      "id": "fp_mia-boyka-eksponat-slowed-reverb",
+      "title": "Mia Boyka — Экспонат | slowed + reverb |",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/mia-boyka-eksponat-slowed-reverb.mp3",
+      "path": "custom/mia-boyka-eksponat-slowed-reverb.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 135,
+      "sizeBytes": 3262725,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T20:44:16Z"
+    },
     {
       "id": "fp_myc049yd_ya-tvoy-tsvetoch",
       "title": "Я ТВОЙ ЦВЕТОЧЕК X HARDTEKK",
