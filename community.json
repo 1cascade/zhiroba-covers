@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T05:40:35.322Z",
+  "updatedAt": "2026-12-31T06:01:43.206Z",
   "tracks": [
+    {
+      "id": "fp_agata-kristi-kak-na-voyne-fayl",
+      "title": "Агата Кристи-Как на войне (файл)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/agata-kristi-kak-na-voyne-fayl.mp3",
+      "path": "custom/agata-kristi-kak-na-voyne-fayl.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9825219,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:01:42.616Z"
+    },
     {
       "id": "fp_myb4xu7s_kak-na-voyne",
       "title": "Как на войне",
