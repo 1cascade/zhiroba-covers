@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:03:42.041Z",
+  "updatedAt": "2026-12-31T13:11:48.687Z",
   "tracks": [
+    {
+      "id": "fp_drakon-i-voin",
+      "title": "дракон и воин",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/drakon-i-voin.mp3",
+      "path": "custom/drakon-i-voin.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6741398,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T13:11:47.990Z"
+    },
     {
       "id": "fp_minuvshie-dni",
       "title": "Минувшие дни",
