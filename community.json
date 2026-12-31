@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T19:57:27.734Z",
+  "updatedAt": "2026-12-31T20:06:07Z",
   "tracks": [
+    {
+      "id": "fp_meduza",
+      "title": "Медуза",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/meduza.mp3",
+      "path": "custom/meduza.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 144,
+      "sizeBytes": 3459500,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T20:06:07Z"
+    },
     {
       "id": "fp_kasper-minuvshi-dni",
       "title": "Каспер Минувши дни",
