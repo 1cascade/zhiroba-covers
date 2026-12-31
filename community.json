@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T17:12:25.963Z",
+  "updatedAt": "2026-12-31T17:22:46Z",
   "tracks": [
+    {
+      "id": "fp_gimn",
+      "title": "гимн",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gimn.mp3",
+      "path": "custom/gimn.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 112,
+      "sizeBytes": 2689964,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T17:22:46Z"
+    },
     {
       "id": "fp_mybtnjzz_syava-menya-vsta",
       "title": "Сява - Меня вставляет дым",
