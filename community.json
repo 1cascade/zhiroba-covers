@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T21:30:08Z",
+  "updatedAt": "2026-12-31T21:32:48Z",
   "tracks": [
+    {
+      "id": "fp_ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka",
+      "title": "Остап Парфёнов - Старый год (Официальная премьера трека)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka.mp3",
+      "path": "custom/ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 152,
+      "sizeBytes": 3659948,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T21:32:48Z"
+    },
     {
       "id": "fp_serbiya",
       "title": "сербия",
@@ -1013,18 +1025,6 @@
       "sizeBytes": 6159903,
       "addedBy": "Игрок",
       "addedAt": "2026-12-31T02:27:45.833Z"
-    },
-    {
-      "id": "fp_ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka",
-      "title": "Остап_Парфёнов_-_Старый_год__Официальная_премьера_трека_",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka.mp3",
-      "path": "custom/ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka.mp3",
-      "format": "MP3",
-      "sourceType": "upload",
-      "duration": 0,
-      "sizeBytes": 6099885,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-31T02:27:33.570Z"
     },
     {
       "id": "fp_v-krayu-donbasa",
