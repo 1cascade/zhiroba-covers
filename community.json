@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:47:52.954Z",
+  "updatedAt": "2026-12-31T06:48:22.134Z",
   "tracks": [
+    {
+      "id": "fp_nautilius-lyudi-na-kholme",
+      "title": "Наутилиус - Люди на холме",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nautilius-lyudi-na-kholme.mp3",
+      "path": "custom/nautilius-lyudi-na-kholme.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8928034,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:48:21.569Z"
+    },
     {
       "id": "fp_kino-peremen",
       "title": "Кино - Перемен",
