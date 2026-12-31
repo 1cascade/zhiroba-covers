@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:25:51.699Z",
+  "updatedAt": "2026-12-31T13:52:35.063Z",
   "tracks": [
+    {
+      "id": "fp_patron",
+      "title": "Патрон",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/patron.mp3",
+      "path": "custom/patron.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9382062,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T13:52:34.414Z"
+    },
     {
       "id": "fp_turisty",
       "title": "Туристы",
