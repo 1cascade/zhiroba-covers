@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T12:06:01.836Z",
+  "updatedAt": "2026-12-31T12:07:04.929Z",
   "tracks": [
+    {
+      "id": "fp_azbuka-reks",
+      "title": "Азбука-рэкс",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/azbuka-reks.mp3",
+      "path": "custom/azbuka-reks.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3788844,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T12:07:04.035Z"
+    },
     {
       "id": "fp_cupsize-shakhashakha-bazamp3-com",
       "title": "Cupsize - ШАхАшАхА (bazamp3.com)",
