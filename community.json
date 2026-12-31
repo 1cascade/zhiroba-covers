@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:27:46.439Z",
+  "updatedAt": "2026-12-31T02:30:56.437Z",
   "tracks": [
+    {
+      "id": "fp_dobraya-pesinka",
+      "title": "добрая песинка",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dobraya-pesinka.mp3",
+      "path": "custom/dobraya-pesinka.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4039618,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T02:30:55.798Z"
+    },
     {
       "id": "fp_vysokosnyy-god-tikhiy-ogonek",
       "title": "Высокосный год Тихий огонек",
