@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T21:24:27Z",
+  "updatedAt": "2026-12-31T21:30:08Z",
   "tracks": [
+    {
+      "id": "fp_serbiya",
+      "title": "сербия",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/serbiya.mp3",
+      "path": "custom/serbiya.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 145,
+      "sizeBytes": 3505004,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T21:30:08Z"
+    },
     {
       "id": "fp_belaya-gvardiya",
       "title": "белая гвардия",
