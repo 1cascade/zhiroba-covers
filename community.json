@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:18:48.284Z",
+  "updatedAt": "2026-12-31T11:25:24.020Z",
   "tracks": [
+    {
+      "id": "fp_mybh99mn_v-krayu-magnoliy",
+      "title": "В краю магнолий",
+      "url": "https://d11.drivemusic.me/dl/sLQd_kp41V9jLO4x0e1vsQ/1798759378/download_music/2020/04/arijel-v-kraju-magnolijj.mp3",
+      "format": "MP3",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T11:25:23.327Z"
+    },
     {
       "id": "fp_black-eyed-peas-rock-that-body-125634-musmore-org",
       "title": "Black_Eyed_Peas_-_Rock_That_Body_125634(musmore.org)",
