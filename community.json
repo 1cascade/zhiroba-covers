@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T19:44:14.673Z",
+  "updatedAt": "2026-12-31T19:52:42.245Z",
   "tracks": [
     {
       "id": "fp_kasper-minuvshie-dni",
-      "title": "Каспер Минувшие дни",
+      "title": "Каспер минувшие дни",
       "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kasper-minuvshie-dni.m4a",
       "path": "custom/kasper-minuvshie-dni.m4a",
       "format": "M4A",
@@ -12,7 +12,7 @@
       "duration": 0,
       "sizeBytes": 5441251,
       "addedBy": "Игрок",
-      "addedAt": "2026-12-31T19:44:14.088Z"
+      "addedAt": "2026-12-31T19:52:41.238Z"
     },
     {
       "id": "fp_pleylist-krutykh-pesen",
