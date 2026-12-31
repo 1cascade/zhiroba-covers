@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T15:52:22.480Z",
+  "updatedAt": "2026-12-31T16:42:54.256Z",
   "tracks": [
+    {
+      "id": "fp_mybslkuu_kak-na-voyne",
+      "title": "Как на войне",
+      "url": "https://muzaf.net/48417-agata-kristi-kak-na-vojne.html",
+      "format": "HTML",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T16:42:53.526Z"
+    },
     {
       "id": "fp_podvodnaya-lodka-svidetelstvo-o-smerti",
       "title": "Подводная лодка - Свидетельство о смерти",
