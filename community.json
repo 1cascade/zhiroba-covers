@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:46:24.034Z",
+  "updatedAt": "2026-12-31T06:46:56.351Z",
   "tracks": [
+    {
+      "id": "fp_kino-kukushka",
+      "title": "Кино - Кукушка",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kino-kukushka.mp3",
+      "path": "custom/kino-kukushka.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9514756,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:46:55.772Z"
+    },
     {
       "id": "fp_kino-pachka-sigaret",
       "title": "Кино - пачка сигарет",
