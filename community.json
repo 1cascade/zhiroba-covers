@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:06:35.386Z",
+  "updatedAt": "2026-12-31T09:11:57Z",
   "tracks": [
+    {
+      "id": "fp_night-lovell-run",
+      "title": "Night Lovell - RUN",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/night-lovell-run.ogg",
+      "path": "custom/night-lovell-run.ogg",
+      "format": "OGG",
+      "sourceType": "youtube",
+      "duration": 152,
+      "sizeBytes": 2763769,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T09:11:57Z"
+    },
     {
       "id": "fp_nord-division-labuda",
       "title": "Nord Division Лабуда",
