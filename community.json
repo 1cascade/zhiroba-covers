@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T10:00:08.449Z",
+  "updatedAt": "2026-12-31T11:18:48.284Z",
   "tracks": [
+    {
+      "id": "fp_black-eyed-peas-rock-that-body-125634-musmore-org",
+      "title": "Black_Eyed_Peas_-_Rock_That_Body_125634(musmore.org)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/black-eyed-peas-rock-that-body-125634-musmore-org.mp3",
+      "path": "custom/black-eyed-peas-rock-that-body-125634-musmore-org.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10779710,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T11:18:47.692Z"
+    },
     {
       "id": "fp_pyatyy-kilometr-slowed-kasper",
       "title": "пятый километр (slowed) каспер",
