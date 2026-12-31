@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T00:06:21Z",
+  "updatedAt": "2026-12-31T00:44:36.034Z",
   "tracks": [
+    {
+      "id": "fp_myaud6x8_alexandra-stan-m",
+      "title": "Alexandra Stan - Mr.Saxo Beat",
+      "url": "https://www.image2url.com/r2/default/audio/1798677563306-fc5ee6a6-e20d-478d-aa3a-b8d59d1c6f71.mp3",
+      "format": "MP3",
+      "sourceType": "radio",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T00:44:35.276Z"
+    },
     {
       "id": "fp_egor-letov-neskolko-trekov",
       "title": "Егор летов несколько треков",
