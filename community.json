@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:54:44.581Z",
+  "updatedAt": "2026-12-31T14:15:02Z",
   "tracks": [
+    {
+      "id": "fp_valyaem-duraka",
+      "title": "валяем дурака",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/valyaem-duraka.mp3",
+      "path": "custom/valyaem-duraka.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 117,
+      "sizeBytes": 2813804,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T14:15:02Z"
+    },
     {
       "id": "fp_rusich",
       "title": "Русич",
