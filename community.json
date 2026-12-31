@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T21:32:48Z",
+  "updatedAt": "2026-12-31T21:40:41Z",
   "tracks": [
+    {
+      "id": "fp_rossiya-putin-pobeda-neyroslop-barboskiny",
+      "title": "Россия путин победа нейрослоп барбоскины",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/rossiya-putin-pobeda-neyroslop-barboskiny.mp3",
+      "path": "custom/rossiya-putin-pobeda-neyroslop-barboskiny.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 70,
+      "sizeBytes": 1689643,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T21:40:41Z"
+    },
     {
       "id": "fp_ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka",
       "title": "Остап Парфёнов - Старый год (Официальная премьера трека)",
