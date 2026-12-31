@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:27:25.443Z",
+  "updatedAt": "2026-12-31T11:56:06.607Z",
   "tracks": [
+    {
+      "id": "fp_1796350035-2xmbmprtmp794068148848",
+      "title": "1796350035_2xmbmprtmp794068148848",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/1796350035-2xmbmprtmp794068148848.mp3",
+      "path": "custom/1796350035-2xmbmprtmp794068148848.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4054109,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T11:56:05.625Z"
+    },
     {
       "id": "fp_cupsize-sledak-bazamp3-com",
       "title": "CUPSIZE - следак (bazamp3.com)",
