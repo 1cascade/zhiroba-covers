@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T22:10:03.697Z",
+  "updatedAt": "2026-12-31T22:14:05.044Z",
   "tracks": [
+    {
+      "id": "fp_stalnye-yaytsa-turbina",
+      "title": "Стальные яйца Турбина",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/stalnye-yaytsa-turbina.mp3",
+      "path": "custom/stalnye-yaytsa-turbina.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10100445,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-31T22:14:04.178Z"
+    },
     {
       "id": "fp_matsay-turbina",
       "title": "Мацай Турбина",
