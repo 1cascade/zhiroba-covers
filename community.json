@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:54:41.943Z",
+  "updatedAt": "2026-12-31T14:56:45.814Z",
   "tracks": [
+    {
+      "id": "fp_tikhiy-ogonek",
+      "title": "Тихий огонек",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tikhiy-ogonek.mp3",
+      "path": "custom/tikhiy-ogonek.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3080271,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T14:56:45.168Z"
+    },
     {
       "id": "fp_myboqfh4_bayangmu-yang-di",
       "title": "bayangmu yang dihatiku",
@@ -931,18 +943,6 @@
       "sizeBytes": 6704088,
       "addedBy": "Игрок",
       "addedAt": "2026-12-30T20:04:27.725Z"
-    },
-    {
-      "id": "fp_tikhiy-ogonek",
-      "title": "тихий огонек",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tikhiy-ogonek.mp3",
-      "path": "custom/tikhiy-ogonek.mp3",
-      "format": "MP3",
-      "sourceType": "upload",
-      "duration": 0,
-      "sizeBytes": 4117177,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-30T19:55:43.367Z"
     },
     {
       "id": "fp_dal",
