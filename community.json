@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T16:42:54.256Z",
+  "updatedAt": "2026-12-31T16:52:49Z",
   "tracks": [
+    {
+      "id": "fp_kak-na-voyne",
+      "title": "Как на войне",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kak-na-voyne.mp3",
+      "path": "custom/kak-na-voyne.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 244,
+      "sizeBytes": 5880896,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T16:52:49Z"
+    },
     {
       "id": "fp_mybslkuu_kak-na-voyne",
       "title": "Как на войне",
