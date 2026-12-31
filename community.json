@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:52:34.681Z",
+  "updatedAt": "2026-12-31T08:00:03.852Z",
   "tracks": [
+    {
+      "id": "fp_radio-tapok-iskuplenie-ognyom",
+      "title": "Radio Tapok - Искупление огнём",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/radio-tapok-iskuplenie-ognyom.mp3",
+      "path": "custom/radio-tapok-iskuplenie-ognyom.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10619912,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T08:00:03.255Z"
+    },
     {
       "id": "fp_phantom-communism-vietnam-war-online-audio-converter-com",
       "title": "Phantom Communism (Vietnam war) (online-audio-converter.com)",
