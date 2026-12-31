@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:00:03.852Z",
+  "updatedAt": "2026-12-31T08:09:49.100Z",
   "tracks": [
+    {
+      "id": "fp_zvuk-sploshnaya-prigorok-po-kh-i",
+      "title": "Звук - сплошная пригорок по х#и",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zvuk-sploshnaya-prigorok-po-kh-i.mp3",
+      "path": "custom/zvuk-sploshnaya-prigorok-po-kh-i.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 323376,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T08:09:48.362Z"
+    },
     {
       "id": "fp_radio-tapok-iskuplenie-ognyom",
       "title": "Radio Tapok - Искупление огнём",
