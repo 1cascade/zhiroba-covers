@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:46:56.351Z",
+  "updatedAt": "2026-12-31T06:47:23.600Z",
   "tracks": [
+    {
+      "id": "fp_slot-krugi-na-vode",
+      "title": "СЛОТ - Круги на воде",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/slot-krugi-na-vode.mp3",
+      "path": "custom/slot-krugi-na-vode.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 11290370,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:47:23.028Z"
+    },
     {
       "id": "fp_kino-kukushka",
       "title": "Кино - Кукушка",
