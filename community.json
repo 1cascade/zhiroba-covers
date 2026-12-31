@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T00:55:03.952Z",
+  "updatedAt": "2026-12-31T00:58:44.029Z",
   "tracks": [
+    {
+      "id": "fp_fly-project-toca-toca",
+      "title": "Fly Project Toca Toca",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fly-project-toca-toca.mp3",
+      "path": "custom/fly-project-toca-toca.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6459938,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T00:58:43.344Z"
+    },
     {
       "id": "fp_sizor-nechego-zhdat",
       "title": "Sizor - Нечего ждать",
