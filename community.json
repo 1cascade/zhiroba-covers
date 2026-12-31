@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:11:57Z",
+  "updatedAt": "2026-12-31T09:15:12Z",
   "tracks": [
+    {
+      "id": "fp_night-lovell-sick-tired",
+      "title": "Night Lovell - SICK & TIRED",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/night-lovell-sick-tired.ogg",
+      "path": "custom/night-lovell-sick-tired.ogg",
+      "format": "OGG",
+      "sourceType": "youtube",
+      "duration": 108,
+      "sizeBytes": 4565184,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T09:15:12Z"
+    },
     {
       "id": "fp_night-lovell-run",
       "title": "Night Lovell - RUN",
