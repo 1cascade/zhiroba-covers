@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:50:43.567Z",
+  "updatedAt": "2026-12-31T06:51:12.546Z",
   "tracks": [
+    {
+      "id": "fp_nautilius-krylya",
+      "title": "Наутилиус - Крылья",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nautilius-krylya.mp3",
+      "path": "custom/nautilius-krylya.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9091295,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:51:11.972Z"
+    },
     {
       "id": "fp_nautilius-dykhanie",
       "title": "Наутилиус - Дыхание",
