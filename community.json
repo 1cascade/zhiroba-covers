@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:27:34.250Z",
+  "updatedAt": "2026-12-31T02:27:46.439Z",
   "tracks": [
+    {
+      "id": "fp_vysokosnyy-god-tikhiy-ogonek",
+      "title": "Высокосный год Тихий огонек",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vysokosnyy-god-tikhiy-ogonek.mp3",
+      "path": "custom/vysokosnyy-god-tikhiy-ogonek.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6159903,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T02:27:45.833Z"
+    },
     {
       "id": "fp_ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka",
       "title": "Остап_Парфёнов_-_Старый_год__Официальная_премьера_трека_",
