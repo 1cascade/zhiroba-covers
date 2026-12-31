@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:49:45.250Z",
+  "updatedAt": "2026-12-31T20:52:25.740Z",
   "tracks": [
+    {
+      "id": "fp_kokakola-prazdnik-k-nam-prikhodit",
+      "title": "Кокакола праздник к нам приходит",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kokakola-prazdnik-k-nam-prikhodit.aac",
+      "path": "custom/kokakola-prazdnik-k-nam-prikhodit.aac",
+      "format": "AAC",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5984054,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T20:52:24.988Z"
+    },
     {
       "id": "fp_gazyava",
       "title": "газява",
