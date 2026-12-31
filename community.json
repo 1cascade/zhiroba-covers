@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T18:08:52.857Z",
+  "updatedAt": "2026-12-31T18:12:40Z",
   "tracks": [
+    {
+      "id": "fp_littel-bay",
+      "title": "littel bay",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/littel-bay.mp3",
+      "path": "custom/littel-bay.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 212,
+      "sizeBytes": 5111666,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T18:12:40Z"
+    },
     {
       "id": "fp_plamenev-russkiy-ne-pobezhden",
       "title": "Plamenev - Русский не побежден",
