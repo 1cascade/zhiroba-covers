@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:50:24.065Z",
+  "updatedAt": "2026-12-31T06:50:43.567Z",
   "tracks": [
+    {
+      "id": "fp_nautilius-dykhanie",
+      "title": "Наутилиус - Дыхание",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nautilius-dykhanie.mp3",
+      "path": "custom/nautilius-dykhanie.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3508221,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:50:42.972Z"
+    },
     {
       "id": "fp_nautilius-skovannye-odnoy-tsepyu",
       "title": "Наутилиус - Скованные одной цепью",
