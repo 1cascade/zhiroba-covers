@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T17:27:49.791Z",
+  "updatedAt": "2026-12-31T18:08:30.323Z",
   "tracks": [
+    {
+      "id": "fp_yamych-vostochnyy-okrug-chipachip-raspizdyay",
+      "title": "Ямыч Восточный Округ, ChipaChip - Распиздяй",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/yamych-vostochnyy-okrug-chipachip-raspizdyay.mp3",
+      "path": "custom/yamych-vostochnyy-okrug-chipachip-raspizdyay.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10768406,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T18:08:29.743Z"
+    },
     {
       "id": "fp_vse-chto-nas-ne-ubivaet-my-ne-pokupaem",
       "title": "все что нас не убивает мы не покупаем",
