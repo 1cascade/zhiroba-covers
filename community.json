@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T12:07:04.929Z",
+  "updatedAt": "2026-12-31T12:11:46.801Z",
   "tracks": [
+    {
+      "id": "fp_face-motorola",
+      "title": "FACE - Motorola",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/face-motorola.mp3",
+      "path": "custom/face-motorola.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7221978,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T12:11:46.163Z"
+    },
     {
       "id": "fp_azbuka-reks",
       "title": "Азбука-рэкс",
