@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T15:47:46Z",
+  "updatedAt": "2026-12-31T15:52:22.480Z",
   "tracks": [
+    {
+      "id": "fp_podvodnaya-lodka-svidetelstvo-o-smerti",
+      "title": "Подводная лодка - Свидетельство о смерти",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/podvodnaya-lodka-svidetelstvo-o-smerti.mp3",
+      "path": "custom/podvodnaya-lodka-svidetelstvo-o-smerti.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 13647434,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T15:52:21.858Z"
+    },
     {
       "id": "fp_kis-kis-mochi-svo-kaver",
       "title": "Кис Кис - Мочи (СВО КАВЕР)",
