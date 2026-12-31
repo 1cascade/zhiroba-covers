@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:21:21.188Z",
+  "updatedAt": "2026-12-31T14:22:54.207Z",
   "tracks": [
+    {
+      "id": "fp_asdasdasdasd",
+      "title": "asdasdasdasd",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/asdasdasdasd.mp3",
+      "path": "custom/asdasdasdasd.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1673298,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T14:22:53.597Z"
+    },
     {
       "id": "fp_pozharniki",
       "title": "Пожарники",
