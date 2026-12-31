@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:50:41.102Z",
+  "updatedAt": "2026-12-31T07:52:34.681Z",
   "tracks": [
+    {
+      "id": "fp_phantom-communism-vietnam-war-online-audio-converter-com",
+      "title": "Phantom Communism (Vietnam war) (online-audio-converter.com)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/phantom-communism-vietnam-war-online-audio-converter-com.mp3",
+      "path": "custom/phantom-communism-vietnam-war-online-audio-converter-com.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3355936,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-31T07:52:34.092Z"
+    },
     {
       "id": "fp_phantom-communism-vietnam-war",
       "title": "Phantom  Communism  (Vietnam war)",
