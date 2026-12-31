@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:30:56.437Z",
+  "updatedAt": "2026-12-31T05:40:35.322Z",
   "tracks": [
+    {
+      "id": "fp_myb4xu7s_kak-na-voyne",
+      "title": "Как на войне",
+      "url": "https://fd.oneme.ru/getfile?rq=AIDRzuaEIeWvqMaJBnq6fQc5c5c3OjnVW51L0kxS1YXKZcq6w4HvaSqxXCf8GAB-bl0zLR4qtx4yfO9Gtk-Gwhx9jkXqP5po07kR6DNa9Yr82nwQyWu7tZJBey_l7TxxQMq6eQA4t6Esa3-qpKCsMIZCiFiZzqsCIUBT9ivew7_2uQxaz4B6tEfZuv6gIy30ldFIYEGTppQjOMOQq92jr2IGIGQNSC1m00NBGXToToawC2yTpwlGLfMD_5Sl-6Y2KaFfK2ngB-CCPNuSha5XGn__GQ&expires=1798781946742",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T05:40:34.744Z"
+    },
     {
       "id": "fp_dobraya-pesinka",
       "title": "добрая песинка",
