@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:43:41.698Z",
+  "updatedAt": "2026-12-31T06:45:00.486Z",
   "tracks": [
+    {
+      "id": "fp_kino-spokoynaya-noch",
+      "title": "Кино - Спокойная ночь",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kino-spokoynaya-noch.mp3",
+      "path": "custom/kino-spokoynaya-noch.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9179849,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:44:59.895Z"
+    },
     {
       "id": "fp_kino-sledi-za-soboy",
       "title": "Кино - Следи за собой",
@@ -1192,18 +1204,6 @@
       "sizeBytes": 7226429,
       "addedBy": "Игрок",
       "addedAt": "2026-12-30T08:29:55.144Z"
-    },
-    {
-      "id": "fp_kino-spokoynaya-noch",
-      "title": "Кино, Спокойная Ночь",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kino-spokoynaya-noch.mp3",
-      "path": "custom/kino-spokoynaya-noch.mp3",
-      "format": "MP3",
-      "sourceType": "youtube",
-      "duration": 382,
-      "sizeBytes": 9188972,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-30T08:16:10Z"
     },
     {
       "id": "fp_mladshiy-leytenant-fiks",
