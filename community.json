@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:53:05.259Z",
+  "updatedAt": "2026-12-31T13:54:10.755Z",
   "tracks": [
+    {
+      "id": "fp_fsb",
+      "title": "ФСБ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/fsb.mp3",
+      "path": "custom/fsb.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5920070,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T13:54:10.117Z"
+    },
     {
       "id": "fp_rassvet",
       "title": "Рассвет",
