@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:11:48.687Z",
+  "updatedAt": "2026-12-31T13:12:03.088Z",
   "tracks": [
+    {
+      "id": "fp_ikh-tam-net",
+      "title": "Их там нет",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ikh-tam-net.mp3",
+      "path": "custom/ikh-tam-net.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6960740,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T13:12:02.230Z"
+    },
     {
       "id": "fp_drakon-i-voin",
       "title": "дракон и воин",
