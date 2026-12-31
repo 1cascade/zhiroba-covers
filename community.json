@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T00:44:36.034Z",
+  "updatedAt": "2026-12-31T00:49:26.984Z",
   "tracks": [
+    {
+      "id": "fp_ak-47-syava-krugom-obman",
+      "title": "АК 47 Сява - Кругом обман",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ak-47-syava-krugom-obman.mp3",
+      "path": "custom/ak-47-syava-krugom-obman.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4219118,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T00:49:26.325Z"
+    },
     {
       "id": "fp_myaud6x8_alexandra-stan-m",
       "title": "Alexandra Stan - Mr.Saxo Beat",
