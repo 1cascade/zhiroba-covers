@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:52:35.063Z",
+  "updatedAt": "2026-12-31T13:53:05.259Z",
   "tracks": [
+    {
+      "id": "fp_rassvet",
+      "title": "Рассвет",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/rassvet.mp3",
+      "path": "custom/rassvet.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6437419,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T13:53:04.668Z"
+    },
     {
       "id": "fp_patron",
       "title": "Патрон",
