@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:57:38Z",
+  "updatedAt": "2026-12-31T10:00:08.449Z",
   "tracks": [
+    {
+      "id": "fp_pyatyy-kilometr-slowed-kasper",
+      "title": "пятый километр (slowed) каспер",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pyatyy-kilometr-slowed-kasper.mp3",
+      "path": "custom/pyatyy-kilometr-slowed-kasper.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7967345,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T10:00:07.624Z"
+    },
     {
       "id": "fp_https-soundcloud-com-diestranges-soxnet-po-moim-gubam",
       "title": "https-soundcloud-com-diestranges-soxnet-po-moim-gubam",
