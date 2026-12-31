@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:12:03.088Z",
+  "updatedAt": "2026-12-31T13:25:51.699Z",
   "tracks": [
+    {
+      "id": "fp_turisty",
+      "title": "Туристы",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/turisty.mp3",
+      "path": "custom/turisty.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4276767,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T13:25:50.640Z"
+    },
     {
       "id": "fp_ikh-tam-net",
       "title": "Их там нет",
