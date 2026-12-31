@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:49:42.044Z",
+  "updatedAt": "2026-12-31T06:50:24.065Z",
   "tracks": [
+    {
+      "id": "fp_nautilius-skovannye-odnoy-tsepyu",
+      "title": "Наутилиус - Скованные одной цепью",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nautilius-skovannye-odnoy-tsepyu.mp3",
+      "path": "custom/nautilius-skovannye-odnoy-tsepyu.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8481706,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:50:23.387Z"
+    },
     {
       "id": "fp_nautilius-ya-khochu-byt-s-toboy",
       "title": "Наутилиус - Я хочу быть с тобой",
