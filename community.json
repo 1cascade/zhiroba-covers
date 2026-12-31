@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:56:45.814Z",
+  "updatedAt": "2026-12-31T15:18:19Z",
   "tracks": [
+    {
+      "id": "fp_polkovniku-nikto-ne-pishet",
+      "title": "Полковнику никто не пишет",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/polkovniku-nikto-ne-pishet.mp3",
+      "path": "custom/polkovniku-nikto-ne-pishet.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 243,
+      "sizeBytes": 5838380,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-31T15:18:19Z"
+    },
     {
       "id": "fp_tikhiy-ogonek",
       "title": "Тихий огонек",
@@ -1957,18 +1969,6 @@
       "sizeBytes": 9088748,
       "addedBy": "Veless",
       "addedAt": "2026-12-29T22:38:33Z"
-    },
-    {
-      "id": "fp_polkovniku-nikto-ne-pishet",
-      "title": "Полковнику никто не пишет",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/polkovniku-nikto-ne-pishet.mp3",
-      "path": "custom/polkovniku-nikto-ne-pishet.mp3",
-      "format": "MP3",
-      "sourceType": "upload",
-      "duration": 0,
-      "sizeBytes": 7061046,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-29T22:26:37.303Z"
     },
     {
       "id": "fp_pachka-sigaret",
