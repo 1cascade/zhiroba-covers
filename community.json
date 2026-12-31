@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:15:12Z",
+  "updatedAt": "2026-12-31T09:57:38Z",
   "tracks": [
+    {
+      "id": "fp_https-soundcloud-com-diestranges-soxnet-po-moim-gubam",
+      "title": "https-soundcloud-com-diestranges-soxnet-po-moim-gubam",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-soundcloud-com-diestranges-soxnet-po-moim-gubam.mp3",
+      "path": "custom/https-soundcloud-com-diestranges-soxnet-po-moim-gubam.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 83,
+      "sizeBytes": 2005763,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T09:57:38Z"
+    },
     {
       "id": "fp_night-lovell-sick-tired",
       "title": "Night Lovell - SICK & TIRED",
