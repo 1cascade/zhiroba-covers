@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:49:15.841Z",
+  "updatedAt": "2026-12-31T06:49:42.044Z",
   "tracks": [
+    {
+      "id": "fp_nautilius-ya-khochu-byt-s-toboy",
+      "title": "Наутилиус - Я хочу быть с тобой",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nautilius-ya-khochu-byt-s-toboy.mp3",
+      "path": "custom/nautilius-ya-khochu-byt-s-toboy.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4186569,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T06:49:41.437Z"
+    },
     {
       "id": "fp_nautilius-progulki-po-vode",
       "title": "Наутилиус - Прогулки по воде",
