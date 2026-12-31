@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T00:51:45.593Z",
+  "updatedAt": "2026-12-31T00:55:03.952Z",
   "tracks": [
+    {
+      "id": "fp_sizor-nechego-zhdat",
+      "title": "Sizor - Нечего ждать",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/sizor-nechego-zhdat.mp3",
+      "path": "custom/sizor-nechego-zhdat.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5710601,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T00:55:03.331Z"
+    },
     {
       "id": "fp_syava-menya-vstavlyaet-dym",
       "title": "Сява - Меня вставляет дым",
