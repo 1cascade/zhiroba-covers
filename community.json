@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:20:21.120Z",
+  "updatedAt": "2026-12-31T02:27:34.250Z",
   "tracks": [
+    {
+      "id": "fp_ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka",
+      "title": "Остап_Парфёнов_-_Старый_год__Официальная_премьера_трека_",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka.mp3",
+      "path": "custom/ostap-parfyonov-staryy-god-ofitsialnaya-premera-treka.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6099885,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T02:27:33.570Z"
+    },
     {
       "id": "fp_v-krayu-donbasa",
       "title": "в краю донбаса",
