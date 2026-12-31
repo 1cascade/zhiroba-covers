@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T00:59:42.160Z",
+  "updatedAt": "2026-12-31T01:38:23.855Z",
   "tracks": [
+    {
+      "id": "fp_snimay-menya-na-kameru-kh-ya-tebya-mognu-4beat-ru",
+      "title": "Снимай меня на камеру х я тебя могну (4beat.ru)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/snimay-menya-na-kameru-kh-ya-tebya-mognu-4beat-ru.mp3",
+      "path": "custom/snimay-menya-na-kameru-kh-ya-tebya-mognu-4beat-ru.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 671803,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T01:38:22.986Z"
+    },
     {
       "id": "fp_fly-project-toca-toca",
       "title": "Fly Project - Toca Toca",
