@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:06:07Z",
+  "updatedAt": "2026-12-31T20:13:23.747Z",
   "tracks": [
+    {
+      "id": "fp_myc049yd_ya-tvoy-tsvetoch",
+      "title": "Я ТВОЙ ЦВЕТОЧЕК X HARDTEKK",
+      "url": "https://music.yandex.ru/",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T20:13:23.173Z"
+    },
     {
       "id": "fp_meduza",
       "title": "Медуза",
