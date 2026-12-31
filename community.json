@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:15:02Z",
+  "updatedAt": "2026-12-31T14:17:07.060Z",
   "tracks": [
+    {
+      "id": "fp_vonyaet-khuy",
+      "title": "воняет хуй",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vonyaet-khuy.m4a",
+      "path": "custom/vonyaet-khuy.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1406534,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T14:17:06.042Z"
+    },
     {
       "id": "fp_valyaem-duraka",
       "title": "валяем дурака",
