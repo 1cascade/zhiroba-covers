@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T01:38:23.855Z",
+  "updatedAt": "2026-12-31T02:20:21.120Z",
   "tracks": [
+    {
+      "id": "fp_v-krayu-donbasa",
+      "title": "в краю донбаса",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/v-krayu-donbasa.m4a",
+      "path": "custom/v-krayu-donbasa.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4957297,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T02:20:20.477Z"
+    },
     {
       "id": "fp_snimay-menya-na-kameru-kh-ya-tebya-mognu-4beat-ru",
       "title": "Снимай меня на камеру х я тебя могну (4beat.ru)",
