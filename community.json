@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:25:24.020Z",
+  "updatedAt": "2026-12-31T11:27:25.443Z",
   "tracks": [
+    {
+      "id": "fp_cupsize-sledak-bazamp3-com",
+      "title": "CUPSIZE - следак (bazamp3.com)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/cupsize-sledak-bazamp3-com.mp3",
+      "path": "custom/cupsize-sledak-bazamp3-com.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5494073,
+      "addedBy": "Игрок",
+      "addedAt": "2026-12-31T11:27:24.763Z"
+    },
     {
       "id": "fp_mybh99mn_v-krayu-magnoliy",
       "title": "В краю магнолий",
