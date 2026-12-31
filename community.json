@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T22:14:05.044Z",
+  "updatedAt": "2026-12-31T22:18:24.892Z",
   "tracks": [
+    {
+      "id": "fp_tyulpan",
+      "title": "Тюльпан",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tyulpan.mp3",
+      "path": "custom/tyulpan.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7291759,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-31T22:18:24.262Z"
+    },
     {
       "id": "fp_stalnye-yaytsa-turbina",
       "title": "Стальные яйца Турбина",
