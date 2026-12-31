@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:27:52.620Z",
+  "updatedAt": "2026-12-31T07:50:41.102Z",
   "tracks": [
+    {
+      "id": "fp_phantom-communism-vietnam-war",
+      "title": "Phantom  Communism  (Vietnam war)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/phantom-communism-vietnam-war.m4a",
+      "path": "custom/phantom-communism-vietnam-war.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3391831,
+      "addedBy": "TalismanGuderian",
+      "addedAt": "2026-12-31T07:50:40.487Z"
+    },
     {
       "id": "fp_gazyava",
       "title": "газява",
