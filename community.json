@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T22:18:24.892Z",
+  "updatedAt": "2027-01-01T01:24:05Z",
   "tracks": [
+    {
+      "id": "fp_gaz",
+      "title": "GAZ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gaz.mp3",
+      "path": "custom/gaz.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 148,
+      "sizeBytes": 3560300,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T01:24:05Z"
+    },
     {
       "id": "fp_tyulpan",
       "title": "Тюльпан",
