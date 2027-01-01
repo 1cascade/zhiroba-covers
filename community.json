@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T07:37:08.126Z",
+  "updatedAt": "2027-01-01T08:19:00.159Z",
   "tracks": [
+    {
+      "id": "fp_bam-bam-bam-my-strelyaem-po-khokhlam",
+      "title": "Бам бам бам мы стреляем по хохлам",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bam-bam-bam-my-strelyaem-po-khokhlam.mp3",
+      "path": "custom/bam-bam-bam-my-strelyaem-po-khokhlam.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1673576,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T08:18:59.342Z"
+    },
     {
       "id": "fp_not-ready-to-die",
       "title": "NOT-READY-TO-DIE",
