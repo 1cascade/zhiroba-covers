@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:33:10.421Z",
+  "updatedAt": "2027-01-01T12:38:22.367Z",
   "tracks": [
+    {
+      "id": "fp_tleet-gashish",
+      "title": "тлеет гашиш",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tleet-gashish.m4a",
+      "path": "custom/tleet-gashish.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1886434,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T12:38:21.792Z"
+    },
     {
       "id": "fp_ataka-russkikh-mertvetsov-arktida",
       "title": "Атака русских мертвецов Арктида",
