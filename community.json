@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:19:00.159Z",
+  "updatedAt": "2027-01-01T09:39:07.591Z",
   "tracks": [
+    {
+      "id": "fp_frozone-slowed",
+      "title": "Frozone slowed",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/frozone-slowed.mp3",
+      "path": "custom/frozone-slowed.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4348845,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T09:39:06.983Z"
+    },
     {
       "id": "fp_bam-bam-bam-my-strelyaem-po-khokhlam",
       "title": "Бам бам бам мы стреляем по хохлам",
