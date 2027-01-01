@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:32:19Z",
+  "updatedAt": "2027-01-01T15:39:59Z",
   "tracks": [
+    {
+      "id": "fp_psalm-135-military-orthodox-byzantine-music-vito",
+      "title": "Psalm 135 - Military Orthodox/Byzantine Music (VITO)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/psalm-135-military-orthodox-byzantine-music-vito.mp3",
+      "path": "custom/psalm-135-military-orthodox-byzantine-music-vito.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 146,
+      "sizeBytes": 3506156,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T15:39:59Z"
+    },
     {
       "id": "fp_arktida-motsart-voennogo-dela-vito",
       "title": "АрктидА Моцарт военного дела (VITO)",
