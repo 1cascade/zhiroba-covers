@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:38:22.367Z",
+  "updatedAt": "2027-01-01T12:41:30.061Z",
   "tracks": [
+    {
+      "id": "fp_ufibi",
+      "title": "ufibi",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ufibi.m4a",
+      "path": "custom/ufibi.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1886434,
+      "addedBy": "Nexis",
+      "addedAt": "2027-01-01T12:41:29.448Z"
+    },
     {
       "id": "fp_tleet-gashish",
       "title": "тлеет гашиш",
