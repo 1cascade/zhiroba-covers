@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:28:18Z",
+  "updatedAt": "2027-01-01T12:29:25.719Z",
   "tracks": [
+    {
+      "id": "fp_kil-krook-revolt-slowed",
+      "title": "KIL_KROOK_-_revolt__slowed_",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kil-krook-revolt-slowed.mp3",
+      "path": "custom/kil-krook-revolt-slowed.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6127725,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T12:29:24.862Z"
+    },
     {
       "id": "fp_aspirin",
       "title": "Аспирин",
