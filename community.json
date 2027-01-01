@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T07:26:48.555Z",
+  "updatedAt": "2027-01-01T07:37:08.126Z",
   "tracks": [
+    {
+      "id": "fp_not-ready-to-die",
+      "title": "NOT-READY-TO-DIE",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/not-ready-to-die.m4a",
+      "path": "custom/not-ready-to-die.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 13687549,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T07:37:07.656Z"
+    },
     {
       "id": "fp_nervy-batarei",
       "title": "Нервы-Батареи",
