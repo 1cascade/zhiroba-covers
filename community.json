@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T09:43:58.135Z",
+  "updatedAt": "2027-01-01T09:49:40.371Z",
   "tracks": [
+    {
+      "id": "fp_myct9znt_smekhuyariki",
+      "title": "Смехуярики",
+      "url": "https://youtu.be/Wl1NCmgXptY?si=_uKRp5ENo8CFpYFf",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T09:49:38.633Z"
+    },
     {
       "id": "fp_rebus-sreda",
       "title": "REBUS - Среда",
