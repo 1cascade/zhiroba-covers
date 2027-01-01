@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T10:10:46Z",
+  "updatedAt": "2027-01-01T10:57:25.821Z",
   "tracks": [
+    {
+      "id": "fp_glamangel-floorage-ya-tvoy-tsvetochek-x-hardtekk",
+      "title": "glamangel, floorage - Я ТВОЙ ЦВЕТОЧЕК X HARDTEKK",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/glamangel-floorage-ya-tvoy-tsvetochek-x-hardtekk.mp3",
+      "path": "custom/glamangel-floorage-ya-tvoy-tsvetochek-x-hardtekk.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2661428,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T10:57:25.253Z"
+    },
     {
       "id": "fp_roki-vulovi-panteri-panteri",
       "title": "Роки Вуловић - Пантери (Panteri)",
