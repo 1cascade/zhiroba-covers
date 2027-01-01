@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:39:24.452Z",
+  "updatedAt": "2027-01-01T22:31:13.422Z",
   "tracks": [
+    {
+      "id": "fp_yubochka-chulochki-ya-chvk-fembojjchik-76781912",
+      "title": "YUbochka_CHulochki_-_ya_CHVK_fembojjchik_76781912",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/yubochka-chulochki-ya-chvk-fembojjchik-76781912.mp3",
+      "path": "custom/yubochka-chulochki-ya-chvk-fembojjchik-76781912.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 1116083,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T22:31:12.816Z"
+    },
     {
       "id": "fp_chernosotents",
       "title": "черносотенц",
