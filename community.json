@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T01:24:05Z",
+  "updatedAt": "2027-01-01T04:51:41Z",
   "tracks": [
+    {
+      "id": "fp_morgenshtern-chyornyy-russkiy-music",
+      "title": "Моргенштерн - Чёрный Русский (music)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/morgenshtern-chyornyy-russkiy-music.mp3",
+      "path": "custom/morgenshtern-chyornyy-russkiy-music.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 140,
+      "sizeBytes": 3381740,
+      "addedBy": "_MyRlik_",
+      "addedAt": "2027-01-01T04:51:41Z"
+    },
     {
       "id": "fp_gaz",
       "title": "GAZ",
