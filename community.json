@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:29:13Z",
+  "updatedAt": "2027-01-01T21:34:54.856Z",
   "tracks": [
+    {
+      "id": "fp_mydigyjg_https-raw-github",
+      "title": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kasper-rassvet.mp3",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kasper-rassvet.mp3",
+      "format": "MP3",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T21:34:54.172Z"
+    },
     {
       "id": "fp_chernosotentsy",
       "title": "черносотенцы",
@@ -420,18 +431,6 @@
       "sizeBytes": 7728109,
       "addedBy": "Nermex45",
       "addedAt": "2027-01-01T13:03:49.929Z"
-    },
-    {
-      "id": "fp_kasper-rassvet",
-      "title": "Каспер - рассвет",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kasper-rassvet.mp3",
-      "path": "custom/kasper-rassvet.mp3",
-      "format": "MP3",
-      "sourceType": "upload",
-      "duration": 0,
-      "sizeBytes": 6584155,
-      "addedBy": "Nexis",
-      "addedAt": "2027-01-01T12:53:53.448Z"
     },
     {
       "id": "fp_russkaya-zima-tsvaykhander",
