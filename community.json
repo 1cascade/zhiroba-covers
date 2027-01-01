@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:42:20Z",
+  "updatedAt": "2027-01-01T14:29:03Z",
   "tracks": [
+    {
+      "id": "fp_vetnam",
+      "title": "Вьетнам",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vetnam.mp3",
+      "path": "custom/vetnam.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 145,
+      "sizeBytes": 3488300,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T14:29:03Z"
+    },
     {
       "id": "fp_e-banna-morgenshtern",
       "title": "E BANNA Morgenshtern",
