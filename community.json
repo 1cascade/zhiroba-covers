@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:42:21.592Z",
+  "updatedAt": "2027-01-01T12:49:28.255Z",
   "tracks": [
+    {
+      "id": "fp_russkaya-zima-tsvaykhander",
+      "title": "Русская зима Цвайхандер",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/russkaya-zima-tsvaykhander.mp3",
+      "path": "custom/russkaya-zima-tsvaykhander.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4890165,
+      "addedBy": "Nermex45",
+      "addedAt": "2027-01-01T12:49:27.665Z"
+    },
     {
       "id": "fp_net-uma-shturmuy-doma-akim-apachev-ledorub",
       "title": "Нет ума - штурмуй дома! Аким Апачев ,  ЛЕДОРУБ",
