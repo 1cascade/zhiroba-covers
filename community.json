@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T09:39:07.591Z",
+  "updatedAt": "2027-01-01T09:40:54.119Z",
   "tracks": [
+    {
+      "id": "fp_krasnaya-zarya",
+      "title": "красная заря",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/krasnaya-zarya.mp3",
+      "path": "custom/krasnaya-zarya.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4586101,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T09:40:53.506Z"
+    },
     {
       "id": "fp_frozone-slowed",
       "title": "Frozone slowed",
