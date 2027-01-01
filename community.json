@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:37:03Z",
+  "updatedAt": "2027-01-01T13:42:20Z",
   "tracks": [
+    {
+      "id": "fp_e-banna-morgenshtern",
+      "title": "E BANNA Morgenshtern",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/e-banna-morgenshtern.mp3",
+      "path": "custom/e-banna-morgenshtern.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 135,
+      "sizeBytes": 3252716,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T13:42:20Z"
+    },
     {
       "id": "fp_upala-mne-na-yaichko",
       "title": "Упала мне на яичко",
