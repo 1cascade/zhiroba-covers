@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:11:16Z",
+  "updatedAt": "2027-01-01T15:21:59.178Z",
   "tracks": [
+    {
+      "id": "fp_gazyava-sushnyak-kirieshkam",
+      "title": "газява сушняк кириешкам",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gazyava-sushnyak-kirieshkam.mp3",
+      "path": "custom/gazyava-sushnyak-kirieshkam.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4525440,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T15:21:58.564Z"
+    },
     {
       "id": "fp_deutschland",
       "title": "Deutschland",
