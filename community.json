@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:29:25.719Z",
+  "updatedAt": "2027-01-01T12:33:10.421Z",
   "tracks": [
+    {
+      "id": "fp_ataka-russkikh-mertvetsov-arktida",
+      "title": "Атака русских мертвецов Арктида",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ataka-russkikh-mertvetsov-arktida.mp3",
+      "path": "custom/ataka-russkikh-mertvetsov-arktida.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 10499178,
+      "addedBy": "Nermex45",
+      "addedAt": "2027-01-01T12:33:09.809Z"
+    },
     {
       "id": "fp_kil-krook-revolt-slowed",
       "title": "KIL_KROOK_-_revolt__slowed_",
