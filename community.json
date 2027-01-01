@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T18:00:03.714Z",
+  "updatedAt": "2027-01-01T18:03:38Z",
   "tracks": [
+    {
+      "id": "fp_i-promise",
+      "title": "I Promise",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/i-promise.mp3",
+      "path": "custom/i-promise.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 218,
+      "sizeBytes": 5240492,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T18:03:38Z"
+    },
     {
       "id": "fp_aleksej-maklakov-gde-to-tam-lyubimyj-dom-zvyki-com",
       "title": "Aleksej_Maklakov_-_Gde_to_tam_lyubimyj_dom_(Zvyki.com)",
