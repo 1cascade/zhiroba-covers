@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:35:02.088Z",
+  "updatedAt": "2027-01-01T21:35:34.404Z",
   "tracks": [
+    {
+      "id": "fp_mydiht1j_https-www-youtub",
+      "title": "https://www.youtube.com/watch?v=3Cr9eDzqk50",
+      "url": "https://www.youtube.com/watch?v=3Cr9eDzqk50",
+      "format": "LIVE",
+      "sourceType": "radio",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T21:35:33.703Z"
+    },
     {
       "id": "fp_mydih3vk_https-raw-github",
       "title": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kasper-rassvet.mp3",
