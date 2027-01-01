@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:27:11Z",
+  "updatedAt": "2027-01-01T15:28:57.412Z",
   "tracks": [
+    {
+      "id": "fp_ayda",
+      "title": "айда",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ayda.mp3",
+      "path": "custom/ayda.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7558351,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T15:28:56.678Z"
+    },
     {
       "id": "fp_soldat-heavy-metal-vito",
       "title": "Soldat Heavy metal (Vito)",
