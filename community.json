@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:22:17.176Z",
+  "updatedAt": "2027-01-01T13:24:28.529Z",
   "tracks": [
+    {
+      "id": "fp_serega-pirat-prosti-ya-ne-znayu-gromko",
+      "title": "Серега Пират - Прости Я Не знаю (громко)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/serega-pirat-prosti-ya-ne-znayu-gromko.mp3",
+      "path": "custom/serega-pirat-prosti-ya-ne-znayu-gromko.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5433512,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T13:24:27.686Z"
+    },
     {
       "id": "fp_prosti-ya-neznayu-serega-pirat",
       "title": "Прости я незнаю (Серега пират)",
