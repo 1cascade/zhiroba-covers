@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:23:32Z",
+  "updatedAt": "2027-01-01T19:39:43.659Z",
   "tracks": [
+    {
+      "id": "fp_mydectrh_https-www-youtub",
+      "title": "https://www.youtube.com/watch?v=AasVNxbWOGw",
+      "url": "https://www.youtube.com/watch?v=AasVNxbWOGw",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T19:39:42.893Z"
+    },
     {
       "id": "fp_aleksey-maklakov-topolya",
       "title": "Алексей Маклаков-Тополя.",
