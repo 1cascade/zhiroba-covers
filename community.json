@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:09:24Z",
+  "updatedAt": "2027-01-01T21:22:06.929Z",
   "tracks": [
+    {
+      "id": "fp_dinastiya-villian-madk1d",
+      "title": "ДИНАСТИЯ - VILLIAN, madk1d",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dinastiya-villian-madk1d.mp3",
+      "path": "custom/dinastiya-villian-madk1d.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6059084,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T21:22:06.315Z"
+    },
     {
       "id": "fp_lokha-ti-separatist",
       "title": "Льоха Ти Сепаратист",
