@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:01:12Z",
+  "updatedAt": "2027-01-01T15:11:16Z",
   "tracks": [
+    {
+      "id": "fp_deutschland",
+      "title": "Deutschland",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/deutschland.mp3",
+      "path": "custom/deutschland.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 322,
+      "sizeBytes": 7737452,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T15:11:16Z"
+    },
     {
       "id": "fp_novaya-era-zakviel",
       "title": "Новая эра Zakviel",
