@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T18:10:54Z",
+  "updatedAt": "2027-01-01T19:07:12.283Z",
   "tracks": [
+    {
+      "id": "fp_smeshariki-obormot-svo-kaver",
+      "title": "Смешарики - Обормот (СВО КАВЕР)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/smeshariki-obormot-svo-kaver.mp3",
+      "path": "custom/smeshariki-obormot-svo-kaver.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4064933,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T19:07:11.328Z"
+    },
     {
       "id": "fp_i-promise",
       "title": "I Promise",
