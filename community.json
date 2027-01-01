@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:49:28.255Z",
+  "updatedAt": "2027-01-01T12:53:54.060Z",
   "tracks": [
+    {
+      "id": "fp_kasper-rassvet",
+      "title": "Каспер - рассвет",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kasper-rassvet.mp3",
+      "path": "custom/kasper-rassvet.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6584155,
+      "addedBy": "Nexis",
+      "addedAt": "2027-01-01T12:53:53.448Z"
+    },
     {
       "id": "fp_russkaya-zima-tsvaykhander",
       "title": "Русская зима Цвайхандер",
