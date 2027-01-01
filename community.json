@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:28:57.412Z",
+  "updatedAt": "2027-01-01T15:32:19Z",
   "tracks": [
+    {
+      "id": "fp_arktida-motsart-voennogo-dela-vito",
+      "title": "АрктидА Моцарт военного дела (VITO)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/arktida-motsart-voennogo-dela-vito.mp3",
+      "path": "custom/arktida-motsart-voennogo-dela-vito.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 247,
+      "sizeBytes": 5936876,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T15:32:19Z"
+    },
     {
       "id": "fp_ayda",
       "title": "айда",
