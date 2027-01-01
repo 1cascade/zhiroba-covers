@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T10:02:57.018Z",
+  "updatedAt": "2027-01-01T10:05:05.082Z",
   "tracks": [
+    {
+      "id": "fp_ya-kasynku-zavyazhu-limit",
+      "title": "Я КАСЫНКУ ЗАВЯЖУ ЛИМИТ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ya-kasynku-zavyazhu-limit.mp3",
+      "path": "custom/ya-kasynku-zavyazhu-limit.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8304945,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T10:05:04.222Z"
+    },
     {
       "id": "fp_lyube-davay-za",
       "title": "Любэ-Давай за",
