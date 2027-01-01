@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T09:49:40.371Z",
+  "updatedAt": "2027-01-01T09:52:53Z",
   "tracks": [
+    {
+      "id": "fp_esli-nogi-ne",
+      "title": "Если ноги не",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/esli-nogi-ne.mp3",
+      "path": "custom/esli-nogi-ne.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 185,
+      "sizeBytes": 4462892,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T09:52:53Z"
+    },
     {
       "id": "fp_myct9znt_smekhuyariki",
       "title": "Смехуярики",
