@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:41:30.061Z",
+  "updatedAt": "2027-01-01T12:42:21.592Z",
   "tracks": [
+    {
+      "id": "fp_net-uma-shturmuy-doma-akim-apachev-ledorub",
+      "title": "Нет ума - штурмуй дома! Аким Апачев ,  ЛЕДОРУБ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/net-uma-shturmuy-doma-akim-apachev-ledorub.mp3",
+      "path": "custom/net-uma-shturmuy-doma-akim-apachev-ledorub.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7526592,
+      "addedBy": "Nermex45",
+      "addedAt": "2027-01-01T12:42:20.952Z"
+    },
     {
       "id": "fp_ufibi",
       "title": "ufibi",
