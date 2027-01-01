@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:07:12.283Z",
+  "updatedAt": "2027-01-01T19:23:32Z",
   "tracks": [
+    {
+      "id": "fp_aleksey-maklakov-topolya",
+      "title": "Алексей Маклаков-Тополя.",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/aleksey-maklakov-topolya.mp3",
+      "path": "custom/aleksey-maklakov-topolya.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 237,
+      "sizeBytes": 5701868,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T19:23:32Z"
+    },
     {
       "id": "fp_smeshariki-obormot-svo-kaver",
       "title": "Смешарики - Обормот (СВО КАВЕР)",
