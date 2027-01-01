@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T14:54:43Z",
+  "updatedAt": "2027-01-01T14:58:58Z",
   "tracks": [
+    {
+      "id": "fp_novaya-era-zakviel",
+      "title": "Новая эра Zakviel",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/novaya-era-zakviel.mp3",
+      "path": "custom/novaya-era-zakviel.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 242,
+      "sizeBytes": 5832620,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T14:58:58Z"
+    },
     {
       "id": "fp_koch-fidimi",
       "title": "коч фидими",
