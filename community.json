@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:24:28.529Z",
+  "updatedAt": "2027-01-01T13:37:03Z",
   "tracks": [
+    {
+      "id": "fp_upala-mne-na-yaichko",
+      "title": "Упала мне на яичко",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/upala-mne-na-yaichko.mp3",
+      "path": "custom/upala-mne-na-yaichko.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 117,
+      "sizeBytes": 2824495,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T13:37:03Z"
+    },
     {
       "id": "fp_serega-pirat-prosti-ya-ne-znayu-gromko",
       "title": "Серега Пират - Прости Я Не знаю (громко)",
