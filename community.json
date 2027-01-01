@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:03:50.520Z",
+  "updatedAt": "2027-01-01T13:16:47.831Z",
   "tracks": [
+    {
+      "id": "fp_gazyava-gromko",
+      "title": "Газява (Громко)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gazyava-gromko.mp3",
+      "path": "custom/gazyava-gromko.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4144572,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T13:16:47.244Z"
+    },
     {
       "id": "fp_pesnya-o-polke-1431-delta-partizan",
       "title": "Песня о полке 1431 Дельта партизан",
