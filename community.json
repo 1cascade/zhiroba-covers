@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T09:40:54.119Z",
+  "updatedAt": "2027-01-01T09:43:40.429Z",
   "tracks": [
+    {
+      "id": "fp_myct2ae9_esli-nogi-ne-sot",
+      "title": "Если ноги не сотрутьс",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/smeshariki.mp3",
+      "format": "MP3",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T09:43:39.297Z"
+    },
     {
       "id": "fp_krasnaya-zarya",
       "title": "красная заря",
