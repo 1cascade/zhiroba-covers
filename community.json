@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:41:39.389Z",
+  "updatedAt": "2027-01-01T15:42:32.588Z",
   "tracks": [
+    {
+      "id": "fp_onda-andar-one-way-ticket",
+      "title": "ONDA ANDAR one way ticket",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/onda-andar-one-way-ticket.mp3",
+      "path": "custom/onda-andar-one-way-ticket.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2246674,
+      "addedBy": "MrSAMURAI",
+      "addedAt": "2027-01-01T15:42:31.880Z"
+    },
     {
       "id": "fp_onda-andar-one-way-ticket",
       "title": "ONDA ANDAR one way ticket",
