@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T09:43:40.429Z",
+  "updatedAt": "2027-01-01T09:43:58.135Z",
   "tracks": [
+    {
+      "id": "fp_rebus-sreda",
+      "title": "REBUS - Среда",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/rebus-sreda.mp3",
+      "path": "custom/rebus-sreda.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6373793,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T09:43:57.449Z"
+    },
     {
       "id": "fp_myct2ae9_esli-nogi-ne-sot",
       "title": "Если ноги не сотрутьс",
