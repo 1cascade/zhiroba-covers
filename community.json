@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:40:24.115Z",
+  "updatedAt": "2027-01-01T19:43:46Z",
   "tracks": [
+    {
+      "id": "fp_major-tom",
+      "title": "Major Tom",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/major-tom.mp3",
+      "path": "custom/major-tom.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 290,
+      "sizeBytes": 6977132,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T19:43:46Z"
+    },
     {
       "id": "fp_lyolik-i-barbariki-dobrota",
       "title": "Лёлик и Барбарики - Доброта",
