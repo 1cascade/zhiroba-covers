@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:22:06.929Z",
+  "updatedAt": "2027-01-01T21:29:13Z",
   "tracks": [
+    {
+      "id": "fp_chernosotentsy",
+      "title": "черносотенцы",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/chernosotentsy.mp3",
+      "path": "custom/chernosotentsy.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 183,
+      "sizeBytes": 4396652,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T21:29:13Z"
+    },
     {
       "id": "fp_dinastiya-villian-madk1d",
       "title": "ДИНАСТИЯ - VILLIAN, madk1d",
