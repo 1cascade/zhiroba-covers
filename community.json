@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T22:31:13.422Z",
+  "updatedAt": "2027-01-01T22:33:10.401Z",
   "tracks": [
+    {
+      "id": "fp_vera-krov-nezhegol",
+      "title": "ВЕРА КРОВЬ НЕЖЕГОЛЬ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vera-krov-nezhegol.mp3",
+      "path": "custom/vera-krov-nezhegol.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8980942,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T22:33:09.673Z"
+    },
     {
       "id": "fp_yubochka-chulochki-ya-chvk-fembojjchik-76781912",
       "title": "YUbochka_CHulochki_-_ya_CHVK_fembojjchik_76781912",
