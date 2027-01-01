@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T11:00:22Z",
+  "updatedAt": "2027-01-01T12:05:17Z",
   "tracks": [
+    {
+      "id": "fp_tseluy-fonk",
+      "title": "Tseluy fonk",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tseluy-fonk.mp3",
+      "path": "custom/tseluy-fonk.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 147,
+      "sizeBytes": 3545900,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T12:05:17Z"
+    },
     {
       "id": "fp_gsn-a-ya-povyshe-zakatayu-rukava",
       "title": "ГСН - А я повыше закатаю рукава",
