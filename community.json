@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:07:06.246Z",
+  "updatedAt": "2027-01-01T21:09:24Z",
   "tracks": [
+    {
+      "id": "fp_lokha-ti-separatist",
+      "title": "Льоха Ти Сепаратист",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lokha-ti-separatist.mp3",
+      "path": "custom/lokha-ti-separatist.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 174,
+      "sizeBytes": 4193735,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T21:09:24Z"
+    },
     {
       "id": "fp_korolevstvo-ne-spat-reprintsev",
       "title": "королевство не спать; Репринцев",
