@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:36:37.243Z",
+  "updatedAt": "2027-01-01T21:39:24.452Z",
   "tracks": [
+    {
+      "id": "fp_chernosotents",
+      "title": "черносотенц",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/chernosotents.mp3",
+      "path": "custom/chernosotents.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9378003,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T21:39:23.804Z"
+    },
     {
       "id": "fp_mydij5je_a",
       "title": "а",
