@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T16:45:06.151Z",
+  "updatedAt": "2027-01-01T17:02:38Z",
   "tracks": [
+    {
+      "id": "fp_ev",
+      "title": "EV",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ev.mp3",
+      "path": "custom/ev.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 154,
+      "sizeBytes": 3713516,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T17:02:38Z"
+    },
     {
       "id": "fp_v-noski",
       "title": "V NOSKI",
