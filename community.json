@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:25:01.838Z",
+  "updatedAt": "2027-01-01T12:28:18Z",
   "tracks": [
+    {
+      "id": "fp_aspirin",
+      "title": "Аспирин",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/aspirin.mp3",
+      "path": "custom/aspirin.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 167,
+      "sizeBytes": 4010156,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T12:28:18Z"
+    },
     {
       "id": "fp_3ntry-mxtrixd-just-fond-of-you-sped-up-musictime-ru",
       "title": "3ntry, mxtrixd — Just Fond Of You (Sped Up) (musictime.ru)",
