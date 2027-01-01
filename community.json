@@ -1,17 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:35:34.404Z",
+  "updatedAt": "2027-01-01T21:35:41.952Z",
   "tracks": [
     {
-      "id": "fp_mydiht1j_https-www-youtub",
+      "id": "fp_mydihyv1_https-www-youtub",
       "title": "https://www.youtube.com/watch?v=3Cr9eDzqk50",
       "url": "https://www.youtube.com/watch?v=3Cr9eDzqk50",
-      "format": "LIVE",
-      "sourceType": "radio",
+      "format": "STREAM",
+      "sourceType": "direct",
       "duration": 0,
       "sizeBytes": 0,
       "addedBy": "Игрок",
-      "addedAt": "2027-01-01T21:35:33.703Z"
+      "addedAt": "2027-01-01T21:35:41.245Z"
     },
     {
       "id": "fp_mydih3vk_https-raw-github",
