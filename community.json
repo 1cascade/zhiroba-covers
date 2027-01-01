@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:17:39.252Z",
+  "updatedAt": "2027-01-01T13:22:17.176Z",
   "tracks": [
+    {
+      "id": "fp_prosti-ya-neznayu-serega-pirat",
+      "title": "Прости я незнаю (Серега пират)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/prosti-ya-neznayu-serega-pirat.mp3",
+      "path": "custom/prosti-ya-neznayu-serega-pirat.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5936108,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T13:22:16.564Z"
+    },
     {
       "id": "fp_dj-butylych-gazyava-ochen-gromko",
       "title": "Dj Бутылыч - Газява (Очень Громко)",
