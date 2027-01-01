@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T10:57:25.821Z",
+  "updatedAt": "2027-01-01T11:00:22Z",
   "tracks": [
+    {
+      "id": "fp_gsn-a-ya-povyshe-zakatayu-rukava",
+      "title": "ГСН - А я повыше закатаю рукава",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gsn-a-ya-povyshe-zakatayu-rukava.mp3",
+      "path": "custom/gsn-a-ya-povyshe-zakatayu-rukava.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 150,
+      "sizeBytes": 3608108,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T11:00:22Z"
+    },
     {
       "id": "fp_glamangel-floorage-ya-tvoy-tsvetochek-x-hardtekk",
       "title": "glamangel, floorage - Я ТВОЙ ЦВЕТОЧЕК X HARDTEKK",
