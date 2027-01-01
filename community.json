@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T14:29:03Z",
+  "updatedAt": "2027-01-01T14:54:43Z",
   "tracks": [
+    {
+      "id": "fp_koch-fidimi",
+      "title": "коч фидими",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/koch-fidimi.mp3",
+      "path": "custom/koch-fidimi.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 81,
+      "sizeBytes": 1960748,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T14:54:43Z"
+    },
     {
       "id": "fp_vetnam",
       "title": "Вьетнам",
