@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T10:05:05.082Z",
+  "updatedAt": "2027-01-01T10:10:46Z",
   "tracks": [
+    {
+      "id": "fp_roki-vulovi-panteri-panteri",
+      "title": "Роки Вуловић - Пантери (Panteri)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/roki-vulovi-panteri-panteri.mp3",
+      "path": "custom/roki-vulovi-panteri-panteri.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 187,
+      "sizeBytes": 4512841,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T10:10:46Z"
+    },
     {
       "id": "fp_ya-kasynku-zavyazhu-limit",
       "title": "Я КАСЫНКУ ЗАВЯЖУ ЛИМИТ",
