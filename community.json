@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:42:32.588Z",
+  "updatedAt": "2027-01-01T16:15:53Z",
   "tracks": [
+    {
+      "id": "fp_92-strykalo",
+      "title": "92 Стрыкало",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/92-strykalo.mp3",
+      "path": "custom/92-strykalo.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 232,
+      "sizeBytes": 5579180,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T16:15:53Z"
+    },
     {
       "id": "fp_onda-andar-one-way-ticket",
       "title": "ONDA ANDAR one way ticket",
