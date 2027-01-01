@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:16:47.831Z",
+  "updatedAt": "2027-01-01T13:17:39.252Z",
   "tracks": [
+    {
+      "id": "fp_dj-butylych-gazyava-ochen-gromko",
+      "title": "Dj Бутылыч - Газява (Очень Громко)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dj-butylych-gazyava-ochen-gromko.mp3",
+      "path": "custom/dj-butylych-gazyava-ochen-gromko.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5936108,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T13:17:38.670Z"
+    },
     {
       "id": "fp_gazyava-gromko",
       "title": "Газява (Громко)",
