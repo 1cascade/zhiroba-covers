@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:39:43.659Z",
+  "updatedAt": "2027-01-01T19:40:24.115Z",
   "tracks": [
+    {
+      "id": "fp_lyolik-i-barbariki-dobrota",
+      "title": "Лёлик и Барбарики - Доброта",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lyolik-i-barbariki-dobrota.mp3",
+      "path": "custom/lyolik-i-barbariki-dobrota.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4176711,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T19:40:23.511Z"
+    },
     {
       "id": "fp_mydectrh_https-www-youtub",
       "title": "https://www.youtube.com/watch?v=AasVNxbWOGw",
