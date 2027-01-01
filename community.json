@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T05:45:58Z",
+  "updatedAt": "2027-01-01T07:26:48.555Z",
   "tracks": [
+    {
+      "id": "fp_nervy-batarei",
+      "title": "Нервы-Батареи",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/nervy-batarei.mp3",
+      "path": "custom/nervy-batarei.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6924582,
+      "addedBy": "И",
+      "addedAt": "2027-01-01T07:26:47.797Z"
+    },
     {
       "id": "fp_durak-i-molniya-korol-i-shut",
       "title": "Дурак и Молния-Король и Шут",
