@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:43:46Z",
+  "updatedAt": "2027-01-01T19:46:00Z",
   "tracks": [
+    {
+      "id": "fp_tri-poloski",
+      "title": "три полоски",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/tri-poloski.mp3",
+      "path": "custom/tri-poloski.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 124,
+      "sizeBytes": 2995820,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T19:46:00Z"
+    },
     {
       "id": "fp_major-tom",
       "title": "Major Tom",
