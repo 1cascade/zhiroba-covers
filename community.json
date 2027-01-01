@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:53:54.060Z",
+  "updatedAt": "2027-01-01T13:03:50.520Z",
   "tracks": [
+    {
+      "id": "fp_pesnya-o-polke-1431-delta-partizan",
+      "title": "Песня о полке 1431 Дельта партизан",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pesnya-o-polke-1431-delta-partizan.mp3",
+      "path": "custom/pesnya-o-polke-1431-delta-partizan.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7728109,
+      "addedBy": "Nermex45",
+      "addedAt": "2027-01-01T13:03:49.929Z"
+    },
     {
       "id": "fp_kasper-rassvet",
       "title": "Каспер - рассвет",
