@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:21:59.178Z",
+  "updatedAt": "2027-01-01T15:27:11Z",
   "tracks": [
+    {
+      "id": "fp_soldat-heavy-metal-vito",
+      "title": "Soldat Heavy metal (Vito)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/soldat-heavy-metal-vito.mp3",
+      "path": "custom/soldat-heavy-metal-vito.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 215,
+      "sizeBytes": 5175980,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T15:27:11Z"
+    },
     {
       "id": "fp_gazyava-sushnyak-kirieshkam",
       "title": "газява сушняк кириешкам",
