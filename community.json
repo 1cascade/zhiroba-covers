@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T09:52:53Z",
+  "updatedAt": "2027-01-01T10:02:57.018Z",
   "tracks": [
+    {
+      "id": "fp_lyube-davay-za",
+      "title": "Любэ-Давай за",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lyube-davay-za.mp3",
+      "path": "custom/lyube-davay-za.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6088225,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-01T10:02:55.936Z"
+    },
     {
       "id": "fp_esli-nogi-ne",
       "title": "Если ноги не",
