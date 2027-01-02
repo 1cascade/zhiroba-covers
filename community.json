@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T00:44:55Z",
+  "updatedAt": "2027-01-02T00:49:33Z",
   "tracks": [
+    {
+      "id": "fp_negociando-con-sony",
+      "title": "NEGOCIANDO CON SONY",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/negociando-con-sony.mp3",
+      "path": "custom/negociando-con-sony.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 144,
+      "sizeBytes": 3473324,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T00:49:33Z"
+    },
     {
       "id": "fp_cod-aw",
       "title": "COD AW",
