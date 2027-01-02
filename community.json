@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:25:24.806Z",
+  "updatedAt": "2027-01-02T12:28:44.939Z",
   "tracks": [
+    {
+      "id": "fp_korol-i-shut-koda",
+      "title": "Король и Шут - Кода",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/korol-i-shut-koda.mp3",
+      "path": "custom/korol-i-shut-koda.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 9389103,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T12:28:44.361Z"
+    },
     {
       "id": "fp_lyumen-goret",
       "title": "Люмен- ГОРЕТЬ",
