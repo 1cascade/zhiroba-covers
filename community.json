@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:04:15Z",
+  "updatedAt": "2027-01-02T11:04:47.920Z",
   "tracks": [
+    {
+      "id": "fp_coffi-just-a-prank-bro-hoodtrap",
+      "title": "COFFI - JUST A PRANK BRO (hoodtrap)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/coffi-just-a-prank-bro-hoodtrap.m4a",
+      "path": "custom/coffi-just-a-prank-bro-hoodtrap.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5802940,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T11:04:47.302Z"
+    },
     {
       "id": "fp_https-youtu-be-d8incjen4em-si-ukyb1lfuiwzy061c",
       "title": "https://youtu.be/d8inCJeN4eM?si=UKyB1LFUiwZy061C",
