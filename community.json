@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:27:19Z",
+  "updatedAt": "2027-01-02T11:31:18Z",
   "tracks": [
+    {
+      "id": "fp_another-lol",
+      "title": "Another lol",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/another-lol.mp3",
+      "path": "custom/another-lol.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 98,
+      "sizeBytes": 2369708,
+      "addedBy": "TYU7475",
+      "addedAt": "2027-01-02T11:31:18Z"
+    },
     {
       "id": "fp_kwae13-thirteen",
       "title": "kwae13 — thirteen",
