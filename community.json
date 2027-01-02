@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:07:36.313Z",
+  "updatedAt": "2027-01-02T12:16:50.776Z",
   "tracks": [
+    {
+      "id": "fp_zhy-shi",
+      "title": "жы ши",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/zhy-shi.m4a",
+      "path": "custom/zhy-shi.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2733196,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T12:16:50.166Z"
+    },
     {
       "id": "fp_manetochka-monopoliya",
       "title": "манеточка монополия",
