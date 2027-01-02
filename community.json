@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:10:18.406Z",
+  "updatedAt": "2027-01-02T11:13:17Z",
   "tracks": [
+    {
+      "id": "fp_proffitable-pasion-espanol-cover",
+      "title": "Proffitable pasion Espanol cover",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/proffitable-pasion-espanol-cover.mp3",
+      "path": "custom/proffitable-pasion-espanol-cover.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 99,
+      "sizeBytes": 2393900,
+      "addedBy": "TYU7475",
+      "addedAt": "2027-01-02T11:13:17Z"
+    },
     {
       "id": "fp_krosovki-abibas",
       "title": "Кросовки абибас",
