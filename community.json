@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:58:23Z",
+  "updatedAt": "2027-01-02T15:26:39.433Z",
   "tracks": [
+    {
+      "id": "fp_the-good-vks",
+      "title": "THE GOOD ВКС",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/the-good-vks.m4a",
+      "path": "custom/the-good-vks.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6012286,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T15:26:38.547Z"
+    },
     {
       "id": "fp_night-blooming-jasmine",
       "title": "Night , Blooming Jasmine",
