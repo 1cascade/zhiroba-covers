@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:48:02.556Z",
+  "updatedAt": "2027-01-02T11:48:46.497Z",
   "tracks": [
+    {
+      "id": "fp_donskie-armyane-chaltyr-www-lightaudio-ru",
+      "title": "Донские-армяне-—-Чалтырь-_www.lightaudio.ru_",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/donskie-armyane-chaltyr-www-lightaudio-ru.mp3",
+      "path": "custom/donskie-armyane-chaltyr-www-lightaudio-ru.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8557435,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T11:48:45.865Z"
+    },
     {
       "id": "fp_donskie-armyane-chaltyr-www-lightaudio-ru-1",
       "title": "Донские армяне — Чалтырь (www.lightaudio.ru) (1)",
