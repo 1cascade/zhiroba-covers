@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T13:56:47Z",
+  "updatedAt": "2027-01-02T14:00:41Z",
   "tracks": [
+    {
+      "id": "fp_pleylist-zhoski-2",
+      "title": "плейлист жоски 2",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/pleylist-zhoski-2.mp3",
+      "path": "custom/pleylist-zhoski-2.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 1642,
+      "sizeBytes": 26280620,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T14:00:41Z"
+    },
     {
       "id": "fp_https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
       "title": "https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
