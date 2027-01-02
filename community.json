@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:33:26.849Z",
+  "updatedAt": "2027-01-02T11:34:56.497Z",
   "tracks": [
+    {
+      "id": "fp_gruppa-randevu-chaltyr-006-tembel-ovanes-skysound7-com",
+      "title": "gruppa_Randevu-CHaltyr_-_006_Tembel_Ovanes_(SkySound7.com)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/gruppa-randevu-chaltyr-006-tembel-ovanes-skysound7-com.m4a",
+      "path": "custom/gruppa-randevu-chaltyr-006-tembel-ovanes-skysound7-com.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4218340,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T11:34:55.834Z"
+    },
     {
       "id": "fp_shalakho-armyanskiy-narodnyy-tanets",
       "title": "ШАЛАХО - - АРМЯНСКИЙ НАРОДНЫЙ ТАНЕЦ",
