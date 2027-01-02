@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:06:59Z",
+  "updatedAt": "2027-01-02T14:08:54.714Z",
   "tracks": [
+    {
+      "id": "fp_kopy-na-khvoste",
+      "title": "копы на хвосте",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/kopy-na-khvoste.mp3",
+      "path": "custom/kopy-na-khvoste.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4731400,
+      "addedBy": "synexx",
+      "addedAt": "2027-01-02T14:08:54.078Z"
+    },
     {
       "id": "fp_https-youtu-be-zejyps1nuea-si-dvkyufzqmcyyhryz",
       "title": "https://youtu.be/zejyPs1nueA?si=DVKyufZqMCyyHryz",
