@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:13:17Z",
+  "updatedAt": "2027-01-02T11:19:06.581Z",
   "tracks": [
+    {
+      "id": "fp_vintazh-eva-ya-lyubila-tebya",
+      "title": "Винтаж - Ева, я любила тебя",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/vintazh-eva-ya-lyubila-tebya.mp3",
+      "path": "custom/vintazh-eva-ya-lyubila-tebya.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3233572,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T11:19:05.934Z"
+    },
     {
       "id": "fp_proffitable-pasion-espanol-cover",
       "title": "Proffitable pasion Espanol cover",
