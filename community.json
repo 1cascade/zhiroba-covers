@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T07:49:18Z",
+  "updatedAt": "2027-01-02T08:42:34.675Z",
   "tracks": [
+    {
+      "id": "fp_mye6bkqv_moyo-radio",
+      "title": "Моё радио",
+      "url": "https://rus.hitmos.fm/song/15143554",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T08:42:33.799Z"
+    },
     {
       "id": "fp_addiction",
       "title": "addiction",
