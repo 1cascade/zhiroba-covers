@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:23:44.738Z",
+  "updatedAt": "2027-01-02T12:25:24.806Z",
   "tracks": [
+    {
+      "id": "fp_lyumen-goret",
+      "title": "Люмен- ГОРЕТЬ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lyumen-goret.mp3",
+      "path": "custom/lyumen-goret.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7662444,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T12:25:24.074Z"
+    },
     {
       "id": "fp_korol-i-shut-ten-6-fred-hitmos-fm",
       "title": "Король и Шут - Тень 6. Фред (hitmos.fm)",
