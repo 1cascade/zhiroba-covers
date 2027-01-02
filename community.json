@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:19:06.581Z",
+  "updatedAt": "2027-01-02T11:22:08.665Z",
   "tracks": [
+    {
+      "id": "fp_lil-texas-like-a-boss-feat-holy-priest",
+      "title": "Lil Texas - Like A Boss (feat. Holy Priest)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/lil-texas-like-a-boss-feat-holy-priest.mp3",
+      "path": "custom/lil-texas-like-a-boss-feat-holy-priest.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6709462,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T11:22:07.590Z"
+    },
     {
       "id": "fp_vintazh-eva-ya-lyubila-tebya",
       "title": "Винтаж - Ева, я любила тебя",
