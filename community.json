@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T10:59:28.733Z",
+  "updatedAt": "2027-01-02T11:04:15Z",
   "tracks": [
+    {
+      "id": "fp_https-youtu-be-d8incjen4em-si-ukyb1lfuiwzy061c",
+      "title": "https://youtu.be/d8inCJeN4eM?si=UKyB1LFUiwZy061C",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-youtu-be-d8incjen4em-si-ukyb1lfuiwzy061c.mp3",
+      "path": "custom/https-youtu-be-d8incjen4em-si-ukyb1lfuiwzy061c.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 103,
+      "sizeBytes": 2475116,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T11:04:15Z"
+    },
     {
       "id": "fp_panda-e",
       "title": "Panda e",
