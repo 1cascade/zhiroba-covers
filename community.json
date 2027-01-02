@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T15:26:39.433Z",
+  "updatedAt": "2027-01-02T15:37:45Z",
   "tracks": [
+    {
+      "id": "fp_dvizhukha-2-madk1d-villian-8-milya-russia-2026-cover",
+      "title": "Движуха 2 - madk1d, VILLIAN - 8 миля(Russia 2026 cover)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/dvizhukha-2-madk1d-villian-8-milya-russia-2026-cover.mp3",
+      "path": "custom/dvizhukha-2-madk1d-villian-8-milya-russia-2026-cover.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 115,
+      "sizeBytes": 2770604,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T15:37:45Z"
+    },
     {
       "id": "fp_the-good-vks",
       "title": "THE GOOD ВКС",
