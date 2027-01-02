@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:09:51.697Z",
+  "updatedAt": "2027-01-02T01:12:09.964Z",
   "tracks": [
+    {
+      "id": "fp_burhen-yacht-shturmatory",
+      "title": "Burhen_yacht - штурматоры",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/burhen-yacht-shturmatory.mp3",
+      "path": "custom/burhen-yacht-shturmatory.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4044227,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T01:12:09.158Z"
+    },
     {
       "id": "fp_mydq5dr9_shturmatory",
       "title": "штурматоры",
