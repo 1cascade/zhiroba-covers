@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:31:18Z",
+  "updatedAt": "2027-01-02T11:33:26.849Z",
   "tracks": [
+    {
+      "id": "fp_shalakho-armyanskiy-narodnyy-tanets",
+      "title": "ШАЛАХО - - АРМЯНСКИЙ НАРОДНЫЙ ТАНЕЦ",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/shalakho-armyanskiy-narodnyy-tanets.mp3",
+      "path": "custom/shalakho-armyanskiy-narodnyy-tanets.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 3045244,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T11:33:26.235Z"
+    },
     {
       "id": "fp_another-lol",
       "title": "Another lol",
