@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T03:43:40Z",
+  "updatedAt": "2027-01-02T06:26:24Z",
   "tracks": [
+    {
+      "id": "fp_like-ty",
+      "title": "like ты",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/like-ty.mp3",
+      "path": "custom/like-ty.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 107,
+      "sizeBytes": 2579372,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T06:26:24Z"
+    },
     {
       "id": "fp_carloss",
       "title": "carloss",
