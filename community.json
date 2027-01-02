@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:48:46.497Z",
+  "updatedAt": "2027-01-02T12:07:36.313Z",
   "tracks": [
+    {
+      "id": "fp_manetochka-monopoliya",
+      "title": "манеточка монополия",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/manetochka-monopoliya.mp3",
+      "path": "custom/manetochka-monopoliya.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8897306,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T12:07:35.692Z"
+    },
     {
       "id": "fp_donskie-armyane-chaltyr-www-lightaudio-ru",
       "title": "Донские-армяне-—-Чалтырь-_www.lightaudio.ru_",
