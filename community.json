@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:19:38.839Z",
+  "updatedAt": "2027-01-02T12:23:44.738Z",
   "tracks": [
+    {
+      "id": "fp_korol-i-shut-ten-6-fred-hitmos-fm",
+      "title": "Король и Шут - Тень 6. Фред (hitmos.fm)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/korol-i-shut-ten-6-fred-hitmos-fm.mp3",
+      "path": "custom/korol-i-shut-ten-6-fred-hitmos-fm.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 8059993,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T12:23:43.947Z"
+    },
     {
       "id": "fp_myee2qgu_russkoe-radio",
       "title": "Русское радио",
