@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:16:50.776Z",
+  "updatedAt": "2027-01-02T12:19:38.839Z",
   "tracks": [
+    {
+      "id": "fp_myee2qgu_russkoe-radio",
+      "title": "Русское радио",
+      "url": "https://rusradio.ru/",
+      "format": "LIVE",
+      "sourceType": "radio",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T12:19:38.238Z"
+    },
     {
       "id": "fp_zhy-shi",
       "title": "жы ши",
