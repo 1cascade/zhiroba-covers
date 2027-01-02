@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T08:42:34.675Z",
+  "updatedAt": "2027-01-02T09:20:21.792Z",
   "tracks": [
+    {
+      "id": "fp_mye7o6ay_gsn",
+      "title": "гсн",
+      "url": "https://1cascade.github.io/zhiroba-covers/",
+      "format": "STREAM",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T09:20:21.226Z"
+    },
     {
       "id": "fp_mye6bkqv_moyo-radio",
       "title": "Моё радио",
@@ -3087,17 +3098,6 @@
       "sizeBytes": 9427884,
       "addedBy": "Игрок",
       "addedAt": "2026-12-30T08:45:35.149Z"
-    },
-    {
-      "id": "fp_my9w1g2k_save-that-shit",
-      "title": "save that shit",
-      "url": "https://1cascade.github.io/zhiroba-covers/",
-      "format": "STREAM",
-      "sourceType": "direct",
-      "duration": 0,
-      "sizeBytes": 0,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-30T08:43:40.316Z"
     },
     {
       "id": "fp_big-baby-tape-windows-ft-kizaru",
