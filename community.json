@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:34:56.497Z",
+  "updatedAt": "2027-01-02T11:39:14.166Z",
   "tracks": [
+    {
+      "id": "fp_donskie-armyane-chaltyr-www-lightaudio-ru",
+      "title": "Донские армяне — Чалтырь (www.lightaudio.ru)",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/donskie-armyane-chaltyr-www-lightaudio-ru.m4a",
+      "path": "custom/donskie-armyane-chaltyr-www-lightaudio-ru.m4a",
+      "format": "M4A",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 6650447,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T11:39:13.495Z"
+    },
     {
       "id": "fp_gruppa-randevu-chaltyr-006-tembel-ovanes-skysound7-com",
       "title": "gruppa_Randevu-CHaltyr_-_006_Tembel_Ovanes_(SkySound7.com)",
