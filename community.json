@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:08:20Z",
+  "updatedAt": "2027-01-02T11:10:18.406Z",
   "tracks": [
+    {
+      "id": "fp_krosovki-abibas",
+      "title": "Кросовки абибас",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/krosovki-abibas.mp3",
+      "path": "custom/krosovki-abibas.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 5038324,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T11:10:17.473Z"
+    },
     {
       "id": "fp_sasaken",
       "title": "Sasaken",
