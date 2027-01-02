@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T13:37:45Z",
+  "updatedAt": "2027-01-02T13:56:47Z",
   "tracks": [
+    {
+      "id": "fp_https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
+      "title": "https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-raw-githubusercontent-com-1cascade-zhiroba-covers-main.mp3",
+      "path": "custom/https-raw-githubusercontent-com-1cascade-zhiroba-covers-main.mp3",
+      "format": "MP3",
+      "sourceType": "import",
+      "duration": 864,
+      "sizeBytes": 20755628,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T13:56:47Z"
+    },
     {
       "id": "fp_https-youtu-be-zejyps1nuea-si-dvkyufzqmcyyhryz",
       "title": "https://youtu.be/zejyPs1nueA?si=DVKyufZqMCyyHryz",
@@ -3184,18 +3196,6 @@
       "sizeBytes": 2377705,
       "addedBy": "Игрок",
       "addedAt": "2026-12-30T13:20:53.516Z"
-    },
-    {
-      "id": "fp_https-raw-githubusercontent-com-1cascade-zhiroba-covers-main",
-      "title": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/proletayut-dni.mp3",
-      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/https-raw-githubusercontent-com-1cascade-zhiroba-covers-main.mp3",
-      "path": "custom/https-raw-githubusercontent-com-1cascade-zhiroba-covers-main.mp3",
-      "format": "MP3",
-      "sourceType": "upload",
-      "duration": 0,
-      "sizeBytes": 6500613,
-      "addedBy": "Игрок",
-      "addedAt": "2026-12-30T12:53:39.389Z"
     },
     {
       "id": "fp_proletayut-dni",
