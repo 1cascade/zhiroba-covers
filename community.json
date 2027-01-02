@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:12:09.964Z",
+  "updatedAt": "2027-01-02T01:20:57.395Z",
   "tracks": [
+    {
+      "id": "fp_ty-ne-ver-slezam",
+      "title": "Ты не верь слезам",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ty-ne-ver-slezam.mp3",
+      "path": "custom/ty-ne-ver-slezam.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 7669467,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T01:20:56.812Z"
+    },
     {
       "id": "fp_burhen-yacht-shturmatory",
       "title": "Burhen_yacht - штурматоры",
