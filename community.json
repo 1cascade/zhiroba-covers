@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T00:53:10Z",
+  "updatedAt": "2027-01-02T01:09:51.697Z",
   "tracks": [
+    {
+      "id": "fp_mydq5dr9_shturmatory",
+      "title": "штурматоры",
+      "url": "https://mu7z.com/download/aHR0cHM6Ly9jczktOXY0LnZrdXNlcmF1ZGlvLnJ1L3MvdjEvYWNtcC96NW96MnU4MDdVY3ZEdTluSU5xd1lOdFBaRmEtWHZkQXJObTFaUzZIRTZWSXlhcVlWYkVYbjhRNS12TEtGVjh0YWZleG0waHYySEZOZlhwamRuQTNjdXRnOHVOcFFYQm9qQkpteGJaTG04U0ZXamRKRUNCLUFGakgyM3gxeHZtOWdjSEgwXzVKeWhvc3VxRldTVEtvN01SU1U2TjVLZHFSaURhWlg2RTVvb0xRTFV5bUZnLm1wMz9zaXJlbj0x.mp3?artist=Burhen%27yacht&title=штурматоры",
+      "format": "MP3",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T01:09:50.949Z"
+    },
     {
       "id": "fp_pleylist-zhoski",
       "title": "плейлист жоски",
