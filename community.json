@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T00:42:07.882Z",
+  "updatedAt": "2027-01-02T00:44:55Z",
   "tracks": [
+    {
+      "id": "fp_cod-aw",
+      "title": "COD AW",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/cod-aw.mp3",
+      "path": "custom/cod-aw.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 166,
+      "sizeBytes": 3999788,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T00:44:55Z"
+    },
     {
       "id": "fp_piter-detka",
       "title": "Питер детка",
