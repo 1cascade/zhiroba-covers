@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T15:55:41Z",
+  "updatedAt": "2027-01-02T15:57:22.305Z",
   "tracks": [
     {
       "id": "fp_bxnfxm-show-no-love",
-      "title": "BXNFXM - SHOW NO LOVE",
+      "title": "Bxnfxm Show No Love",
       "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/bxnfxm-show-no-love.mp3",
       "path": "custom/bxnfxm-show-no-love.mp3",
       "format": "MP3",
-      "sourceType": "youtube",
-      "duration": 116,
-      "sizeBytes": 2805740,
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 2805165,
       "addedBy": "Игрок",
-      "addedAt": "2027-01-02T15:55:41Z"
+      "addedAt": "2027-01-02T15:57:21.446Z"
     },
     {
       "id": "fp_myelg97i_danika-house",
