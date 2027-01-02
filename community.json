@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T03:40:57Z",
+  "updatedAt": "2027-01-02T03:43:40Z",
   "tracks": [
+    {
+      "id": "fp_carloss",
+      "title": "carloss",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/carloss.mp3",
+      "path": "custom/carloss.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 287,
+      "sizeBytes": 6890732,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T03:43:40Z"
+    },
     {
       "id": "fp_give-me-your-love",
       "title": "give me your love",
