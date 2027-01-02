@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T10:58:34.435Z",
+  "updatedAt": "2027-01-02T10:59:28.733Z",
   "tracks": [
+    {
+      "id": "fp_panda-e",
+      "title": "Panda e",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/panda-e.mp3",
+      "path": "custom/panda-e.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 11294792,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T10:59:27.837Z"
+    },
     {
       "id": "fp_myeb6h2d_panda-e",
       "title": "Panda e",
