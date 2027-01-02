@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:16:05.585Z",
+  "updatedAt": "2027-01-02T14:58:23Z",
   "tracks": [
+    {
+      "id": "fp_night-blooming-jasmine",
+      "title": "Night , Blooming Jasmine",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/night-blooming-jasmine.mp3",
+      "path": "custom/night-blooming-jasmine.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 178,
+      "sizeBytes": 4294124,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T14:58:23Z"
+    },
     {
       "id": "fp_danika-house",
       "title": "Danika House",
