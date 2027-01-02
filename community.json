@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:31:41Z",
+  "updatedAt": "2027-01-02T12:36:01Z",
   "tracks": [
+    {
+      "id": "fp_macan-nas-ukroet-noch",
+      "title": "MACAN - нас укроет ночь",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/macan-nas-ukroet-noch.mp3",
+      "path": "custom/macan-nas-ukroet-noch.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 168,
+      "sizeBytes": 4051628,
+      "addedBy": "macan",
+      "addedAt": "2027-01-02T12:36:01Z"
+    },
     {
       "id": "fp_ya-nozh-votknu-i-provernu",
       "title": "я нож воткну и проверну",
