@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T22:33:10.401Z",
+  "updatedAt": "2027-01-02T00:42:07.882Z",
   "tracks": [
+    {
+      "id": "fp_piter-detka",
+      "title": "Питер детка",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/piter-detka.mp3",
+      "path": "custom/piter-detka.mp3",
+      "format": "MP3",
+      "sourceType": "upload",
+      "duration": 0,
+      "sizeBytes": 4045644,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T00:42:07.313Z"
+    },
     {
       "id": "fp_vera-krov-nezhegol",
       "title": "ВЕРА КРОВЬ НЕЖЕГОЛЬ",
