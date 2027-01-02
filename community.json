@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:28:44.939Z",
+  "updatedAt": "2027-01-02T12:31:41Z",
   "tracks": [
+    {
+      "id": "fp_ya-nozh-votknu-i-provernu",
+      "title": "я нож воткну и проверну",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/ya-nozh-votknu-i-provernu.mp3",
+      "path": "custom/ya-nozh-votknu-i-provernu.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 145,
+      "sizeBytes": 3498092,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T12:31:41Z"
+    },
     {
       "id": "fp_korol-i-shut-koda",
       "title": "Король и Шут - Кода",
