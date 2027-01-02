@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T06:26:24Z",
+  "updatedAt": "2027-01-02T07:49:18Z",
   "tracks": [
+    {
+      "id": "fp_addiction",
+      "title": "addiction",
+      "url": "https://raw.githubusercontent.com/1cascade/zhiroba-covers/main/custom/addiction.mp3",
+      "path": "custom/addiction.mp3",
+      "format": "MP3",
+      "sourceType": "youtube",
+      "duration": 208,
+      "sizeBytes": 5017004,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T07:49:18Z"
+    },
     {
       "id": "fp_like-ty",
       "title": "like ты",
