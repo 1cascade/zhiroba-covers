@@ -1,7 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T09:33:10Z",
+  "updatedAt": "2027-01-02T10:58:34.435Z",
   "tracks": [
+    {
+      "id": "fp_myeb6h2d_panda-e",
+      "title": "Panda e",
+      "url": "https://zaycev.net/pages/232468/23246831.shtml?ysclid=myeb5fhvbj193651024",
+      "format": "SHTML",
+      "sourceType": "direct",
+      "duration": 0,
+      "sizeBytes": 0,
+      "addedBy": "Игрок",
+      "addedAt": "2027-01-02T10:58:33.829Z"
+    },
     {
       "id": "fp_https-youtu-be-dminc0rfilw-si-ficxqm9kz2eyzqgt",
       "title": "https://youtu.be/dMInC0rfIlw?si=ficxqM9KZ2eyzqgT",
